@@ -9,7 +9,8 @@ param(
     [Parameter(Mandatory)] [string]$Video,
     [Parameter(Mandatory)] [string]$Screenshot,
     [Parameter(Mandatory)] [string]$Log,
-    [int]$PlaySeconds = 12
+    [int]$PlaySeconds = 12,
+    [string[]]$VlcOptions = @()
 )
 $ErrorActionPreference = 'Stop'
 
@@ -129,6 +130,7 @@ $vlcArgs = @(
     '--file-logging'
     "--logfile=`"$((Resolve-Path $Log).Path)`""
     '--log-verbose=2'
+    $VlcOptions
     "`"$((Resolve-Path $Video).Path)`""
 )
 $vlc = Start-Process -FilePath $exe -ArgumentList $vlcArgs -PassThru

@@ -444,11 +444,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { arch: amd64, runner: windows-2025, play: 12 }
+          - { arch: amd64, runner: windows-2025, play: 12, aout: any }
           # The ARM runner has no GPU. It plays at half speed and draws no
           # interface over the video, for the amd64 build as well, so the
-          # player gets longer to settle before it is closed.
-          - { arch: arm64, runner: windows-11-arm, play: 45 }
+          # player gets longer to settle before it is closed. It has no
+          # audio device either, and VLC retrying to open one can keep it
+          # from shutting down.
+          - { arch: arm64, runner: windows-11-arm, play: 45, aout: dummy }
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
     defaults:
@@ -481,7 +483,7 @@ jobs:
           $dir = (Get-ChildItem test -Directory | Select-Object -First 1).FullName
           ci\windows\start-vlc.ps1 -VlcDir $dir -Video media\test.mp4 `
             -Screenshot "out\test-windows-$env:ARCH.png" -Log out\vlc.log `
-            -PlaySeconds ${{ matrix.play }}
+            -PlaySeconds ${{ matrix.play }} -VlcOptions '--aout=${{ matrix.aout }}'
 
       - name: Install with the installer and play the test video
         env:
@@ -494,7 +496,7 @@ jobs:
           }
           ci\windows\start-vlc.ps1 -VlcDir $dir -Video media\test.mp4 `
             -Screenshot "out\test-windows-$env:ARCH-setup.png" -Log out\vlc-setup.log `
-            -PlaySeconds ${{ matrix.play }}
+            -PlaySeconds ${{ matrix.play }} -VlcOptions '--aout=${{ matrix.aout }}'
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
