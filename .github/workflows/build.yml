@@ -239,6 +239,154 @@ jobs:
           name: test-${{ matrix.arch }}-${{ matrix.distro.name }}
           path: out/
 
+  linux-packages:
+    needs: appimage
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            runner: ubuntu-24.04
+            nfpm: nfpm_2.49.2_Linux_x86_64.tar.gz
+            nfpm-sha256: 494554fc9105c0bcea5c5e8e6cb9b4ac155ff5b22f27501c9e9e8d8803ca1c15
+          - arch: arm64
+            runner: ubuntu-24.04-arm
+            nfpm: nfpm_2.49.2_Linux_arm64.tar.gz
+            nfpm-sha256: c8fbda66464c76d0dff238ac6edbca5d818c14b333a10611f7dd9a492b7cefde
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: extras/package/linux
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vlc-redesign-linux-${{ matrix.arch }}
+          path: work
+
+      - name: Install nfpm and flatpak-builder
+        env:
+          NFPM: ${{ matrix.nfpm }}
+          NFPM_SHA256: ${{ matrix.nfpm-sha256 }}
+        run: |
+          curl -fsSL -o "$NFPM" "https://github.com/goreleaser/nfpm/releases/download/v2.49.2/$NFPM"
+          echo "$NFPM_SHA256  $NFPM" | sha256sum -c
+          sudo tar -xzf "$NFPM" -C /usr/local/bin nfpm
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends flatpak flatpak-builder > /dev/null
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          # Ubuntu's AppArmor keeps bubblewrap from creating the sandbox
+          # flatpak-builder builds in.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
+      - name: Build the deb, rpm and Flatpak
+        run: |
+          chmod +x work/*.AppImage
+          extras/package/linux/build-packages.sh "work/vlc-redesign-linux-${{ matrix.arch }}.AppImage" dist
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vlc-redesign-linux-${{ matrix.arch }}-packages
+          path: dist/
+          if-no-files-found: error
+
+  test-linux-packages:
+    needs: [linux-packages, video]
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [amd64, arm64]
+        distro:
+          - { name: debian-12, image: "debian:12", format: deb }
+          - { name: ubuntu-24.04, image: "ubuntu:24.04", format: deb }
+          - { name: fedora, image: "fedora:latest", format: rpm }
+    runs-on: ${{ matrix.arch == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            extras/package/appimage
+            extras/package/linux
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vlc-redesign-linux-${{ matrix.arch }}-packages
+          path: work
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: test-video
+          path: media
+
+      - name: Install the ${{ matrix.distro.format }} on ${{ matrix.distro.name }} and play the test video
+        env:
+          NAME: test-${{ matrix.arch }}-${{ matrix.distro.name }}-${{ matrix.distro.format }}
+          IMAGE: ${{ matrix.distro.image }}
+          PACKAGE: vlc-redesign-linux-${{ matrix.arch }}.${{ matrix.distro.format }}
+        run: |
+          mkdir out
+          docker run --rm --cpus 4 --memory 8g \
+            -v "$PWD/extras/package:/tools:ro" \
+            -v "$PWD/work:/work:ro" -v "$PWD/media:/media:ro" -v "$PWD/out:/out" \
+            "$IMAGE" /tools/linux/test-package.sh "$NAME" "/work/$PACKAGE" /media/test.mp4
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: test-${{ matrix.arch }}-${{ matrix.distro.name }}-${{ matrix.distro.format }}
+          path: out/
+
+  test-flatpak:
+    needs: [linux-packages, video]
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [amd64, arm64]
+    runs-on: ${{ matrix.arch == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: extras/package/appimage
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vlc-redesign-linux-${{ matrix.arch }}-packages
+          path: work
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: test-video
+          path: media
+
+      - name: Install the Flatpak and play the test video
+        env:
+          NAME: test-${{ matrix.arch }}-flatpak
+          BUNDLE: work/vlc-redesign-linux-${{ matrix.arch }}.flatpak
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            flatpak xvfb xdotool imagemagick > /dev/null
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+          sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          sudo flatpak install -y --noninteractive "$BUNDLE"
+          # The test script takes a single command to start.
+          printf '#!/bin/sh\nexec flatpak run io.github.junkerderprovinz.VLCRedesign "$@"\n' > vlc-flatpak
+          chmod +x vlc-flatpak
+          mkdir out
+          extras/package/appimage/test-appimage.sh "$PWD/vlc-flatpak" "$PWD/media/test.mp4" "out/$NAME" 20
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: test-${{ matrix.arch }}-flatpak
+          path: out/
+
   test-windows:
     needs: [windows, video]
     runs-on: windows-2025

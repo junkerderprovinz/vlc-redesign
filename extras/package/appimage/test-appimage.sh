@@ -1,10 +1,10 @@
 #!/bin/sh
-# Plays VIDEO with the AppImage on a virtual 1920x1080 screen and saves the
+# Plays VIDEO with the AppImage, or an installed launcher, on a virtual 1920x1080 screen and saves the
 # screen after SECONDS as OUT.png, with VLC's log as OUT.log. Fails unless
 # VLC is still running then, with the Qt interface up and the video on a
 # display.
 #
-#   test-appimage.sh APPIMAGE VIDEO OUT [SECONDS]
+#   test-appimage.sh APPIMAGE|LAUNCHER VIDEO OUT [SECONDS]
 set -eu
 app=$1 video=$2 out=$3 seconds=${4:-10}
 
@@ -26,8 +26,13 @@ until xdotool getdisplaygeometry > /dev/null 2>&1; do
 	sleep 0.1
 done
 
+# An AppImage runs extracted, as it would without FUSE. The deb and rpm
+# install the same bundle and are tested through their launcher.
+extract=
+case $app in *.AppImage) extract=--appimage-extract-and-run ;; esac
+
 # Without --no-qt-privacy-ask the first-run wizard covers the player.
-"$app" --appimage-extract-and-run -vv --aout=adummy --no-qt-privacy-ask \
+"$app" $extract -vv --aout=adummy --no-qt-privacy-ask \
 	"$video" > "$out.log" 2>&1 &
 vlc=$!
 
