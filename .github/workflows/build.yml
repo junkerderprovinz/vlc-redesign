@@ -1,30 +1,76 @@
-name: AppImage arm64
+name: Build
 
-# Builds the aarch64 AppImage with extras/package/appimage on GitHub's arm64
-# runners, because emulating arm64 on the x86_64 build host is many times
-# slower, then plays a video with it on each distribution it promises to run
-# on.
+# Builds the Windows and Linux packages on every push and plays a video with
+# each of them on the systems they promise to run on.
 
 on:
   push:
-    branches: [ci-linux-arm64]
   workflow_dispatch:
+  workflow_call:
+    inputs:
+      version:
+        description: Version written into the packages
+        type: string
+        required: true
 
 permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ inputs.version }}
   cancel-in-progress: true
 
 defaults:
   run:
     shell: bash
 
+env:
+  VERSION: ${{ inputs.version || '1.0.0' }}
+
 jobs:
-  build:
-    runs-on: ubuntu-24.04-arm
-    # A run without the Qt cache builds Qt before VLC.
+  windows:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    container:
+      image: registry.videolan.org/vlc-debian-win64-posix:20260611225331
+      options: --user root
+    env:
+      # VideoLAN publishes the contribs it built for each revision that changed
+      # them. This fork keeps contrib/ and extras/tools/ as they were at that
+      # revision, so its archive fits.
+      VLC_PREBUILT_CONTRIBS_URL: https://artifacts.videolan.org/vlc/win64/vlc-contrib-x86_64-w64-mingw32-c4e7f2201a42fa886ee3748f8acad6f639161afd.tar.zst
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Build VLC and its zip and installer
+        run: |
+          git config --global --add safe.directory "$PWD"
+          extras/package/win32/build.sh -a x86_64 -r -l -p -i r
+
+      - name: Name the packages for the release
+        run: |
+          mkdir dist
+          cp win64/vlc-*-win64.zip dist/vlc-redesign-windows-amd64.zip
+          cp win64/vlc-*-win64.exe dist/vlc-redesign-windows-amd64-setup.exe
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vlc-redesign-windows-amd64
+          path: dist/
+          if-no-files-found: error
+          compression-level: 0
+
+  appimage:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: amd64, runner: ubuntu-24.04 }
+          - { arch: arm64, runner: ubuntu-24.04-arm }
+    runs-on: ${{ matrix.runner }}
+    # A run without the Qt cache builds Qt before VLC on arm64.
     timeout-minutes: 300
     env:
       DATA: ${{ github.workspace }}/data
@@ -115,20 +161,18 @@ jobs:
       - name: Name the AppImage for the release
         run: |
           mkdir dist
-          cp data/out/VLC_Redesign-*-aarch64.AppImage dist/vlc-redesign-linux-arm64.AppImage
-          cd dist
-          sha256sum vlc-redesign-linux-arm64.AppImage | tee vlc-redesign-linux-arm64.AppImage.sha256
+          cp data/out/VLC_Redesign-*-"$(uname -m)".AppImage dist/vlc-redesign-linux-${{ matrix.arch }}.AppImage
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: vlc-redesign-linux-arm64
+          name: vlc-redesign-linux-${{ matrix.arch }}
           path: dist/
           if-no-files-found: error
           # The AppImage is a compressed squashfs already.
           compression-level: 0
 
   video:
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - name: Make a test video
@@ -146,18 +190,19 @@ jobs:
           path: media/test.mp4
           retention-days: 1
 
-  test:
-    needs: [build, video]
-    runs-on: ubuntu-24.04-arm
-    timeout-minutes: 20
+  test-appimage:
+    needs: [appimage, video]
     strategy:
       fail-fast: false
       matrix:
-        include:
+        arch: [amd64, arm64]
+        distro:
           - { name: ubuntu-22.04, image: "ubuntu:22.04" }
           - { name: ubuntu-24.04, image: "ubuntu:24.04" }
           - { name: debian-12, image: "debian:12" }
           - { name: debian-13, image: "debian:13" }
+    runs-on: ${{ matrix.arch == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -166,7 +211,7 @@ jobs:
 
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: vlc-redesign-linux-arm64
+          name: vlc-redesign-linux-${{ matrix.arch }}
           path: work
 
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -174,22 +219,60 @@ jobs:
           name: test-video
           path: media
 
-      - name: Play the test video on ${{ matrix.name }}
+      - name: Play the test video on ${{ matrix.distro.name }}
         env:
-          NAME: test-arm64-${{ matrix.name }}
-          IMAGE: ${{ matrix.image }}
+          NAME: test-${{ matrix.arch }}-${{ matrix.distro.name }}
+          IMAGE: ${{ matrix.distro.image }}
+          APP: vlc-redesign-linux-${{ matrix.arch }}.AppImage
         run: |
           # Artifacts lose the executable bit.
-          chmod +x work/vlc-redesign-linux-arm64.AppImage
+          chmod +x "work/$APP"
           mkdir out
           docker run --rm --cpus 4 --memory 8g \
             -v "$PWD/extras/package/appimage:/tools:ro" \
             -v "$PWD/work:/work:ro" -v "$PWD/media:/media:ro" -v "$PWD/out:/out" \
-            "$IMAGE" /tools/test-appimage-debian.sh \
-            "$NAME" /work/vlc-redesign-linux-arm64.AppImage /media/test.mp4
+            "$IMAGE" /tools/test-appimage-debian.sh "$NAME" "/work/$APP" /media/test.mp4
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
-          name: test-arm64-${{ matrix.name }}
+          name: test-${{ matrix.arch }}-${{ matrix.distro.name }}
           path: out/
+
+  test-windows:
+    needs: [windows, video]
+    runs-on: windows-2025
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: ci/windows
+          persist-credentials: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: vlc-redesign-windows-amd64
+          path: work
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: test-video
+          path: media
+
+      - name: Play the test video
+        run: |
+          Expand-Archive work\vlc-redesign-windows-amd64.zip test
+          New-Item -ItemType Directory out | Out-Null
+          $dir = (Get-ChildItem test -Directory | Select-Object -First 1).FullName
+          ci\windows\start-vlc.ps1 -VlcDir $dir -Video media\test.mp4 `
+            -Screenshot out\test-windows-amd64.png -Log out\vlc.log
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: test-windows-amd64
+          path: out/
+          if-no-files-found: warn
