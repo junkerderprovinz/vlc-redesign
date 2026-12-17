@@ -836,7 +836,7 @@ Section "un.$(Name_Section91)" SEC91
   Delete /REBOOTOK "$INSTDIR\npvlc.dll"
 
   RMDir "$SMPROGRAMS\${PRODUCT_NAME}"
-  RMDir /r $SMPROGRAMS\${PRODUCT_NAME}
+  RMDir /r "$SMPROGRAMS\${PRODUCT_NAME}"
 
   FileOpen $UninstallLog "$INSTDIR\uninstall.log" r
   UninstallLoop:
