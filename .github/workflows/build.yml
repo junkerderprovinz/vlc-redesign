@@ -28,36 +28,62 @@ env:
   VERSION: ${{ inputs.version || '1.0.0' }}
 
 jobs:
+  # VideoLAN publishes the contribs its CI built for each revision that changed
+  # them. This fork keeps contrib/ and extras/tools/ as they were at that
+  # revision, so those archives fit. The build flags match the ones VideoLAN
+  # built them with.
   windows:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: amd64
+            image: registry.videolan.org/vlc-debian-win64-posix:20260611225331
+            host: x86_64
+            flags: ""
+            ldflags: ""
+            contribs: https://artifacts.videolan.org/vlc/win64/vlc-contrib-x86_64-w64-mingw32-c4e7f2201a42fa886ee3748f8acad6f639161afd.tar.zst
+          - arch: arm64
+            image: registry.videolan.org/vlc-debian-llvm-ucrt:20260611225331
+            host: aarch64
+            flags: -u -S 0x0A000006
+            # The prebuilt Qt has no longjmp targets for Control Flow Guard,
+            # and VLC crashes at start when the check is on.
+            ldflags: -Wl,--no-guard-longjmp
+            contribs: https://artifacts.videolan.org/vlc/win64-arm-llvm/vlc-contrib-aarch64-w64-mingw32-c4e7f2201a42fa886ee3748f8acad6f639161afd.tar.zst
     runs-on: ubuntu-24.04
     timeout-minutes: 300
     container:
-      image: registry.videolan.org/vlc-debian-win64-posix:20260611225331
+      image: ${{ matrix.image }}
       options: --user root
     env:
-      # VideoLAN publishes the contribs it built for each revision that changed
-      # them. This fork keeps contrib/ and extras/tools/ as they were at that
-      # revision, so its archive fits.
-      VLC_PREBUILT_CONTRIBS_URL: https://artifacts.videolan.org/vlc/win64/vlc-contrib-x86_64-w64-mingw32-c4e7f2201a42fa886ee3748f8acad6f639161afd.tar.zst
+      VLC_PREBUILT_CONTRIBS_URL: ${{ matrix.contribs }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
       - name: Build VLC and its zip and installer
+        env:
+          HOST: ${{ matrix.host }}
+          FLAGS: ${{ matrix.flags }}
+          LDFLAGS: ${{ matrix.ldflags }}
         run: |
           git config --global --add safe.directory "$PWD"
-          extras/package/win32/build.sh -a x86_64 -r -l -p -i r
+          # shellcheck disable=SC2086
+          extras/package/win32/build.sh -a "$HOST" $FLAGS -r -l -p -i r
 
       - name: Name the packages for the release
+        env:
+          ARCH: ${{ matrix.arch }}
         run: |
           mkdir dist
-          cp win64/vlc-*-win64.zip dist/vlc-redesign-windows-amd64.zip
-          cp win64/vlc-*-win64.exe dist/vlc-redesign-windows-amd64-setup.exe
+          cp win*/vlc-*-win*.zip "dist/vlc-redesign-windows-$ARCH.zip"
+          cp win*/vlc-*-win*.exe "dist/vlc-redesign-windows-$ARCH-setup.exe"
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: vlc-redesign-windows-amd64
+          name: windows-build-${{ matrix.arch }}
           path: dist/
           if-no-files-found: error
           compression-level: 0
@@ -387,13 +413,22 @@ jobs:
           name: test-${{ matrix.arch }}-flatpak
           path: out/
 
+  # Hands on the Windows packages only once they have played the video.
   test-windows:
     needs: [windows, video]
-    runs-on: windows-2025
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: amd64, runner: windows-2025 }
+          - { arch: arm64, runner: windows-11-arm }
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
     defaults:
       run:
         shell: pwsh
+    env:
+      ZIP: work\vlc-redesign-windows-${{ matrix.arch }}.zip
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -402,7 +437,7 @@ jobs:
 
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: vlc-redesign-windows-amd64
+          name: windows-build-${{ matrix.arch }}
           path: work
 
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
@@ -410,17 +445,42 @@ jobs:
           name: test-video
           path: media
 
-      - name: Play the test video
+      # The amd64 build makes its plugin cache under Wine. The arm64 build is
+      # cross-compiled where its vlc-cache-gen.exe cannot run, so the cache is
+      # made here. 7-Zip restores the exact file times the cache records.
+      - name: Add the plugin cache to the arm64 zip
+        if: matrix.arch == 'arm64'
         run: |
-          Expand-Archive work\vlc-redesign-windows-amd64.zip test
+          7z x -bso0 $env:ZIP -ostage
+          $dir = (Get-ChildItem stage -Directory | Select-Object -First 1)
+          & "$($dir.FullName)\vlc-cache-gen.exe" "$($dir.FullName)\plugins"
+          if (-not (Test-Path "$($dir.FullName)\plugins\plugins.dat")) {
+            throw 'vlc-cache-gen.exe wrote no plugins.dat'
+          }
+          Push-Location stage
+          7z a -bso0 -tzip "..\$env:ZIP" "$($dir.Name)\plugins\plugins.dat"
+          Pop-Location
+
+      - name: Play the test video
+        env:
+          ARCH: ${{ matrix.arch }}
+        run: |
+          Expand-Archive $env:ZIP test
           New-Item -ItemType Directory out | Out-Null
           $dir = (Get-ChildItem test -Directory | Select-Object -First 1).FullName
           ci\windows\start-vlc.ps1 -VlcDir $dir -Video media\test.mp4 `
-            -Screenshot out\test-windows-amd64.png -Log out\vlc.log
+            -Screenshot "out\test-windows-$env:ARCH.png" -Log out\vlc.log
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vlc-redesign-windows-${{ matrix.arch }}
+          path: work/vlc-redesign-windows-*
+          if-no-files-found: error
+          compression-level: 0
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: always()
         with:
-          name: test-windows-amd64
+          name: test-windows-${{ matrix.arch }}
           path: out/
           if-no-files-found: warn
