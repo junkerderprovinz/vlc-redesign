@@ -182,6 +182,16 @@ else
 fi
 
 info "Building extra tools"
+# The flags from the environment are for VLC, not for the host tools.
+VLC_CFLAGS="$CFLAGS"
+unset CFLAGS
+VLC_CXXFLAGS="$CXXFLAGS"
+unset CXXFLAGS
+VLC_CPPFLAGS="$CPPFLAGS"
+unset CPPFLAGS
+VLC_LDFLAGS="$LDFLAGS"
+unset LDFLAGS
+
 mkdir -p extras/tools
 cd extras/tools
 export VLC_TOOLS="$PWD/build"
@@ -290,14 +300,6 @@ else
 fi
 fi
 
-VLC_CFLAGS="$CFLAGS"
-unset CFLAGS
-VLC_CXXFLAGS="$CXXFLAGS"
-unset CXXFLAGS
-VLC_CPPFLAGS="$CPPFLAGS"
-unset CPPFLAGS
-VLC_LDFLAGS="$LDFLAGS"
-unset LDFLAGS
 
 if [ -n "$BUILD_UCRT" ]; then
     VLC_CPPFLAGS="$VLC_CPPFLAGS -D__MSVCRT_VERSION__=0xE00 -D_UCRT"
