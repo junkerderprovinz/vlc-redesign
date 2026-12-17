@@ -134,17 +134,26 @@ Everything VLC 4 can do is still reachable, though some of it has moved to a dif
 
 <p><a id="3-getting-started" href="#3-getting-started"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/3-getting-started-dark.svg"><img src=".github/assets/sections/3-getting-started.svg" alt="3. Getting started" width="100%"></picture></a></p>
 
-**Windows (x64 or ARM64):** download the zip for your machine, unpack it anywhere and start `vlc.exe`. Nothing gets installed.
+**Windows (x64 or ARM64):** run the installer for your machine. It goes to `Program Files\VLC Redesign`, next to any VLC you already have, and shows up under Default apps as a player of its own. If you'd rather not install anything, unpack the zip anywhere and start `vlc.exe`.
 
-- It keeps its settings and media library in `%APPDATA%\vlc`, the same folder an installed VLC 3 uses. To keep the two apart, create an empty folder named `portable` next to `vlc.exe` before the first start, and everything stays in there.
-- The build is not signed, so SmartScreen may warn on the first start. "More info" then "Run anyway" gets past it.
+- Both keep their settings and media library in `%APPDATA%\vlc`, the same folder VLC 3 uses. To keep the zip copy apart, create an empty folder named `portable` next to `vlc.exe` before the first start, and everything stays in there.
+- Neither the installer nor the zip is signed, so SmartScreen may warn the first time. "More info" then "Run anyway" gets past it.
 
-**Linux (x64 or ARM64):** download the AppImage for your machine, make it executable and run it. It runs on Ubuntu 22.04, Debian 12 and anything newer (glibc 2.35 or later).
+**Linux (x64 or ARM64):** pick the package that suits your system. All of them need glibc 2.35 or later, so Ubuntu 22.04, Debian 12 or anything newer.
 
 ```sh
-chmod +x vlc-redesign-linux-*.AppImage
-./vlc-redesign-linux-*.AppImage
+# Debian, Ubuntu and their relatives
+sudo apt install ./vlc-redesign-linux-amd64.deb
+# Fedora
+sudo dnf install ./vlc-redesign-linux-amd64.rpm
+# Flatpak, on any distribution
+flatpak install --user ./vlc-redesign-linux-amd64.flatpak
+# AppImage, nothing to install
+chmod +x vlc-redesign-linux-amd64.AppImage
+./vlc-redesign-linux-amd64.AppImage
 ```
+
+On ARM64, use the `arm64` files. The deb and rpm install the player as `vlc-redesign` and leave a VLC from your distribution alone. Each release lists the SHA-256 checksum of every file in `SHA256SUMS`.
 
 There is no macOS build. VLC itself uses its native interface on macOS, and this redesign lives in the Qt one.
 
