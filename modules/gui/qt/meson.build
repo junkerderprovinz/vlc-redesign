@@ -24,7 +24,7 @@ qt6_dep = dependency('qt6',
 # Qt module doesn't provide the framework path to moc executable, so we
 # need to help moc find them. It's needed for QtQml/ module registration.
 if host_machine.system() == 'darwin' and qt6_dep.found()
-    qt_libdir = qt6_dep.get_variable(pkgconfig: 'libdir', configtool: '-query QT_INSTALL_LIBS')
+    qt_libdir = qt6_dep.get_variable(pkgconfig: 'libdir', configtool: 'QT_INSTALL_LIBS')
     qt_extra_flags += '-F' + qt_libdir
 endif
 
@@ -1123,7 +1123,7 @@ if qt6_dep.found()
     '''
 
     if cpp.compiles(qt_static_check, dependencies: qt6_dep, name: 'Qt6 compiled with static libraries')
-        qt_install_bin_directory = qt6_dep.get_variable(pkgconfig: 'bindir', configtool: '-query QT_INSTALL_BINS')
+        qt_install_bin_directory = qt6_dep.get_variable(pkgconfig: 'bindir', configtool: 'QT_INSTALL_BINS')
         qmake6 = find_program(qt_install_bin_directory + '/qmake6', required: true)
         if qmake6.found()
             qmake_additional_params = []
