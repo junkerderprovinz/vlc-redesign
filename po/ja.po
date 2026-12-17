@@ -34289,10 +34289,6 @@ msgstr "メディアマネージャーリスト"
 #~ msgstr "ビデオエンコーダー(OpenMAX ILを使用)"
 
 #, fuzzy
-#~ msgid "Jump to time"
-#~ msgstr "指定時間へジャンプ"
-
-#, fuzzy
 #~ msgid "Open CrashLog..."
 #~ msgstr "ディスクを開く..."
 
@@ -34311,10 +34307,6 @@ msgstr "メディアマネージャーリスト"
 #, fuzzy
 #~ msgid "Open BDMV folder"
 #~ msgstr "VIDEO_TS / BDMVフォルダーを開く"
-
-#, fuzzy
-#~ msgid "Output module"
-#~ msgstr "出力モジュール"
 
 #, fuzzy
 #~ msgid "Graphic Equalizer"
@@ -34476,10 +34468,6 @@ msgstr "メディアマネージャーリスト"
 #, fuzzy
 #~ msgid "Clone the image"
 #~ msgstr "メッセージをクリア"
-
-#, fuzzy
-#~ msgid "Magnification"
-#~ msgstr "拡大/ズーム"
 
 #, fuzzy
 #~ msgid "Image colors inversion"
@@ -34918,10 +34906,6 @@ msgstr "メディアマネージャーリスト"
 #, fuzzy
 #~ msgid "Time between two alarm messages in ms (default 2000)"
 #~ msgstr "2つの警告メッセージの間隔をミリ秒で指定"
-
-#, fuzzy
-#~ msgid "Feedback Gain"
-#~ msgstr "フィードバックゲイン"
 
 #, fuzzy
 #~ msgid "Fixed point audio format conversions"
@@ -35461,10 +35445,6 @@ msgstr "メディアマネージャーリスト"
 #~ msgstr "フォントの色"
 
 #, fuzzy
-#~ msgid "Font Size"
-#~ msgstr "フォントサイズ"
-
-#, fuzzy
 #~ msgid "Subtitle Languages"
 #~ msgstr "字幕の言語"
 
@@ -35475,10 +35455,6 @@ msgstr "メディアマネージャーリスト"
 #, fuzzy
 #~ msgid "Force Bold"
 #~ msgstr "ボールドを強制使用"
-
-#, fuzzy
-#~ msgid "Outline Color"
-#~ msgstr "アウトラインの色"
 
 #, fuzzy
 #~ msgid "Enable Video"
@@ -35666,10 +35642,6 @@ msgstr "メディアマネージャーリスト"
 #, fuzzy
 #~ msgid "Detailed View"
 #~ msgstr "詳細リスト"
-
-#, fuzzy
-#~ msgid "List View"
-#~ msgstr "メディア ビュー"
 
 #, fuzzy
 #~ msgid "Select an action to change the associated hotkey"
@@ -35915,10 +35887,6 @@ msgstr "メディアマネージャーリスト"
 #~ msgstr "ビデオストリーム出力の有効化"
 
 #, fuzzy
-#~ msgid "Audio Language"
-#~ msgstr "オーディオ言語"
-
-#, fuzzy
 #~ msgid "Subtitles encoder"
 #~ msgstr "字幕エンコーダー"
 
@@ -36111,10 +36079,6 @@ msgstr "メディアマネージャーリスト"
 #, fuzzy
 #~ msgid "Input Media"
 #~ msgstr "入力メディア"
-
-#, fuzzy
-#~ msgid "File Name"
-#~ msgstr "ファイル名"
 
 #, fuzzy
 #~ msgid "Rows:"
@@ -37718,3 +37682,2639 @@ msgstr "メディアマネージャーリスト"
 #, fuzzy
 #~ msgid "Addon Manager"
 #~ msgstr "アドオン管理"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:31
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:262
+#: modules/gui/qt/menus/menus.cpp:894
+msgid "Keyboard Shortcuts"
+msgstr "キーボードショートカット"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:69
+msgid "Search Keyboard Shortcuts..."
+msgstr "キーボードショートカットを検索..."
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:76
+msgid "All Fields"
+msgstr "すべての項目"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:79
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:129
+msgid "Global Hotkey"
+msgstr "グローバルホットキー"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:95
+msgid "Changes take effect after VLC restarts."
+msgstr "変更はVLCの再起動後に有効になります。"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:231
+msgid "No shortcuts match your search."
+msgstr "検索に一致するショートカットはありません。"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:264
+msgid "Global hotkey for %1"
+msgstr "%1 のグローバルホットキー"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:264
+msgid "Hotkey for %1"
+msgstr "%1 のホットキー"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:269
+msgid "Click to change, Delete to remove, right-click to reset"
+msgstr "クリックで変更、Deleteで削除、右クリックでリセット"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:308
+msgid "The key was removed from \"%1\"."
+msgstr "「%1」からキーを削除しました。"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:334
+msgid "Press a key"
+msgstr "キーを押してください"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:80
+msgid "The selected media will be added to the end of the playlist."
+msgstr "選択したメディアはプレイリストの最後に追加されます。"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:176
+msgid "No playlists yet."
+msgstr "プレイリストはまだありません。"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:194
+msgid "Or create a playlist with this title."
+msgstr "または、このタイトルでプレイリストを作成します。"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:206
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:102
+msgid "e.g., Favorite Videos"
+msgstr "例: お気に入りのビデオ"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:216
+msgid "New playlist title"
+msgstr "新しいプレイリストのタイトル"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:66
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:127
+msgid "Select Files"
+msgstr "ファイルを選択"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:89
+msgid "Playlist Details"
+msgstr "プレイリストの詳細"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:90
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:130
+msgid "The playlist will be saved and displayed with this title."
+msgstr "プレイリストはこのタイトルで保存、表示されます。"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:112
+msgid "Playlist title"
+msgstr "プレイリストのタイトル"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:128
+msgid "These files will be added to the playlist."
+msgstr "これらのファイルがプレイリストに追加されます。"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:141
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:283
+msgid "Add files"
+msgstr "ファイルを追加"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:194
+msgid "Drag files into the box or click here to select files."
+msgstr "ファイルをボックスにドラッグするか、ここをクリックして選択してください。"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:252
+msgid "Remove %1"
+msgstr "%1 を削除"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:125
+msgid "No add-ons match your search"
+msgstr "検索に一致するアドオンはありません"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:125
+msgid "No add-ons installed"
+msgstr "インストール済みのアドオンはありません"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:155
+msgid "Find more extensions"
+msgstr "エクステンションをさらに探す"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:43
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:68
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:78
+#: modules/gui/qt/player/qml/TracksListPage.qml:188
+#: modules/gui/qt/player/qml/controlbarcontrols/PreferencesButton.qml:31
+msgid "Global Settings"
+msgstr "全体設定"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:44
+msgid "Search Results"
+msgstr "検索結果"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:460
+msgid "No settings match “%1”"
+msgstr "「%1」に一致する設定はありません"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:50
+msgid "%1 dB"
+msgstr "%1 dB"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:76
+msgid "Close Equalizer"
+msgstr "イコライザーを閉じる"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:76
+msgid "Open Equalizer"
+msgstr "イコライザーを開く"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:59
+msgid "All preferences"
+msgstr "すべての設定"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:60
+msgid "Every option of VLC and its modules, in the classic preferences window."
+msgstr "VLCとモジュールのすべてのオプションを従来の設定ウィンドウで表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:62
+msgid "App"
+msgstr "アプリ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:62
+msgid "Media"
+msgstr "メディア"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:75
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:76
+msgid "Theme"
+msgstr "テーマ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:77
+#: modules/gui/qt/qt.cpp:303
+msgid "Volume in accent color"
+msgstr "音量をアクセントカラーで表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:78
+msgid "Fills the volume slider with the accent color instead of green."
+msgstr "音量スライダーを緑ではなくアクセントカラーで塗ります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:82
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:331
+msgid "Startup"
+msgstr "起動"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:84
+msgid "Show confirmation and error dialogs"
+msgstr "確認とエラーのダイアログを表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:85
+msgid "Reports errors in a dialog."
+msgstr "エラーをダイアログで知らせます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:86
+msgid "Check for updates automatically"
+msgstr "自動的にアップデートを確認"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:87
+msgid "Looks for a new version of VLC every few days."
+msgstr "数日ごとにVLCの新しいバージョンを確認します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:91
+msgid "Diagnostics"
+msgstr "診断"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:93
+msgid "Save a log"
+msgstr "ログを保存"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:94
+msgid "Writes what VLC does to a file you can share when reporting a bug."
+msgstr "VLCの動作をファイルに記録します。バグを報告するときに共有できます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:95
+msgid "Log file"
+msgstr "ログファイル"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:95
+msgid "Where the log is saved."
+msgstr "ログの保存先です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:97
+msgid "Log details"
+msgstr "ログの詳細度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:97
+msgid "How much the log records."
+msgstr "ログに記録する情報量です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:105
+msgid "The file format of the saved log."
+msgstr "保存するログのファイル形式です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:106
+msgid "Collect playback statistics"
+msgstr "再生の統計を収集"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:107
+msgid "Counts dropped frames and bitrates for the media information window."
+msgstr "メディア情報ウィンドウ用に、ドロップしたフレームとビットレートを集計します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:108
+msgid "Open configurations folder"
+msgstr "設定フォルダーを開く"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:109
+msgid "Shows the folder where VLC keeps its settings."
+msgstr "VLCが設定を保存しているフォルダーを表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:109
+msgid "Opened"
+msgstr "開きました"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:110
+msgid "Reset all settings"
+msgstr "すべての設定をリセット"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:111
+msgid "Puts every setting back to its default value."
+msgstr "すべての設定をデフォルト値に戻します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:112
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:266
+msgid "Confirm"
+msgstr "確認"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:116
+msgid "Developer Options"
+msgstr "開発者向けオプション"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:118
+msgid "Write to the system log"
+msgstr "システムログに書き込む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:119
+msgid "Sends VLC messages to the log of your operating system."
+msgstr "VLCのメッセージをOSのログに送ります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:120
+msgid "Include debug messages in the system log"
+msgstr "システムログにデバッグメッセージを含める"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:121
+msgid "Adds detailed debug output to the system log."
+msgstr "詳細なデバッグ出力をシステムログに追加します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:123
+msgid "System log identity"
+msgstr "システムログの識別名"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:123
+msgid "The name VLC uses in the system log."
+msgstr "VLCがシステムログで使う名前です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:125
+msgid "System log facility"
+msgstr "システムログのファシリティ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:125
+msgid "The system log category VLC writes to."
+msgstr "VLCが書き込むシステムログの分類です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:139
+msgid "Skin"
+msgstr "スキン"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:141
+msgid "Use a custom skin"
+msgstr "カスタムスキンを使用"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:141
+msgid ""
+"Replaces the standard look with a skin file. Takes effect after a restart."
+msgstr "標準の外観をスキンファイルで置き換えます。再起動後に有効になります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:142
+msgid "Skin file"
+msgstr "スキンファイル"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:142
+msgid "The skin to load, a .vlt or .xml file."
+msgstr "読み込むスキン (.vlt または .xml ファイル) です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:149
+msgid "Play video inside main window"
+msgstr "メインウィンドウ内でビデオを再生"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:150
+msgid "Shows video in the main window instead of a separate one."
+msgstr "別ウィンドウではなくメインウィンドウにビデオを表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:151
+msgid "Resize window to fit video"
+msgstr "ウィンドウをビデオに合わせる"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:152
+msgid "Changes the window size to match the size of the video."
+msgstr "ウィンドウのサイズをビデオのサイズに合わせます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:154
+msgid "Keep window above other windows"
+msgstr "ウィンドウを常に最前面に表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:155
+msgid "Keeps the video window in front even when another app is active."
+msgstr "ほかのアプリを使っているときもビデオウィンドウを手前に表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:156
+msgid "Show window decorations"
+msgstr "ウィンドウの装飾を表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:157
+msgid "Shows the title bar and border of the operating system."
+msgstr "OSのタイトルバーと枠を表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:158
+msgid "Show the file name in the title bar"
+msgstr "タイトルバーにファイル名を表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:159
+msgid "Uses the name of the playing file as the window title."
+msgstr "再生中のファイル名をウィンドウのタイトルにします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:160
+msgid "Open fullscreen on"
+msgstr "全画面表示に使う画面"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:161
+msgid "The screen that fullscreen video appears on."
+msgstr "全画面のビデオを表示する画面です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:165
+msgid "Playback Controls"
+msgstr "再生コントロール"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:167
+msgid "Start in compact mode"
+msgstr "コンパクトモードで起動"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:168
+msgid "Opens VLC with a smaller control bar."
+msgstr "小さいコントロールバーでVLCを開きます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:169
+msgid "Auto-hide the controls"
+msgstr "コントロールを自動的に隠す"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:170
+msgid "Hides the controls over the video when the mouse stops moving."
+msgstr "マウスが止まるとビデオ上のコントロールを隠します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:172
+msgid "Hide after"
+msgstr "隠すまでの時間"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "0 s"
+msgstr "0 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+msgid "5 s"
+msgstr "5 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:652
+msgid "10 s"
+msgstr "10 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:176
+msgid "Show controls in fullscreen"
+msgstr "全画面表示でコントロールを表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:177
+msgid "Shows the control bar when you move the mouse in fullscreen."
+msgstr "全画面表示でマウスを動かすとコントロールバーを表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:181
+msgid "Notifications and System Tray"
+msgstr "通知とシステムトレイ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:183
+msgid "Show a system tray icon"
+msgstr "システムトレイアイコンを表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:184
+msgid "Keeps a VLC icon in the notification area."
+msgstr "通知領域にVLCのアイコンを表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:185
+msgid "Start minimized to the tray"
+msgstr "トレイに最小化して起動"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:186
+msgid "Opens VLC as a tray icon without a window."
+msgstr "ウィンドウを開かず、トレイアイコンとしてVLCを起動します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:188
+msgid "Show a popup when the track changes"
+msgstr "トラックの変更時にポップアップを表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:189
+msgid "Shows the title of the next track in a small notification."
+msgstr "次のトラックのタイトルを小さな通知で表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:195
+msgid "Show the playlist as a tree"
+msgstr "プレイリストをツリー表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:196
+msgid "Groups playlist items by folder and album."
+msgstr "プレイリストの項目をフォルダーとアルバムでまとめます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:203
+msgid "Window opacity"
+msgstr "ウィンドウの不透明度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:205
+msgid "Pause video when window is minimized"
+msgstr "ウィンドウの最小化時にビデオを一時停止"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:206
+msgid "Bring VLC to the front when playback starts"
+msgstr "再生開始時にVLCを手前に表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:207
+msgid "Moves the window in front of other apps when this kind of media starts."
+msgstr "この種類のメディアを再生し始めると、ウィンドウをほかのアプリの手前に移動します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:208
+msgid "Show the file browser inside the open dialog"
+msgstr "「開く」ダイアログ内にファイルブラウザーを表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:209
+msgid "Allow the app icon to change"
+msgstr "アプリアイコンの変更を許可"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:210
+msgid "Fullscreen controls opacity"
+msgstr "全画面コントロールの不透明度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:212
+msgid "Fullscreen controls sensitivity"
+msgstr "全画面コントロールの感度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:213
+msgid "How far the mouse has to move before the controls show up."
+msgstr "コントロールが表示されるまでにマウスを動かす距離です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:221
+msgid "Privacy"
+msgstr "プライバシー"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:222
+msgid "Privacy Settings"
+msgstr "プライバシー設定"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:227
+msgid "History"
+msgstr "履歴"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:230
+msgid "Lists what you played lately on the home page."
+msgstr "最近再生したものをホームページに表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:231
+msgid "Clear history now"
+msgstr "今すぐ履歴を消去"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:232
+msgid "Forgets recently played items and saved positions."
+msgstr "最近再生した項目と保存した再生位置を消去します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:233
+msgid "Cleared"
+msgstr "消去しました"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:239
+msgid "Fetch titles and cover art from the internet"
+msgstr "インターネットからタイトルとカバーアートを取得"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:240
+msgid "Looks up missing titles and artwork online."
+msgstr "足りないタイトルとアートワークをオンラインで探します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:241
+msgid "Submit played tracks to last.fm"
+msgstr "再生したトラックをlast.fmに送信"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:242
+msgid "Shares the music you play with your last.fm profile."
+msgstr "再生した音楽をlast.fmのプロフィールと共有します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:243
+msgid "Last.fm username"
+msgstr "Last.fm のユーザー名"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:243
+msgid "The account your tracks are submitted to."
+msgstr "トラックの送信先アカウントです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:245
+msgid "Last.fm password"
+msgstr "Last.fm のパスワード"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:245
+msgid "The password of that account."
+msgstr "そのアカウントのパスワードです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:247
+msgid "Last.fm submission URL"
+msgstr "Last.fm の送信先URL"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:248
+msgid "Only change this to submit to a compatible service."
+msgstr "互換サービスに送信する場合にのみ変更してください。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:257
+msgid "Mouse, Keyboard & Remote Controls"
+msgstr "マウス、キーボード、リモコン"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:264
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:100
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:54
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:151
+msgid "Defaults"
+msgstr "デフォルト"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:264
+msgid "Edit Keyboard Shortcuts"
+msgstr "キーボードショートカットを編集"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:265
+msgid "Reset all shortcuts"
+msgstr "すべてのショートカットをリセット"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:266
+msgid "Done"
+msgstr "完了"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:270
+msgid "Skip Amounts"
+msgstr "スキップする長さ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:272
+msgid "Very short skip"
+msgstr "ごく短いスキップ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:273
+msgid "Short skip"
+msgstr "短いスキップ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:274
+msgid "Medium skip"
+msgstr "中程度のスキップ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:275
+msgid "Long skip"
+msgstr "長いスキップ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:279
+msgid "Mouse"
+msgstr "マウス"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:281
+msgid "Scroll wheel"
+msgstr "スクロールホイール"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:282
+msgid "Horizontal scroll"
+msgstr "横スクロール"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:286
+msgid "Remotes"
+msgstr "リモコン"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:288
+msgid "Web remote control"
+msgstr "Webリモコン"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:289
+msgid ""
+"Lets a browser on another device control VLC. Takes effect after a restart."
+msgstr "ほかのデバイスのブラウザーからVLCを操作できるようにします。再起動後に有効になります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:292
+msgid "The web remote only works with a password."
+msgstr "Webリモコンはパスワードを設定した場合のみ使えます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:299
+msgid "Common Shortcuts"
+msgstr "よく使うショートカット"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:303
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:36
+msgid "Play / Pause"
+msgstr "再生 / 一時停止"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:304
+msgid "Toggle fullscreen"
+msgstr "全画面表示の切り替え"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:305
+msgid "Leave fullscreen"
+msgstr "全画面表示を終了"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:309
+msgid "Very short skip forward"
+msgstr "ごく短く先に進む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:310
+msgid "Short skip forward"
+msgstr "少し先に進む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:311
+msgid "Medium skip forward"
+msgstr "先に進む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:312
+msgid "Next item"
+msgstr "次の項目"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:313
+msgid "Previous item"
+msgstr "前の項目"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:326
+msgid "Playback Settings"
+msgstr "再生設定"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:333
+msgid "Continue where you left off"
+msgstr "前回の続きから再生"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:334
+msgid "Starts a file you watched before at the point where you stopped."
+msgstr "以前見たファイルを、停止した位置から再生します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:335
+msgid "Start playing as soon as a file opens"
+msgstr "ファイルを開いたらすぐに再生"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:336
+msgid "Plays a file right away instead of waiting for you to press play."
+msgstr "再生ボタンを押すのを待たずに、すぐにファイルを再生します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:337
+msgid "Default playback speed"
+msgstr "デフォルトの再生速度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:340
+msgid "Pause when another app uses audio"
+msgstr "ほかのアプリが音声を使うときに一時停止"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:341
+msgid "Pauses during calls and other apps that play sound."
+msgstr "通話中や、ほかのアプリが音を鳴らしている間は一時停止します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:347
+msgid "Preferred video quality"
+msgstr "優先するビデオ画質"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:348
+msgid "The quality VLC picks for streams that offer several."
+msgstr "複数の画質があるストリームでVLCが選ぶ画質です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:349
+msgid "Preferred menu language"
+msgstr "優先するメニュー言語"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:350
+msgid ""
+"The language VLC picks for DVD and Blu-ray menus, as a comma separated list "
+"of language codes."
+msgstr "VLCがDVDとBlu-rayのメニューに使う言語です。言語コードをカンマ区切りで指定します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:351
+msgid "Default audio track"
+msgstr "デフォルトのオーディオトラック"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:352
+msgid ""
+"The number of the audio track to play first, counting from 0. -1 lets VLC "
+"choose."
+msgstr "最初に再生するオーディオトラックの番号 (0から数えます) です。-1にするとVLCが選びます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:353
+msgid "Default subtitle track"
+msgstr "デフォルトの字幕トラック"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:354
+msgid ""
+"The number of the subtitle track to show first, counting from 0. -1 lets VLC "
+"choose."
+msgstr "最初に表示する字幕トラックの番号 (0から数えます) です。-1にするとVLCが選びます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:358
+msgid "Order"
+msgstr "再生順"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:361
+msgid "Plays the current item or the whole list again when it ends."
+msgstr "終わったら、現在の項目またはリスト全体をもう一度再生します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:362
+msgid "Plays the items of a list in random order."
+msgstr "リストの項目をランダムな順番で再生します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:363
+msgid "Stop after each item"
+msgstr "項目ごとに停止"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:364
+msgid "Stops instead of moving on to the next item."
+msgstr "次の項目に進まずに停止します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:365
+msgid "When playback finishes"
+msgstr "再生終了時"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:365
+msgid "What VLC does when the last item ends."
+msgstr "最後の項目が終わったときのVLCの動作です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:370
+msgid "Seeking"
+msgstr "シーク"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:372
+msgid "Seek precisely"
+msgstr "正確にシーク"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:373
+msgid "Jumps to the exact frame, which can take a little longer."
+msgstr "正確なフレームに移動します。少し時間がかかることがあります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:377
+msgid "Files & Discs"
+msgstr "ファイルとディスク"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:379
+msgid "Default optical drive"
+msgstr "デフォルトの光学ドライブ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:379
+msgid "The drive VLC opens when you play a disc."
+msgstr "ディスクを再生するときにVLCが開くドライブです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:380
+msgid "Repair damaged AVI files"
+msgstr "破損したAVIファイルを修復"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:381
+msgid "Rebuilds a broken AVI index so you can seek in the file."
+msgstr "壊れたAVIインデックスを再構築して、ファイル内でシークできるようにします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:382
+msgid "Load matching .mkv files from the same folder"
+msgstr "同じフォルダーにある対応する .mkv ファイルを読み込む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:383
+msgid "Opens the other parts of a split MKV file automatically."
+msgstr "分割されたMKVファイルの残りの部分を自動的に開きます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:390
+msgid "Time-shift buffer folder"
+msgstr "タイムシフトバッファーのフォルダー"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:391
+msgid "Where VLC stores live streams so you can pause and rewind them."
+msgstr "ライブストリームを一時停止や巻き戻しできるように、VLCが保存する場所です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:406
+msgid "Turn this off to play only the sound of video files."
+msgstr "オフにすると、ビデオファイルの音声だけを再生します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:407
+msgid "Start videos in fullscreen"
+msgstr "ビデオを全画面表示で開始"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:407
+msgid "Opens every video in fullscreen."
+msgstr "すべてのビデオを全画面表示で開きます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:408
+msgid "Stop the screensaver during playback"
+msgstr "再生中はスクリーンセーバーを止める"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:409
+msgid "Keeps the screen awake while a video plays."
+msgstr "ビデオの再生中は画面をオフにしません。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:410
+msgid "Play video as desktop wallpaper"
+msgstr "ビデオをデスクトップの壁紙として再生"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:411
+msgid "Shows the video behind your desktop icons."
+msgstr "デスクトップのアイコンの後ろにビデオを表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:422
+msgid "Reset picture"
+msgstr "画像をリセット"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:429
+msgid ""
+"Removes the comb lines that interlaced video shows on a computer screen."
+msgstr "インターレースのビデオがコンピューターの画面に表示する櫛状の縞を取り除きます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:430
+msgid "Method"
+msgstr "方式"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:430
+msgid "The filter used to deinterlace."
+msgstr "デインターレースに使うフィルターです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:434
+msgid "Framing"
+msgstr "画面の形"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:436
+msgid "The shape VLC gives the picture."
+msgstr "VLCが画像に与える縦横比です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:441
+msgid "Cuts the picture to this shape, for example to remove black bars."
+msgstr "黒帯を取り除くなどのために、画像をこの形に切り取ります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:447
+msgid "Scale video to the window"
+msgstr "ビデオをウィンドウに合わせる"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:447
+msgid "Grows or shrinks the video to fill the window."
+msgstr "ウィンドウいっぱいになるようにビデオを拡大、縮小します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:448
+msgid "The size of the video relative to its own resolution."
+msgstr "元の解像度に対するビデオのサイズです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:452
+msgid "Position in the window"
+msgstr "ウィンドウ内の位置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:453
+msgid "Where the video sits when it does not fill the window."
+msgstr "ビデオがウィンドウいっぱいにならないときの表示位置です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:457
+msgid "Snapshots"
+msgstr "スナップショット"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:459
+msgid "Save to"
+msgstr "保存先"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:459
+msgid "The folder for snapshots."
+msgstr "スナップショットを保存するフォルダーです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:460
+msgid "File name prefix"
+msgstr "ファイル名の接頭辞"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:460
+msgid "Text at the start of every snapshot file name."
+msgstr "スナップショットのファイル名の先頭に付けるテキストです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:462
+msgid "The image format of snapshots."
+msgstr "スナップショットの画像形式です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:463
+msgid "Number files sequentially"
+msgstr "ファイルに連番を付ける"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:464
+msgid "Adds 1, 2, 3 to file names instead of the time."
+msgstr "ファイル名に時刻ではなく 1, 2, 3 を付けます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:465
+msgid "Show a preview after capture"
+msgstr "撮影後にプレビューを表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:466
+msgid "Shows the snapshot in the corner for a moment."
+msgstr "スナップショットを画面の隅に少しの間表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:473
+msgid "Custom aspect ratios"
+msgstr "カスタムアスペクト比"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:474
+msgid "Extra ratios for the aspect ratio menu, separated by commas."
+msgstr "アスペクト比メニューに追加する比率です。カンマで区切ります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:476
+msgid "Custom crop ratios"
+msgstr "カスタムクロッピング比"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:477
+msgid "Extra ratios for the crop menu, separated by commas."
+msgstr "クロッピングメニューに追加する比率です。カンマで区切ります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:480
+msgid "Only change this if your screen has pixels that are not square."
+msgstr "画面のピクセルが正方形でない場合にのみ変更してください。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:496
+msgid "Turn this off to play videos without sound."
+msgstr "オフにすると、ビデオを音声なしで再生します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:497
+msgid "Where the sound plays."
+msgstr "音声を出力する場所です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:503
+msgid "Maximum volume"
+msgstr "最大音量"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:505
+msgid "Startup volume"
+msgstr "起動時の音量"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:505
+msgid "The volume VLC starts with."
+msgstr "VLC起動時の音量です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:506
+msgid "Volume step"
+msgstr "音量の変化量"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:507
+msgid "How much the volume changes per key press or scroll step."
+msgstr "キーを1回押すか、1段スクロールしたときに変わる音量です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:512
+msgid "Loudness"
+msgstr "ラウドネス"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:514
+msgid "Normalize loudness"
+msgstr "ラウドネスを正規化"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:515
+msgid "Evens out the volume between quiet and loud files."
+msgstr "小さいファイルと大きいファイルの音量差をなくします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:516
+msgid "Target level"
+msgstr "目標レベル"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:516
+msgid "How loud normalized audio gets."
+msgstr "正規化した音声の大きさです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:519
+msgid "Uses the loudness stored in music files to even out the volume."
+msgstr "音楽ファイルに保存されたラウドネスを使って音量をそろえます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:520
+msgid "Replay gain preamp"
+msgstr "再生ゲインのプリアンプ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:521
+msgid "Extra gain for files with replay gain information."
+msgstr "再生ゲイン情報のあるファイルに加えるゲインです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:528
+msgid "Turns the equalizer below on or off."
+msgstr "下のイコライザーをオンまたはオフにします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:530
+msgid "Sets every band at once for a kind of music."
+msgstr "音楽の種類に合わせて全バンドを一度に設定します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:532
+msgid "Two-pass"
+msgstr "2パス"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:532
+msgid "Runs the equalizer twice for a stronger effect."
+msgstr "イコライザーを2回かけて効果を強めます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:533
+msgid "Spatial audio"
+msgstr "空間オーディオ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:534
+msgid "Makes the sound seem to come from around you."
+msgstr "周囲から音が聞こえるようにします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:535
+msgid "Stereo widening"
+msgstr "ステレオ拡張"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:536
+msgid "Spreads the left and right channels further apart."
+msgstr "左右のチャンネルの広がりを大きくします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:538
+msgid "Brings loud and quiet parts closer together."
+msgstr "大きい部分と小さい部分の音量差を縮めます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:539
+msgid "Pitch shift"
+msgstr "ピッチシフト"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:539
+msgid "Raises or lowers the pitch in semitones."
+msgstr "ピッチを半音単位で上げ下げします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:541
+msgid "Chorus/flanger"
+msgstr "コーラス/フランジャー"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:541
+msgid "Adds a sweeping, doubled sound."
+msgstr "うねりのある重なった音を加えます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:542
+msgid "Removes the voice from many songs."
+msgstr "多くの曲からボーカルを取り除きます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:548
+msgid "Preferred audio language"
+msgstr "優先するオーディオ言語"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:549
+msgid ""
+"The language VLC picks when a file has several audio tracks, as a comma "
+"separated list of language codes."
+msgstr "ファイルに複数のオーディオトラックがあるときにVLCが選ぶ言語です。言語コードをカンマ区切りで指定します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:550
+msgid "Audio delay"
+msgstr "オーディオの遅延"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:550
+msgid "Shifts the sound to match the picture."
+msgstr "音声をずらして映像に合わせます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:557
+msgid "An animation that plays along with music."
+msgstr "音楽に合わせて動くアニメーションです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:564
+msgid "Output module"
+msgstr "出力モジュール"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:564
+msgid "The audio system VLC plays through."
+msgstr "VLCが音声の再生に使うオーディオシステムです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:565
+msgid "Pass compressed audio to the receiver"
+msgstr "圧縮されたオーディオをレシーバーに渡す"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:566
+msgid "Lets an AV receiver decode Dolby and DTS sound itself."
+msgstr "ドルビーやDTSの音声をAVレシーバー側でデコードさせます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:567
+msgid "Detect Dolby Surround"
+msgstr "ドルビーサラウンドを検出"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:568
+msgid "Decodes surround sound hidden in stereo tracks."
+msgstr "ステレオトラックに含まれるサラウンド音声をデコードします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:569
+msgid "Tells the operating system what kind of sound VLC plays."
+msgstr "VLCが再生する音声の種類をOSに伝えます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:577
+msgid "Subtitle Settings"
+msgstr "字幕の設定"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:582
+msgid "Tracks & Languages"
+msgstr "トラックと言語"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:584
+msgid "Shows subtitles when a file has them."
+msgstr "ファイルに字幕があれば表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:585
+msgid "Preferred language"
+msgstr "優先する言語"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:586
+msgid ""
+"The language VLC picks when a file has several subtitle tracks, as a comma "
+"separated list of language codes."
+msgstr "ファイルに複数の字幕トラックがあるときにVLCが選ぶ言語です。言語コードをカンマ区切りで指定します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:587
+msgid "Text encoding"
+msgstr "テキストのエンコーディング"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:587
+msgid "Change this if subtitle characters show up garbled."
+msgstr "字幕が文字化けする場合に変更してください。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:591
+msgid "Loading Subtitles"
+msgstr "字幕の読み込み"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:593
+msgid "Load subtitle files automatically"
+msgstr "字幕ファイルを自動的に読み込む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:594
+msgid "Looks for subtitle files next to the video."
+msgstr "ビデオと同じ場所にある字幕ファイルを探します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:595
+msgid "File name matching"
+msgstr "ファイル名の照合"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:596
+msgid "How closely a subtitle file name must match the video name."
+msgstr "字幕のファイル名がビデオの名前にどこまで一致する必要があるかです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:597
+msgid "Any title"
+msgstr "任意のタイトル"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:598
+msgid "Contains title"
+msgstr "タイトルを含む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:598
+msgid "Title with extra characters"
+msgstr "タイトルと追加の文字"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:599
+msgid "Exact title match"
+msgstr "タイトルと完全一致"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:607
+msgid "The font for subtitle text."
+msgstr "字幕テキストのフォントです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:608
+msgid "The size of subtitle text relative to the video."
+msgstr "ビデオに対する字幕テキストのサイズです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:612
+msgid "Bold"
+msgstr "太字"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:613
+msgid "Text color"
+msgstr "文字の色"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:631
+msgid "Vertical position"
+msgstr "垂直位置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:632
+msgid "Distance of the subtitles from the bottom of the video."
+msgstr "ビデオの下端から字幕までの距離です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:636
+msgid "Timing"
+msgstr "タイミング"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "-5 s"
+msgstr "-5 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "+5 s"
+msgstr "+5 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:644
+msgid "On-Screen Messages"
+msgstr "オンスクリーンメッセージ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:646
+msgid "Show feedback for shortcuts"
+msgstr "ショートカットの操作結果を表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:647
+msgid "Shows the new volume, speed or position when you press a shortcut."
+msgstr "ショートカットを押したときに、新しい音量、速度、位置を表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:648
+msgid "Show filename when a video starts"
+msgstr "ビデオの開始時にファイル名を表示"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:649
+msgid "Shows the file name over the video for a moment."
+msgstr "ビデオの上にファイル名を少しの間表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:650
+msgid "Show filename for"
+msgstr "ファイル名の表示時間"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:652
+msgid "1 s"
+msgstr "1 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:660
+msgid "Load subtitles from these folders"
+msgstr "次のフォルダーから字幕を読み込む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:661
+msgid "Extra folders to search for subtitle files, separated by commas."
+msgstr "字幕ファイルを探す追加のフォルダーです。カンマで区切ります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:662
+msgid "The direction of the shadow in degrees."
+msgstr "影の向き (度) です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:664
+msgid "The reading direction of subtitle text."
+msgstr "字幕テキストを読む方向です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:665
+msgid "Monospace font"
+msgstr "等幅フォント"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:666
+msgid "The font for subtitles that need even character widths."
+msgstr "文字幅をそろえる必要がある字幕用のフォントです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:674
+msgid "Playlists, Folders & Files"
+msgstr "プレイリスト、フォルダー、ファイル"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:679
+msgid "Opening Files"
+msgstr "ファイルを開く"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:681
+msgid "Only allow one VLC window"
+msgstr "VLCのウィンドウを1つだけ許可"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:682
+msgid "Opens new files in the window that is already running."
+msgstr "新しいファイルを、すでに実行中のウィンドウで開きます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:683
+msgid "Apply to files opened from the file manager"
+msgstr "ファイルマネージャーから開いたファイルにも適用"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:684
+msgid "Also reuses the window for files you double click."
+msgstr "ダブルクリックしたファイルにも同じウィンドウを使います。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:686
+msgid "Add to the playlist instead of replacing it"
+msgstr "置き換えずにプレイリストに追加"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:687
+msgid "Queues new files behind what is playing."
+msgstr "新しいファイルを再生中のものの後ろに追加します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:689
+msgid "When opening a folder"
+msgstr "フォルダーを開くとき"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:689
+msgid "Whether files in subfolders are added too."
+msgstr "サブフォルダー内のファイルも追加するかどうかです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:691
+msgid "Lists files and folders whose name starts with a dot."
+msgstr "名前がドットで始まるファイルとフォルダーを表示します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:695
+msgid "Metadata & Artwork"
+msgstr "メタデータとアートワーク"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:697
+msgid "Fetch titles and artwork"
+msgstr "タイトルとアートワークの取得"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:698
+msgid "Where VLC gets titles and cover art for your media."
+msgstr "VLCがメディアのタイトルとカバーアートを取得する場所です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:699
+msgid "From the file only"
+msgstr "ファイルからのみ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:700
+msgid "From the file and the internet"
+msgstr "ファイルとインターネットから"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:701
+msgid "Use the media library"
+msgstr "メディアライブラリを使用"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:702
+msgid ""
+"Indexes your folders so videos and music show up on the home page. Takes "
+"effect after a restart."
+msgstr "フォルダーをインデックス化して、ビデオと音楽をホームページに表示します。再起動後に有効になります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:709
+msgid "Ignored file extensions"
+msgstr "除外する拡張子"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:710
+msgid "File types skipped when a folder is opened, separated by commas."
+msgstr "フォルダーを開いたときに読み飛ばすファイルの種類です。カンマで区切ります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:718
+msgid "Network Connections & Security"
+msgstr "ネットワーク接続とセキュリティ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:723
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:725
+msgid "Buffering"
+msgstr "バッファリング"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:726
+msgid "How much VLC loads ahead. Choose Custom to set each source below."
+msgstr "VLCが先読みする量です。「カスタム」を選ぶと、下でソースごとに設定できます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:727
+msgid "Local files"
+msgstr "ローカルファイル"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:729
+msgid "Network streams"
+msgstr "ネットワークストリーム"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:730
+msgid "Live capture"
+msgstr "ライブキャプチャー"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:734
+msgid "Proxy"
+msgstr "プロキシー"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:736
+msgid "The proxy for web streams, as http://host:port/."
+msgstr "Webストリーム用のプロキシーです。http://host:port/ の形式で指定します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:737
+msgid "System proxy"
+msgstr "システムのプロキシー"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:738
+msgid "Only needed if the proxy asks for one."
+msgstr "プロキシーで必要な場合にのみ入力してください。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:742
+msgid "Security"
+msgstr "セキュリティ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:744
+msgid "Verify certificates against the system trust store"
+msgstr "システムの証明書ストアで証明書を検証"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:745
+msgid "Trusts the certificates your system trusts for secure streams."
+msgstr "セキュアなストリームでは、システムが信頼する証明書を信頼します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:746
+msgid "Cipher preference"
+msgstr "暗号の優先設定"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:747
+msgid "Stricter settings refuse older encryption that some servers still use."
+msgstr "厳しい設定にすると、一部のサーバーがまだ使っている古い暗号化を拒否します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:754
+msgid "Network timeout"
+msgstr "ネットワークのタイムアウト"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:754
+msgid "How long VLC waits for a server before giving up."
+msgstr "VLCがあきらめるまでサーバーを待つ時間です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:762
+msgid "Performance"
+msgstr "パフォーマンス"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:763
+msgid "Performance Settings"
+msgstr "パフォーマンスの設定"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:771
+msgid "Lets the graphics card decode video to save power."
+msgstr "グラフィックカードでビデオをデコードして電力を節約します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:772
+msgid "Video post-processing"
+msgstr "ビデオの後処理"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:773
+msgid ""
+"Smooths out blocky compression artefacts. Applies when the post-processing "
+"filter is used."
+msgstr "圧縮によるブロックノイズを滑らかにします。後処理フィルターを使う場合に適用されます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:775
+msgid "Skip the H.264 loop filter"
+msgstr "H.264のループフィルターをスキップ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:776
+msgid "Speeds up H.264 decoding on slow computers at some cost to quality."
+msgstr "画質を多少犠牲にして、遅いコンピューターでのH.264デコードを速くします。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:777
+msgid "Decoding threads"
+msgstr "デコードのスレッド数"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:778
+msgid "How many processor threads decode video. 0 picks a number for you."
+msgstr "ビデオのデコードに使うプロセッサーのスレッド数です。0にすると自動で決めます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:782
+msgid "Smooth Playback"
+msgstr "滑らかな再生"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:784
+msgid "Drop frames when the system can't keep up"
+msgstr "処理が追いつかないときはフレームを落とす"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:785
+msgid "Skip frames when decoding"
+msgstr "デコード時にフレームをスキップ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:786
+msgid "Lets the decoder skip frames on slow computers."
+msgstr "遅いコンピューターではデコーダーにフレームをスキップさせます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:792
+msgid "Developer"
+msgstr "開発者"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:794
+msgid "Decoder"
+msgstr "デコーダー"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:794
+msgid "The decoders VLC tries first, as a comma separated list."
+msgstr "VLCが最初に試すデコーダーです。カンマ区切りで指定します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:796
+msgid "Follows the clock of a live source to avoid drift."
+msgstr "ずれを防ぐためにライブソースのクロックに合わせます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:797
+msgid "How far the clock may drift before VLC corrects it."
+msgstr "VLCが補正するまでに許容するクロックのずれです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:799
+msgid "Clock reference averaging"
+msgstr "クロックリファレンスの平均化"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:799
+msgid "How many clock samples VLC averages."
+msgstr "VLCが平均を取るクロックのサンプル数です。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:807
+msgid "Recording, Casting & Streaming Out"
+msgstr "録画、キャスト、ストリーム出力"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:814
+msgid "Save recordings to"
+msgstr "録画の保存先"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:814
+msgid "The folder for recordings."
+msgstr "録画を保存するフォルダーです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:815
+msgid "Record without re-encoding when possible"
+msgstr "可能な場合は再エンコードせずに録画"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:819
+msgid "Casting"
+msgstr "キャスト"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:821
+msgid "Cast quality"
+msgstr "キャストの品質"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:822
+msgid "Lower quality casts more smoothly over a slow network."
+msgstr "品質を下げると、遅いネットワークでも滑らかにキャストできます。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:828
+msgid "Play locally while streaming"
+msgstr "ストリーミング中もローカルで再生"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:829
+msgid "Include audio"
+msgstr "オーディオを含める"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:830
+msgid "Include video"
+msgstr "ビデオを含める"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:832
+msgid "Encoding preset"
+msgstr "エンコードのプリセット"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:833
+msgid "Slower presets give better quality for the same file size."
+msgstr "遅いプリセットほど、同じファイルサイズで画質が良くなります。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:834
+msgid "Tuning"
+msgstr "チューニング"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:834
+msgid "Tunes the encoder for a kind of content."
+msgstr "コンテンツの種類に合わせてエンコーダーを調整します。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:841
+msgid "Cast port"
+msgstr "キャストのポート"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:841
+msgid "The port cast devices connect to."
+msgstr "キャスト先のデバイスが接続するポートです。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:849
+msgid "Add-ons & Scripts"
+msgstr "アドオンとスクリプト"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:854
+msgid "Add-ons"
+msgstr "アドオン"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:857
+msgid "Load add-ons on startup"
+msgstr "起動時にアドオンを読み込む"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:349
+msgid "Current screen"
+msgstr "現在の画面"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:357
+msgid "Repeat one"
+msgstr "1曲リピート"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:381
+msgid "Box"
+msgstr "ボックス"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:672
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:82
+#: modules/gui/qt/util/color_scheme_model.cpp:25
+msgid "Light"
+msgstr "ライト"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:699
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:186
+msgid "Custom color"
+msgstr "カスタムカラー"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:757
+msgid "Remember last volume"
+msgstr "前回の音量を記憶"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:797
+msgid "Always starts at:"
+msgstr "常にこの音量で起動:"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:818
+msgid "Startup volume level"
+msgstr "起動時の音量レベル"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:33
+msgid "Add Subtitles"
+msgstr "字幕を追加"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:67
+msgid "To This File"
+msgstr "このファイルに"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:68
+msgid "To This Folder"
+msgstr "このフォルダーに"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:69
+msgid "To the Play Queue"
+msgstr "再生キューに"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:72
+msgid "Add subtitles to"
+msgstr "字幕の追加先"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:79
+msgid "From Computer"
+msgstr "コンピューターから"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:80
+msgid "From OpenSubtitles"
+msgstr "OpenSubtitles から"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:81
+msgid "From Link ..."
+msgstr "リンクから..."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:84
+msgid "Subtitle source"
+msgstr "字幕の取得元"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:93
+msgid "Choose a folder"
+msgstr "フォルダーを選択"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:147
+msgid ""
+"Nothing is playing. Play a file first, or add subtitles to a folder or to "
+"the play queue."
+msgstr "何も再生していません。先にファイルを再生するか、フォルダーか再生キューに字幕を追加してください。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:149
+msgid "Paste a link to a subtitle file (.srt, .vtt, .ass)."
+msgstr "字幕ファイル (.srt, .vtt, .ass) へのリンクを貼り付けてください。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:151
+msgid "The play queue is empty."
+msgstr "再生キューは空です。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:153
+msgid "No videos in this folder."
+msgstr "このフォルダーにビデオはありません。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:154
+msgid "No subtitles found."
+msgstr "字幕が見つかりません。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:171
+msgid "OpenSubtitles"
+msgstr "OpenSubtitles"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:172
+msgid ""
+"VLsub searches OpenSubtitles for the playing file and loads the subtitles "
+"you pick."
+msgstr "VLsubは再生中のファイルの字幕をOpenSubtitlesで検索し、選んだ字幕を読み込みます。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:178
+msgid "Search OpenSubtitles"
+msgstr "OpenSubtitles を検索"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:313
+msgid "Change subtitle for %1"
+msgstr "%1 の字幕を変更"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:329
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:371
+msgid "No subtitle"
+msgstr "字幕なし"
+
+#: modules/gui/qt/dialogs/subtitles/subtitles_model.cpp:320
+msgid "Subtitles Folder"
+msgstr "字幕フォルダー"
+
+#: modules/gui/qt/dialogs/extended/extended.cpp:52
+msgid "Effects and Filters"
+msgstr "エフェクトとフィルター"
+
+#: modules/gui/qt/dialogs/extended/qml/EffectsExpander.qml:59
+msgid "Collapse Settings"
+msgstr "設定を折りたたむ"
+
+#: modules/gui/qt/dialogs/extended/qml/EffectsExpander.qml:59
+msgid "Expand Settings"
+msgstr "設定を展開"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:119
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:124
+msgid "Audio Language"
+msgstr "オーディオ言語"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:130
+msgid "Mix Mode"
+msgstr "ミックスモード"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:151
+msgid "Audio Track Delay"
+msgstr "オーディオトラックの遅延"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:248
+msgid "RMS / Peak"
+msgstr "RMS / ピーク"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:273
+msgid "Knee Radius"
+msgstr "ニー半径"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:279
+msgid "Makeup Gain"
+msgstr "メイクアップゲイン"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:336
+msgid "Delay Time"
+msgstr "遅延時間"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:341
+msgid "Feedback Gain"
+msgstr "フィードバックゲイン"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:363
+msgid "Adjust Pitch"
+msgstr "ピッチを調整"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:366
+msgid "semitones"
+msgstr "半音"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:96
+msgid "Loud and then Quiet Movies"
+msgstr "音量差の大きい映画"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:137
+msgid "Custom Preset %1"
+msgstr "カスタムプリセット %1"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:205
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:323
+msgid "Default Preset"
+msgstr "デフォルトのプリセット"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:241
+msgid "Open Advanced Settings"
+msgstr "詳細設定を開く"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:297
+msgid "New Preset"
+msgstr "新しいプリセット"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:340
+msgid "Remove Preset"
+msgstr "プリセットを削除"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:47
+msgid "Show Statistics"
+msgstr "統計を表示"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:69
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:80
+msgid "Sleep Timer"
+msgstr "スリープタイマー"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "15 minutes"
+msgstr "15 分"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "30 minutes"
+msgstr "30 分"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "45 minutes"
+msgstr "45 分"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:77
+msgid "1 hour"
+msgstr "1 時間"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:77
+msgid "2 hours"
+msgstr "2 時間"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:86
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:99
+msgid "Audio Visualizer"
+msgstr "オーディオビジュアライザー"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:107
+msgid "Speed"
+msgstr "速度"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:75
+msgid "Subtitle Track Delay"
+msgstr "字幕トラックの遅延"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:96
+msgid "Subtitle Duration Factor"
+msgstr "字幕の表示時間の倍率"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:112
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:118
+msgid "Embedded Sub Format"
+msgstr "埋め込み字幕の書式"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:123
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:128
+msgid "Subtitle Font"
+msgstr "字幕のフォント"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:147
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:154
+msgid "Outline Color"
+msgstr "アウトラインの色"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:160
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:165
+msgid "Subtitle Offset"
+msgstr "字幕の位置"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:173
+msgid "Smallest"
+msgstr "最小"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:176
+msgid "Font Size"
+msgstr "フォントサイズ"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:159
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:171
+msgid "Flip"
+msgstr "反転"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:189
+msgid "deg"
+msgstr "度"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:260
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:274
+msgid "Render"
+msgstr "レンダリング先"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:268
+msgid "Local"
+msgstr "ローカル"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:349
+msgid "Sharpen Sigma"
+msgstr "シャープネスのシグマ"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:356
+msgid "Banding Removal Radius"
+msgstr "バンディングノイズ除去の半径"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:364
+msgid "Film Grain Variance"
+msgstr "フィルムグレインの分散"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:409
+msgid "Link top and bottom"
+msgstr "上下を連動"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:410
+msgid "Link left and right"
+msgstr "左右を連動"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:479
+msgid "Color Extraction"
+msgstr "色の抽出"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:486
+msgid "Color Threshold"
+msgstr "色の閾値"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:509
+msgid "Negate Colors"
+msgstr "色の反転"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:534
+msgid "Gradient mode"
+msgstr "グラデーションモード"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:545
+msgid "Gradient color"
+msgstr "グラデーションの色"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:565
+msgid "Sepia Intensity"
+msgstr "セピアの強度"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:583
+msgid "Magnification"
+msgstr "拡大"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:600
+msgid "Show text"
+msgstr "テキストを表示"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:609
+msgid "Overlay text"
+msgstr "オーバーレイテキスト"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:614
+msgid "Show logo"
+msgstr "ロゴを表示"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:619
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:623
+msgid "Logo file"
+msgstr "ロゴファイル"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:666
+msgid "Anti-flickering"
+msgstr "アンチフリッカー"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:34
+msgid "Orange"
+msgstr "オレンジ"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:34
+msgid "Cyan"
+msgstr "シアン"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:35
+msgid "Pink"
+msgstr "ピンク"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:35
+msgid "Grey"
+msgstr "グレー"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:60
+msgid "Select your preferred theme and color."
+msgstr "好みのテーマと色を選んでください。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:121
+msgid "Modern"
+msgstr "モダン"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:121
+msgid "Classic"
+msgstr "クラシック"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:124
+msgid "Layout"
+msgstr "レイアウト"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunDialog.qml:145
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:61
+msgid "Welcome to VLC!"
+msgstr "VLCへようこそ！"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunPrivacy.qml:50
+msgid "Choose what VLC may fetch from the Internet."
+msgstr "VLCがインターネットから取得してよいものを選んでください。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunPrivacy.qml:61
+msgid "<p>In order to protect your privacy, <i>VLC media player</i> does <b>not</b> collect personal data or transmit them, not even in anonymized form, to anyone.</p>\n<p>Nevertheless, <i>VLC</i> is able to automatically retrieve information about the media in your play queue from third party Internet-based services. This includes cover art, track names, artist names and other meta-data.</p>\n<p>Consequently, this may entail identifying some of your media files to third party entities. Therefore the <i>VLC</i> developers require your express consent for the media player to access the Internet automatically.</p>\n"
+msgstr "<p>あなたのプライバシーを保護するために <i>VLCメディアプレイヤー</i> は匿名の形式であっても個人的なデータを収集したり、送信したり <b>することはありません。</b> </p>\n<p><i>VLC</i> は第三者のインターネットベースのサービスから、再生キューにあるメディアの情報を自動的に取得することができます。 取得される情報には、アートワーク、トラック名、アーティスト名および、その他のメタデータが含まれます。</p>\n<p>これによって、あなたのメディアファイルが第三者に識別されることがあります。 このため、<i>VLC</i> の開発者はメディアプレイヤーがインターネットにアクセスすることに関して、あなたの明確な同意を必要としています。</p>\n"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:37
+msgid "Seek Backward / Forward"
+msgstr "少し戻る / 進む"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:38
+msgid "Previous / Next Item"
+msgstr "前 / 次の項目"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:39
+msgid "Previous / Next Frame"
+msgstr "前 / 次のフレーム"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:40
+msgid "Cycle Subtitle Track"
+msgstr "字幕トラックを切り替え"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:41
+msgid "Cycle Audio Track"
+msgstr "オーディオトラックを切り替え"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:44
+msgid "Toggle Fullscreen"
+msgstr "全画面表示の切り替え"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:45
+msgid "Increase / Decrease Volume"
+msgstr "音量を上げる / 下げる"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:47
+msgid "Cycle Loop Mode"
+msgstr "ループモードを切り替え"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:48
+msgid "Take a Snapshot"
+msgstr "スナップショットを撮る"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:63
+msgid "Learn the basic keyboard shortcuts."
+msgstr "基本的なキーボードショートカットを覚えましょう。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:200
+msgid "Find the full list in the menu."
+msgstr "すべての一覧はメニューから確認できます。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:71
+msgid ""
+"VLC is a free and open source cross-platform multimedia player and framework "
+"that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and "
+"various streaming protocols."
+msgstr "VLCは、フリーでオープンソースのクロスプラットフォーム対応マルチメディアプレイヤー兼フレームワークです。ほとんどのマルチメディアファイルに加え、DVD、オーディオCD、VCD、さまざまなストリーミングプロトコルを再生できます。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:86
+msgid "Choose a Media Folder to get started with"
+msgstr "まずメディアフォルダーを選んでください"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:87
+msgid "This build of VLC has no media library."
+msgstr "このビルドのVLCにはメディアライブラリがありません。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:117
+msgid "Media folder"
+msgstr "メディアフォルダー"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:31
+#: modules/gui/qt/menus/menus.cpp:900
+msgid "About VLC"
+msgstr "VLCについて"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:174
+msgid ""
+"VLC media player is a free and open source media player, encoder, and "
+"streamer made by the volunteers of the %1 community."
+msgstr "VLC media player は、%1 コミュニティのボランティアが開発した、フリーでオープンソースのメディアプレイヤー、エンコーダー、ストリーミングソフトウェアです。"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:177
+msgid ""
+"VLC uses its internal codecs, works on essentially every popular platform, "
+"and can read almost all files, CDs, DVDs, network streams, capture cards and "
+"other media formats!"
+msgstr "VLCは内蔵のコーデックを使い、主要なプラットフォームのほぼすべてで動作します。ほとんどすべてのファイル、CD、DVD、ネットワークストリーム、キャプチャーカード、その他のメディア形式を読み込めます！"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:179
+msgid "Help and join us!"
+msgstr "ぜひ協力、参加してください！"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:181
+msgid "Interface design by %1, licensed under %2."
+msgstr "インターフェースデザイン: %1 (%2 ライセンス)"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:80
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:111
+msgid "Network URL"
+msgstr "ネットワークURL"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:81
+msgid "You can enter multiple links to load."
+msgstr "複数のリンクを入力して読み込めます。"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:102
+msgid "e.g., https://www.example.com/stream.avi"
+msgstr "例: https://www.example.com/stream.avi"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:129
+msgid "Playlist Name (optional)"
+msgstr "プレイリスト名 (省略可)"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:144
+msgid "e.g., Favorite TV Channels"
+msgstr "例: お気に入りのテレビチャンネル"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:168
+msgid "Music Style"
+msgstr "音楽スタイル"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:525
+msgid "Movies"
+msgstr "映画"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:592
+msgid "Shows"
+msgstr "番組"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:661
+msgid "Work"
+msgstr "作業"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:208
+#: modules/gui/qt/menus/menus.cpp:896
+msgid "Customize Player"
+msgstr "プレイヤーのカスタマイズ"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:328
+msgid ""
+"Drag items around and out of the box below to re-order them. Drag items into "
+"the box to remove them from the player."
+msgstr "項目をドラッグして並べ替えたり、下のボックスから取り出したりできます。ボックスにドラッグした項目はプレイヤーから削除されます。"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:416
+msgid "Control bar layout"
+msgstr "コントロールバーのレイアウト"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:492
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:57
+msgid "Seek Bar"
+msgstr "シークバー"
+
+#: modules/gui/qt/maininterface/qml/LocalTopbar.qml:34
+msgid "Title bar"
+msgstr "タイトルバー"
+
+#: modules/gui/qt/maininterface/qml/LocalTopbar.qml:40
+#: modules/gui/qt/player/qml/TopBar.qml:338
+msgid "VLC Media Player"
+msgstr "VLC Media Player"
+
+#: modules/gui/qt/maininterface/qml/SideNavigationPane.qml:290
+msgid "Add item"
+msgstr "項目を追加"
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:31
+msgid "Open Multiple Files..."
+msgstr "複数のファイルを開く..."
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:32
+msgid "Open Folder..."
+msgstr "フォルダーを開く..."
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:34
+msgid "Open Network Stream..."
+msgstr "ネットワークストリームを開く..."
+
+#: modules/gui/qt/maininterface/qml/LibraryPanel.qml:32
+#: modules/gui/qt/player/qml/TopBar.qml:236
+msgid "Library Panel"
+msgstr "ライブラリパネル"
+
+#: modules/gui/qt/medialibrary/qml/HomeDisplay.qml:124
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:269
+msgid "Listen Again"
+msgstr "もう一度聴く"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:37
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:62
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:56
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:80
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:73
+msgid "Newest First"
+msgstr "新しい順"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:38
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:63
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:57
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:81
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:74
+msgid "Oldest First"
+msgstr "古い順"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:39
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:64
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:58
+#: modules/gui/qt/medialibrary/qml/MusicGenres.qml:60
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:37
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:104
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:85
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:108
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:146
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:75
+msgid "Title A-Z"
+msgstr "タイトル (A-Z)"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:40
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:65
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:59
+#: modules/gui/qt/medialibrary/qml/MusicGenres.qml:61
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:38
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:105
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:86
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:109
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:147
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:76
+msgid "Title Z-A"
+msgstr "タイトル (Z-A)"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:41
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:66
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:62
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:47
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:87
+msgid "Duration Ascending"
+msgstr "長さ (昇順)"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:42
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:67
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:63
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:48
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:88
+msgid "Duration Descending"
+msgstr "長さ (降順)"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:433
+msgid "Latest Streams"
+msgstr "最近のストリーム"
+
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:229
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:221
+#: modules/gui/qt/player/qml/Player.qml:704
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:60
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:77
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:39
+msgid "Artist A-Z"
+msgstr "アーティスト (A-Z)"
+
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:61
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:78
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:40
+msgid "Artist Z-A"
+msgstr "アーティスト (Z-A)"
+
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:79
+msgid "Most Tracks First"
+msgstr "トラック数の多い順"
+
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:80
+msgid "Fewest Tracks First"
+msgstr "トラック数の少ない順"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:41
+msgid "Album A-Z"
+msgstr "アルバム (A-Z)"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:42
+msgid "Album Z-A"
+msgstr "アルバム (Z-A)"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:43
+msgid "Track Number Ascending"
+msgstr "トラック番号 (昇順)"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:44
+msgid "Track Number Descending"
+msgstr "トラック番号 (降順)"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:45
+msgid "Disc Number Ascending"
+msgstr "ディスク番号 (昇順)"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:46
+msgid "Disc Number Descending"
+msgstr "ディスク番号 (降順)"
+
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:482
+msgid "Create playlist"
+msgstr "プレイリストを作成"
+
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:78
+msgid "Unwatched First"
+msgstr "未視聴を先に"
+
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:79
+msgid "Watched First"
+msgstr "視聴済みを先に"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:61
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:899
+msgid "Play as Audio"
+msgstr "オーディオとして再生"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:66
+msgid "Play as Album"
+msgstr "アルバムとして再生"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:72
+msgid "Mark as Watched"
+msgstr "視聴済みにする"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:77
+msgid "Mark as Unwatched"
+msgstr "未視聴にする"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:82
+msgid "Favorite"
+msgstr "お気に入り"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:102
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:847
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:905
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:957
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:1026
+msgid "Add to Queue"
+msgstr "キューに追加"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:106
+msgid "Add Album to Queue"
+msgstr "アルバムをキューに追加"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:116
+msgid "Add to Video Playlist"
+msgstr "ビデオプレイリストに追加"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:116
+msgid "Add to Audio Playlist"
+msgstr "オーディオプレイリストに追加"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:120
+msgid "Show in File Explorer"
+msgstr "ファイルエクスプローラーで表示"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:130
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:992
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:1031
+msgid "Properties && Metadata"
+msgstr "プロパティとメタデータ"
+
+#: modules/gui/qt/medialibrary/qml/RecentDisplay.qml:32
+#: modules/gui/qt/widgets/qml/PageExt.qml:153
+msgid "Recent"
+msgstr "最近"
+
+#: modules/gui/qt/medialibrary/qml/RecentDisplay.qml:106
+msgid "Nothing played yet"
+msgstr "まだ何も再生していません"
+
+#: modules/gui/qt/menus/menus.cpp:321
+msgid "Customize &Player..."
+msgstr "プレイヤーのカスタマイズ (&P)..."
+
+#: modules/gui/qt/menus/menus.cpp:323
+msgid "&Keyboard Shortcuts..."
+msgstr "キーボードショートカット (&K)..."
+
+#: modules/gui/qt/menus/menus.cpp:327
+msgid "&Global Settings..."
+msgstr "全体設定 (&G)..."
+
+#: modules/gui/qt/menus/menus.cpp:372
+msgid "&Library Panel"
+msgstr "ライブラリパネル (&L)"
+
+#: modules/gui/qt/menus/menus.cpp:416
+msgid "&Theme"
+msgstr "テーマ (&T)"
+
+#: modules/gui/qt/menus/menus.cpp:790
+msgid "Open File(s)"
+msgstr "ファイルを開く"
+
+#: modules/gui/qt/menus/menus.cpp:849
+msgid "New Playlist..."
+msgstr "新しいプレイリスト..."
+
+#: modules/gui/qt/menus/menus.cpp:874
+msgid "Profile (%1)"
+msgstr "プロファイル (%1)"
+
+#: modules/gui/qt/menus/menus.cpp:888
+msgid "New"
+msgstr "新規"
+
+#: modules/gui/qt/menus/menus.cpp:898
+#: modules/gui/qt/widgets/qml/PageExt.qml:251
+msgid "Global Settings..."
+msgstr "全体設定..."
+
+#: modules/gui/qt/menus/menus.cpp:905
+#: modules/gui/qt/widgets/qml/PageExt.qml:426
+msgid "More"
+msgstr "その他"
+
+#: modules/gui/qt/menus/menus.cpp:972
+msgid "Show UI"
+msgstr "UIを表示"
+
+#: modules/gui/qt/menus/menus.cpp:972
+msgid "Hide UI"
+msgstr "UIを隠す"
+
+#: modules/gui/qt/menus/menus.cpp:1019
+msgid "Player &Settings"
+msgstr "プレイヤー設定 (&S)"
+
+#: modules/gui/qt/menus/menus.cpp:1026
+msgid "More Settings"
+msgstr "その他の設定"
+
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:110
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:148
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:77
+msgid "URI Ascending"
+msgstr "URI (昇順)"
+
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:111
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:149
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:78
+msgid "URI Descending"
+msgstr "URI (降順)"
+
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:79
+msgid "File Size Ascending"
+msgstr "ファイルサイズ (昇順)"
+
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:80
+msgid "File Size Descending"
+msgstr "ファイルサイズ (降順)"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:41
+#: modules/gui/qt/player/qml/controlbarcontrols/ExtendedSettingsButton.qml:32
+msgid "Player Settings"
+msgstr "プレイヤー設定"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:49
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipBackButton.qml:33
+msgid "Jump Backward"
+msgstr "後ろにジャンプ"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:50
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipForwardButton.qml:33
+msgid "Jump Forward"
+msgstr "前にジャンプ"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:75
+msgid "Divider"
+msgstr "区切り線"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:76
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipBack15Button.qml:33
+msgid "Backward 15s"
+msgstr "15秒戻る"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:77
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipForward15Button.qml:33
+msgid "Forward 15s"
+msgstr "15秒進む"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:79
+#: modules/gui/qt/player/qml/controlbarcontrols/HomeButton.qml:31
+msgid "Go Home"
+msgstr "ホームに戻る"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:81
+#: modules/gui/qt/player/qml/controlbarcontrols/ReplayButton.qml:33
+msgid "Replay"
+msgstr "リプレイ"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:82
+#: modules/gui/qt/player/qml/controlbarcontrols/ThumbnailWidget.qml:65
+msgid "Thumbnail"
+msgstr "サムネイル"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:83
+#: modules/gui/qt/player/qml/controlbarcontrols/TitleWidget.qml:37
+msgid "File Name"
+msgstr "ファイル名"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:84
+#: modules/gui/qt/player/qml/controlbarcontrols/ArtistWidget.qml:37
+msgid "Artist Name"
+msgstr "アーティスト名"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:85
+#: modules/gui/qt/player/qml/controlbarcontrols/FolderWidget.qml:51
+msgid "Folder Name"
+msgstr "フォルダー名"
+
+#: modules/gui/qt/player/qml/Player.qml:711
+msgid "title"
+msgstr "タイトル"
+
+#: modules/gui/qt/player/qml/ResumeDialog.qml:123
+msgid "You already watched part of this video."
+msgstr "このビデオは途中まで視聴済みです。"
+
+#: modules/gui/qt/player/qml/TopBar.qml:282
+msgid "Show in library"
+msgstr "ライブラリで表示"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:70
+msgid "Embedded Tracks"
+msgstr "埋め込みトラック"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:75
+msgid "Add video track"
+msgstr "ビデオトラックを追加"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:85
+msgid "Synchronize audio"
+msgstr "オーディオを同期"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:92
+msgid "Add audio track"
+msgstr "オーディオトラックを追加"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:130
+msgid "Output Device"
+msgstr "出力デバイス"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:144
+msgid "External Tracks"
+msgstr "外部トラック"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:148
+msgid "Synchronize subtitles"
+msgstr "字幕を同期"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:163
+msgid "Download subtitles"
+msgstr "字幕をダウンロード"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:94
+msgid "%1 Bookmark"
+msgid_plural "%1 Bookmarks"
+msgstr[0] "%1 件のブックマーク"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:104
+msgid "Manage bookmarks"
+msgstr "ブックマークの管理"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:114
+msgid "Add bookmark"
+msgstr "ブックマークを追加"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:139
+msgid "Add a bookmark to jump back to this moment later."
+msgstr "ブックマークを追加すると、あとでこの場面に戻れます。"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:140
+msgid "Bookmarks need the media library."
+msgstr "ブックマークにはメディアライブラリが必要です。"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:161
+msgid "This media has no chapters."
+msgstr "このメディアにはチャプターがありません。"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/VolumeWidget.qml:106
+msgid "Unmute"
+msgstr "ミュート解除"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/AudioTrackButton.qml:30
+msgid "Audio tracks"
+msgstr "オーディオトラック"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:47
+msgid "Seek bar"
+msgstr "シークバー"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:117
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:146
+msgid "Jump to time"
+msgstr "指定時間へジャンプ"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:186
+msgid "Progress"
+msgstr "進行状況"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:208
+msgid "Show duration"
+msgstr "長さを表示"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:208
+msgid "Show remaining time"
+msgstr "残り時間を表示"
+
+#: modules/gui/qt/playlist/qml/PlaylistDelegate.qml:174
+msgid "Move"
+msgstr "移動"
+
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:170
+msgid "%1 item - %2"
+msgid_plural "%1 items - %2"
+msgstr[0] "%1 項目 - %2"
+
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:263
+msgid "Remove from the queue"
+msgstr "キューから削除"
+
+#: modules/gui/qt/qt.cpp:304
+msgid "Fill the volume slider with the accent color instead of green."
+msgstr "音量スライダーを緑ではなくアクセントカラーで塗ります。"
+
+#: modules/gui/qt/widgets/qml/GridSortFilterControls.qml:66
+msgid "Grid View"
+msgstr "グリッド表示"
+
+#: modules/gui/qt/widgets/qml/GridSortFilterControls.qml:66
+msgid "List View"
+msgstr "リスト表示"
+
+#: modules/gui/qt/widgets/qml/ColorField.qml:67
+msgid "Pick a color"
+msgstr "色を選択"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:155
+msgid "Discover"
+msgstr "ディスカバー"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:250
+msgid "Add Folder to Play Queue..."
+msgstr "フォルダーを再生キューに追加..."
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:351
+msgid "Show parent folders"
+msgstr "親フォルダーを表示"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:435
+msgid "Open full library"
+msgstr "ライブラリ全体を開く"
+
+#: modules/gui/qt/widgets/qml/ToggleIndicator.qml:87
+msgid "ON"
+msgstr "オン"
+
+#: modules/gui/qt/widgets/qml/ToggleIndicator.qml:87
+msgid "OFF"
+msgstr "オフ"

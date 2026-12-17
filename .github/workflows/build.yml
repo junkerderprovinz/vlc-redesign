@@ -216,6 +216,29 @@ jobs:
           path: media/test.mp4
           retention-days: 1
 
+  translations:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check that every new string is translated
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends gettext > /dev/null
+          # The check compares against the VideoLAN revision this fork starts from.
+          git fetch -q --depth=1 origin 429df92c508f98038ac992772fea1fec1322c9f9
+          ci/check-translations.sh missing
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: failure()
+        with:
+          name: missing-translations
+          path: missing/
+          if-no-files-found: ignore
+
   test-appimage:
     needs: [appimage, video]
     strategy:

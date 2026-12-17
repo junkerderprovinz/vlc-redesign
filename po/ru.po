@@ -34422,10 +34422,6 @@ msgstr "Список настроек медиаменеджера"
 #~ msgstr "Видеокодер (на базе OpenMAX IL)"
 
 #, fuzzy
-#~ msgid "Jump to time"
-#~ msgstr "Перейти ко времени"
-
-#, fuzzy
 #~ msgid "Open CrashLog..."
 #~ msgstr "Открыть диск..."
 
@@ -34444,10 +34440,6 @@ msgstr "Список настроек медиаменеджера"
 #, fuzzy
 #~ msgid "Open BDMV folder"
 #~ msgstr "Открыть папку VIDEO_TS/BDMV"
-
-#, fuzzy
-#~ msgid "Output module"
-#~ msgstr "Модули вывода"
 
 #, fuzzy
 #~ msgid "Graphic Equalizer"
@@ -34608,10 +34600,6 @@ msgstr "Список настроек медиаменеджера"
 #, fuzzy
 #~ msgid "Clone the image"
 #~ msgstr "Очистить сообщения"
-
-#, fuzzy
-#~ msgid "Magnification"
-#~ msgstr "Увеличение/масштаб"
 
 #, fuzzy
 #~ msgid "Image colors inversion"
@@ -35043,10 +35031,6 @@ msgstr "Список настроек медиаменеджера"
 #, fuzzy
 #~ msgid "Time between two alarm messages in ms (default 2000)"
 #~ msgstr "Время между уведомлениями (в мс)"
-
-#, fuzzy
-#~ msgid "Feedback Gain"
-#~ msgstr "Усиление отзвука"
 
 #, fuzzy
 #~ msgid "Fixed point audio format conversions"
@@ -35591,10 +35575,6 @@ msgstr "Список настроек медиаменеджера"
 #~ msgstr "Цвет шрифта"
 
 #, fuzzy
-#~ msgid "Font Size"
-#~ msgstr "Размер шрифта"
-
-#, fuzzy
 #~ msgid "Subtitle Languages"
 #~ msgstr "Язык субтитров"
 
@@ -35605,10 +35585,6 @@ msgstr "Список настроек медиаменеджера"
 #, fuzzy
 #~ msgid "Force Bold"
 #~ msgstr "Полужирный"
-
-#, fuzzy
-#~ msgid "Outline Color"
-#~ msgstr "Цвет контура"
 
 #, fuzzy
 #~ msgid "Enable Video"
@@ -35797,10 +35773,6 @@ msgstr "Список настроек медиаменеджера"
 #, fuzzy
 #~ msgid "Detailed View"
 #~ msgstr "Таблица"
-
-#, fuzzy
-#~ msgid "List View"
-#~ msgstr "Медиа: Вид"
 
 #, fuzzy
 #~ msgid "Select an action to change the associated hotkey"
@@ -36048,10 +36020,6 @@ msgstr "Список настроек медиаменеджера"
 #~ msgstr "Включить вывод видеопотока"
 
 #, fuzzy
-#~ msgid "Audio Language"
-#~ msgstr "Язык аудио"
-
-#, fuzzy
 #~ msgid "Subtitles encoder"
 #~ msgstr "Кодер субтитров"
 
@@ -36244,10 +36212,6 @@ msgstr "Список настроек медиаменеджера"
 #, fuzzy
 #~ msgid "Input Media"
 #~ msgstr "Медиаисточник"
-
-#, fuzzy
-#~ msgid "File Name"
-#~ msgstr "Имя файла"
 
 #, fuzzy
 #~ msgid "Rows:"
@@ -37805,3 +37769,2645 @@ msgstr "Список настроек медиаменеджера"
 #, fuzzy
 #~ msgid "Addon Manager"
 #~ msgstr "Менеджер дополнений"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:31
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:262
+#: modules/gui/qt/menus/menus.cpp:894
+msgid "Keyboard Shortcuts"
+msgstr "Горячие клавиши"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:69
+msgid "Search Keyboard Shortcuts..."
+msgstr "Поиск горячих клавиш..."
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:76
+msgid "All Fields"
+msgstr "Все поля"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:79
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:129
+msgid "Global Hotkey"
+msgstr "Глобальная горячая клавиша"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:95
+msgid "Changes take effect after VLC restarts."
+msgstr "Изменения вступят в силу после перезапуска VLC."
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:231
+msgid "No shortcuts match your search."
+msgstr "Нет горячих клавиш, соответствующих запросу."
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:264
+msgid "Global hotkey for %1"
+msgstr "Глобальная горячая клавиша: %1"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:264
+msgid "Hotkey for %1"
+msgstr "Горячая клавиша: %1"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:269
+msgid "Click to change, Delete to remove, right-click to reset"
+msgstr "Щелчок — изменить, Delete — удалить, правый щелчок — сбросить"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:308
+msgid "The key was removed from \"%1\"."
+msgstr "Клавиша удалена из «%1»."
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:334
+msgid "Press a key"
+msgstr "Нажмите клавишу"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:80
+msgid "The selected media will be added to the end of the playlist."
+msgstr "Выбранные файлы будут добавлены в конец плейлиста."
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:176
+msgid "No playlists yet."
+msgstr "Плейлистов пока нет."
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:194
+msgid "Or create a playlist with this title."
+msgstr "Или создайте плейлист с этим названием."
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:206
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:102
+msgid "e.g., Favorite Videos"
+msgstr "например, Любимые видео"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:216
+msgid "New playlist title"
+msgstr "Название нового плейлиста"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:66
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:127
+msgid "Select Files"
+msgstr "Выбрать файлы"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:89
+msgid "Playlist Details"
+msgstr "Сведения о плейлисте"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:90
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:130
+msgid "The playlist will be saved and displayed with this title."
+msgstr "Плейлист будет сохранён и показан под этим названием."
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:112
+msgid "Playlist title"
+msgstr "Название плейлиста"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:128
+msgid "These files will be added to the playlist."
+msgstr "Эти файлы будут добавлены в плейлист."
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:141
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:283
+msgid "Add files"
+msgstr "Добавить файлы"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:194
+msgid "Drag files into the box or click here to select files."
+msgstr "Перетащите файлы сюда или щёлкните, чтобы выбрать их."
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:252
+msgid "Remove %1"
+msgstr "Удалить %1"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:125
+msgid "No add-ons match your search"
+msgstr "Нет дополнений, соответствующих запросу"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:125
+msgid "No add-ons installed"
+msgstr "Дополнения не установлены"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:155
+msgid "Find more extensions"
+msgstr "Найти другие расширения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:43
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:68
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:78
+#: modules/gui/qt/player/qml/TracksListPage.qml:188
+#: modules/gui/qt/player/qml/controlbarcontrols/PreferencesButton.qml:31
+msgid "Global Settings"
+msgstr "Общие настройки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:44
+msgid "Search Results"
+msgstr "Результаты поиска"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:460
+msgid "No settings match “%1”"
+msgstr "Нет настроек по запросу «%1»"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:50
+msgid "%1 dB"
+msgstr "%1 дБ"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:76
+msgid "Close Equalizer"
+msgstr "Закрыть эквалайзер"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:76
+msgid "Open Equalizer"
+msgstr "Открыть эквалайзер"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:59
+msgid "All preferences"
+msgstr "Все настройки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:60
+msgid "Every option of VLC and its modules, in the classic preferences window."
+msgstr "Все параметры VLC и его модулей в классическом окне настроек."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:62
+msgid "App"
+msgstr "Приложение"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:62
+msgid "Media"
+msgstr "Медиа"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:75
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:76
+msgid "Theme"
+msgstr "Тема"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:77
+#: modules/gui/qt/qt.cpp:303
+msgid "Volume in accent color"
+msgstr "Громкость в акцентном цвете"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:78
+msgid "Fills the volume slider with the accent color instead of green."
+msgstr "Заливает ползунок громкости акцентным цветом вместо зелёного."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:82
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:331
+msgid "Startup"
+msgstr "Запуск"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:84
+msgid "Show confirmation and error dialogs"
+msgstr "Показывать окна подтверждений и ошибок"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:85
+msgid "Reports errors in a dialog."
+msgstr "Сообщает об ошибках в диалоговом окне."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:86
+msgid "Check for updates automatically"
+msgstr "Автоматически проверять обновления"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:87
+msgid "Looks for a new version of VLC every few days."
+msgstr "Проверяет наличие новой версии VLC раз в несколько дней."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:91
+msgid "Diagnostics"
+msgstr "Диагностика"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:93
+msgid "Save a log"
+msgstr "Сохранять журнал"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:94
+msgid "Writes what VLC does to a file you can share when reporting a bug."
+msgstr "Записывает действия VLC в файл, который можно приложить к отчёту об ошибке."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:95
+msgid "Log file"
+msgstr "Файл журнала"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:95
+msgid "Where the log is saved."
+msgstr "Куда сохраняется журнал."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:97
+msgid "Log details"
+msgstr "Подробность журнала"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:97
+msgid "How much the log records."
+msgstr "Насколько подробно ведётся журнал."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:105
+msgid "The file format of the saved log."
+msgstr "Формат файла сохраняемого журнала."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:106
+msgid "Collect playback statistics"
+msgstr "Собирать статистику воспроизведения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:107
+msgid "Counts dropped frames and bitrates for the media information window."
+msgstr "Подсчитывает пропущенные кадры и битрейт для окна информации о медиафайле."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:108
+msgid "Open configurations folder"
+msgstr "Открыть папку настроек"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:109
+msgid "Shows the folder where VLC keeps its settings."
+msgstr "Показывает папку, где VLC хранит свои настройки."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:109
+msgid "Opened"
+msgstr "Открыто"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:110
+msgid "Reset all settings"
+msgstr "Сбросить все настройки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:111
+msgid "Puts every setting back to its default value."
+msgstr "Возвращает всем настройкам значения по умолчанию."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:112
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:266
+msgid "Confirm"
+msgstr "Подтвердить"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:116
+msgid "Developer Options"
+msgstr "Параметры для разработчиков"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:118
+msgid "Write to the system log"
+msgstr "Записывать в системный журнал"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:119
+msgid "Sends VLC messages to the log of your operating system."
+msgstr "Передаёт сообщения VLC в журнал операционной системы."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:120
+msgid "Include debug messages in the system log"
+msgstr "Включать отладочные сообщения в системный журнал"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:121
+msgid "Adds detailed debug output to the system log."
+msgstr "Добавляет подробный отладочный вывод в системный журнал."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:123
+msgid "System log identity"
+msgstr "Идентификатор в системном журнале"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:123
+msgid "The name VLC uses in the system log."
+msgstr "Имя, под которым VLC пишет в системный журнал."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:125
+msgid "System log facility"
+msgstr "Категория системного журнала"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:125
+msgid "The system log category VLC writes to."
+msgstr "Категория системного журнала, в которую пишет VLC."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:139
+msgid "Skin"
+msgstr "Оболочка"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:141
+msgid "Use a custom skin"
+msgstr "Использовать другую оболочку"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:141
+msgid ""
+"Replaces the standard look with a skin file. Takes effect after a restart."
+msgstr "Заменяет стандартный вид оболочкой из файла. Вступает в силу после перезапуска."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:142
+msgid "Skin file"
+msgstr "Файл оболочки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:142
+msgid "The skin to load, a .vlt or .xml file."
+msgstr "Загружаемая оболочка: файл .vlt или .xml."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:149
+msgid "Play video inside main window"
+msgstr "Показывать видео в главном окне"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:150
+msgid "Shows video in the main window instead of a separate one."
+msgstr "Показывает видео в главном окне, а не в отдельном."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:151
+msgid "Resize window to fit video"
+msgstr "Подгонять размер окна под видео"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:152
+msgid "Changes the window size to match the size of the video."
+msgstr "Изменяет размер окна по размеру видео."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:154
+msgid "Keep window above other windows"
+msgstr "Поверх всех окон"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:155
+msgid "Keeps the video window in front even when another app is active."
+msgstr "Окно видео остаётся впереди, даже когда активно другое приложение."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:156
+msgid "Show window decorations"
+msgstr "Показывать оформление окна"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:157
+msgid "Shows the title bar and border of the operating system."
+msgstr "Показывает заголовок и рамку окна операционной системы."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:158
+msgid "Show the file name in the title bar"
+msgstr "Показывать имя файла в заголовке"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:159
+msgid "Uses the name of the playing file as the window title."
+msgstr "Использует имя воспроизводимого файла как заголовок окна."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:160
+msgid "Open fullscreen on"
+msgstr "Экран для полноэкранного режима"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:161
+msgid "The screen that fullscreen video appears on."
+msgstr "Экран, на котором видео показывается в полноэкранном режиме."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:165
+msgid "Playback Controls"
+msgstr "Элементы управления"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:167
+msgid "Start in compact mode"
+msgstr "Запускать в компактном режиме"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:168
+msgid "Opens VLC with a smaller control bar."
+msgstr "Открывает VLC с уменьшенной панелью управления."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:169
+msgid "Auto-hide the controls"
+msgstr "Автоматически скрывать элементы управления"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:170
+msgid "Hides the controls over the video when the mouse stops moving."
+msgstr "Скрывает элементы управления поверх видео, когда мышь неподвижна."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:172
+msgid "Hide after"
+msgstr "Скрывать через"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "0 s"
+msgstr "0 с"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+msgid "5 s"
+msgstr "5 с"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:652
+msgid "10 s"
+msgstr "10 с"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:176
+msgid "Show controls in fullscreen"
+msgstr "Показывать элементы управления в полноэкранном режиме"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:177
+msgid "Shows the control bar when you move the mouse in fullscreen."
+msgstr "Показывает панель управления при движении мыши в полноэкранном режиме."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:181
+msgid "Notifications and System Tray"
+msgstr "Уведомления и системный лоток"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:183
+msgid "Show a system tray icon"
+msgstr "Показывать значок в системном лотке"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:184
+msgid "Keeps a VLC icon in the notification area."
+msgstr "Значок VLC остаётся в области уведомлений."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:185
+msgid "Start minimized to the tray"
+msgstr "Запускать свёрнутым в лоток"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:186
+msgid "Opens VLC as a tray icon without a window."
+msgstr "Открывает VLC в виде значка в лотке, без окна."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:188
+msgid "Show a popup when the track changes"
+msgstr "Уведомлять о смене дорожки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:189
+msgid "Shows the title of the next track in a small notification."
+msgstr "Показывает название следующей дорожки в небольшом уведомлении."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:195
+msgid "Show the playlist as a tree"
+msgstr "Показывать плейлист в виде дерева"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:196
+msgid "Groups playlist items by folder and album."
+msgstr "Группирует элементы плейлиста по папкам и альбомам."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:203
+msgid "Window opacity"
+msgstr "Непрозрачность окна"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:205
+msgid "Pause video when window is minimized"
+msgstr "Приостанавливать видео при сворачивании окна"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:206
+msgid "Bring VLC to the front when playback starts"
+msgstr "Выводить VLC на передний план при начале воспроизведения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:207
+msgid "Moves the window in front of other apps when this kind of media starts."
+msgstr "Помещает окно поверх других приложений, когда начинается такой медиафайл."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:208
+msgid "Show the file browser inside the open dialog"
+msgstr "Показывать обозреватель файлов в окне открытия"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:209
+msgid "Allow the app icon to change"
+msgstr "Разрешить смену значка приложения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:210
+msgid "Fullscreen controls opacity"
+msgstr "Непрозрачность элементов управления в полноэкранном режиме"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:212
+msgid "Fullscreen controls sensitivity"
+msgstr "Чувствительность элементов управления в полноэкранном режиме"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:213
+msgid "How far the mouse has to move before the controls show up."
+msgstr "Насколько нужно сдвинуть мышь, чтобы появились элементы управления."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:221
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:222
+msgid "Privacy Settings"
+msgstr "Настройки конфиденциальности"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:227
+msgid "History"
+msgstr "История"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:230
+msgid "Lists what you played lately on the home page."
+msgstr "Показывает недавно воспроизведённое на главной странице."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:231
+msgid "Clear history now"
+msgstr "Очистить историю"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:232
+msgid "Forgets recently played items and saved positions."
+msgstr "Удаляет недавно воспроизведённые элементы и сохранённые позиции."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:233
+msgid "Cleared"
+msgstr "Очищено"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:239
+msgid "Fetch titles and cover art from the internet"
+msgstr "Загружать названия и обложки из интернета"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:240
+msgid "Looks up missing titles and artwork online."
+msgstr "Ищет недостающие названия и обложки в сети."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:241
+msgid "Submit played tracks to last.fm"
+msgstr "Отправлять прослушанную музыку на last.fm"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:242
+msgid "Shares the music you play with your last.fm profile."
+msgstr "Передаёт сведения о прослушиваемой музыке в ваш профиль last.fm."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:243
+msgid "Last.fm username"
+msgstr "Имя пользователя Last.fm"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:243
+msgid "The account your tracks are submitted to."
+msgstr "Учётная запись, в которую отправляются сведения о прослушанном."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:245
+msgid "Last.fm password"
+msgstr "Пароль Last.fm"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:245
+msgid "The password of that account."
+msgstr "Пароль этой учётной записи."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:247
+msgid "Last.fm submission URL"
+msgstr "URL отправки Last.fm"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:248
+msgid "Only change this to submit to a compatible service."
+msgstr "Меняйте, только чтобы отправлять данные в совместимый сервис."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:257
+msgid "Mouse, Keyboard & Remote Controls"
+msgstr "Мышь, клавиатура и дистанционное управление"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:264
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:100
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:54
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:151
+msgid "Defaults"
+msgstr "По умолчанию"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:264
+msgid "Edit Keyboard Shortcuts"
+msgstr "Изменить горячие клавиши"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:265
+msgid "Reset all shortcuts"
+msgstr "Сбросить все горячие клавиши"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:266
+msgid "Done"
+msgstr "Готово"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:270
+msgid "Skip Amounts"
+msgstr "Длина скачков"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:272
+msgid "Very short skip"
+msgstr "Очень короткий скачок"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:273
+msgid "Short skip"
+msgstr "Короткий скачок"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:274
+msgid "Medium skip"
+msgstr "Средний скачок"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:275
+msgid "Long skip"
+msgstr "Длинный скачок"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:279
+msgid "Mouse"
+msgstr "Мышь"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:281
+msgid "Scroll wheel"
+msgstr "Колесо мыши"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:282
+msgid "Horizontal scroll"
+msgstr "Горизонтальная прокрутка"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:286
+msgid "Remotes"
+msgstr "Дистанционное управление"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:288
+msgid "Web remote control"
+msgstr "Управление через браузер"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:289
+msgid ""
+"Lets a browser on another device control VLC. Takes effect after a restart."
+msgstr "Позволяет управлять VLC из браузера на другом устройстве. Вступает в силу после перезапуска."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:292
+msgid "The web remote only works with a password."
+msgstr "Управление через браузер работает только с паролем."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:299
+msgid "Common Shortcuts"
+msgstr "Основные горячие клавиши"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:303
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:36
+msgid "Play / Pause"
+msgstr "Воспроизведение / пауза"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:304
+msgid "Toggle fullscreen"
+msgstr "Вкл./выкл. полноэкранный режим"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:305
+msgid "Leave fullscreen"
+msgstr "Выйти из полноэкранного режима"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:309
+msgid "Very short skip forward"
+msgstr "Очень короткий скачок вперёд"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:310
+msgid "Short skip forward"
+msgstr "Короткий скачок вперёд"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:311
+msgid "Medium skip forward"
+msgstr "Средний скачок вперёд"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:312
+msgid "Next item"
+msgstr "Следующий элемент"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:313
+msgid "Previous item"
+msgstr "Предыдущий элемент"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:326
+msgid "Playback Settings"
+msgstr "Настройки воспроизведения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:333
+msgid "Continue where you left off"
+msgstr "Продолжать с места остановки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:334
+msgid "Starts a file you watched before at the point where you stopped."
+msgstr "Начинает ранее просмотренный файл с того места, где вы остановились."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:335
+msgid "Start playing as soon as a file opens"
+msgstr "Начинать воспроизведение сразу после открытия файла"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:336
+msgid "Plays a file right away instead of waiting for you to press play."
+msgstr "Воспроизводит файл сразу, не дожидаясь нажатия кнопки воспроизведения."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:337
+msgid "Default playback speed"
+msgstr "Скорость воспроизведения по умолчанию"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:340
+msgid "Pause when another app uses audio"
+msgstr "Пауза, когда звук использует другое приложение"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:341
+msgid "Pauses during calls and other apps that play sound."
+msgstr "Приостанавливает воспроизведение во время звонков и при звуке из других приложений."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:347
+msgid "Preferred video quality"
+msgstr "Предпочитаемое качество видео"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:348
+msgid "The quality VLC picks for streams that offer several."
+msgstr "Качество, которое VLC выбирает для потоков с несколькими вариантами."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:349
+msgid "Preferred menu language"
+msgstr "Предпочитаемый язык меню"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:350
+msgid ""
+"The language VLC picks for DVD and Blu-ray menus, as a comma separated list "
+"of language codes."
+msgstr "Язык, который VLC выбирает для меню DVD и Blu-ray, в виде списка кодов языков через запятую."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:351
+msgid "Default audio track"
+msgstr "Аудиодорожка по умолчанию"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:352
+msgid ""
+"The number of the audio track to play first, counting from 0. -1 lets VLC "
+"choose."
+msgstr "Номер аудиодорожки, которая воспроизводится первой, начиная с 0. При -1 VLC выбирает сам."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:353
+msgid "Default subtitle track"
+msgstr "Дорожка субтитров по умолчанию"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:354
+msgid ""
+"The number of the subtitle track to show first, counting from 0. -1 lets VLC "
+"choose."
+msgstr "Номер дорожки субтитров, которая показывается первой, начиная с 0. При -1 VLC выбирает сам."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:358
+msgid "Order"
+msgstr "Порядок"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:361
+msgid "Plays the current item or the whole list again when it ends."
+msgstr "Повторяет текущий элемент или весь список после окончания."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:362
+msgid "Plays the items of a list in random order."
+msgstr "Воспроизводит элементы списка в случайном порядке."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:363
+msgid "Stop after each item"
+msgstr "Останавливаться после каждого элемента"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:364
+msgid "Stops instead of moving on to the next item."
+msgstr "Останавливает воспроизведение вместо перехода к следующему элементу."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:365
+msgid "When playback finishes"
+msgstr "По окончании воспроизведения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:365
+msgid "What VLC does when the last item ends."
+msgstr "Что делает VLC после окончания последнего элемента."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:370
+msgid "Seeking"
+msgstr "Перемотка"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:372
+msgid "Seek precisely"
+msgstr "Точная перемотка"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:373
+msgid "Jumps to the exact frame, which can take a little longer."
+msgstr "Переходит точно к нужному кадру, что может занять чуть больше времени."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:377
+msgid "Files & Discs"
+msgstr "Файлы и диски"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:379
+msgid "Default optical drive"
+msgstr "Оптический привод по умолчанию"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:379
+msgid "The drive VLC opens when you play a disc."
+msgstr "Привод, который VLC открывает при воспроизведении диска."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:380
+msgid "Repair damaged AVI files"
+msgstr "Исправлять повреждённые файлы AVI"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:381
+msgid "Rebuilds a broken AVI index so you can seek in the file."
+msgstr "Восстанавливает повреждённый индекс AVI, чтобы файл можно было перематывать."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:382
+msgid "Load matching .mkv files from the same folder"
+msgstr "Загружать связанные файлы .mkv из той же папки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:383
+msgid "Opens the other parts of a split MKV file automatically."
+msgstr "Автоматически открывает остальные части разделённого файла MKV."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:390
+msgid "Time-shift buffer folder"
+msgstr "Папка буфера тайм-шифта"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:391
+msgid "Where VLC stores live streams so you can pause and rewind them."
+msgstr "Куда VLC сохраняет прямые трансляции, чтобы их можно было приостанавливать и перематывать назад."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:406
+msgid "Turn this off to play only the sound of video files."
+msgstr "Отключите, чтобы воспроизводить только звук видеофайлов."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:407
+msgid "Start videos in fullscreen"
+msgstr "Запускать видео в полноэкранном режиме"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:407
+msgid "Opens every video in fullscreen."
+msgstr "Открывает любое видео в полноэкранном режиме."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:408
+msgid "Stop the screensaver during playback"
+msgstr "Отключать заставку во время воспроизведения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:409
+msgid "Keeps the screen awake while a video plays."
+msgstr "Не даёт экрану погаснуть во время воспроизведения видео."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:410
+msgid "Play video as desktop wallpaper"
+msgstr "Воспроизводить видео как обои рабочего стола"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:411
+msgid "Shows the video behind your desktop icons."
+msgstr "Показывает видео под значками рабочего стола."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:422
+msgid "Reset picture"
+msgstr "Сбросить настройки изображения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:429
+msgid ""
+"Removes the comb lines that interlaced video shows on a computer screen."
+msgstr "Убирает «гребёнку», которую чересстрочное видео даёт на экране компьютера."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:430
+msgid "Method"
+msgstr "Метод"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:430
+msgid "The filter used to deinterlace."
+msgstr "Фильтр для устранения чересстрочности."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:434
+msgid "Framing"
+msgstr "Кадр"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:436
+msgid "The shape VLC gives the picture."
+msgstr "Форма, которую VLC придаёт изображению."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:441
+msgid "Cuts the picture to this shape, for example to remove black bars."
+msgstr "Обрезает изображение до этой формы, например чтобы убрать чёрные полосы."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:447
+msgid "Scale video to the window"
+msgstr "Масштабировать видео по окну"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:447
+msgid "Grows or shrinks the video to fill the window."
+msgstr "Увеличивает или уменьшает видео, чтобы заполнить окно."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:448
+msgid "The size of the video relative to its own resolution."
+msgstr "Размер видео относительно его собственного разрешения."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:452
+msgid "Position in the window"
+msgstr "Положение в окне"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:453
+msgid "Where the video sits when it does not fill the window."
+msgstr "Где располагается видео, если оно не заполняет окно."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:457
+msgid "Snapshots"
+msgstr "Снимки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:459
+msgid "Save to"
+msgstr "Сохранять в"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:459
+msgid "The folder for snapshots."
+msgstr "Папка для снимков."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:460
+msgid "File name prefix"
+msgstr "Префикс имени файла"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:460
+msgid "Text at the start of every snapshot file name."
+msgstr "Текст в начале имени каждого файла снимка."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:462
+msgid "The image format of snapshots."
+msgstr "Формат изображения для снимков."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:463
+msgid "Number files sequentially"
+msgstr "Последовательная нумерация файлов"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:464
+msgid "Adds 1, 2, 3 to file names instead of the time."
+msgstr "Добавляет к именам файлов 1, 2, 3 вместо времени."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:465
+msgid "Show a preview after capture"
+msgstr "Показывать миниатюру после снимка"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:466
+msgid "Shows the snapshot in the corner for a moment."
+msgstr "Ненадолго показывает снимок в углу."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:473
+msgid "Custom aspect ratios"
+msgstr "Свои соотношения сторон"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:474
+msgid "Extra ratios for the aspect ratio menu, separated by commas."
+msgstr "Дополнительные варианты для меню соотношения сторон, через запятую."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:476
+msgid "Custom crop ratios"
+msgstr "Свои пропорции кадрирования"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:477
+msgid "Extra ratios for the crop menu, separated by commas."
+msgstr "Дополнительные пропорции для меню кадрирования, через запятую."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:480
+msgid "Only change this if your screen has pixels that are not square."
+msgstr "Меняйте, только если пиксели вашего экрана не квадратные."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:496
+msgid "Turn this off to play videos without sound."
+msgstr "Отключите, чтобы воспроизводить видео без звука."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:497
+msgid "Where the sound plays."
+msgstr "Куда выводится звук."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:503
+msgid "Maximum volume"
+msgstr "Максимальная громкость"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:505
+msgid "Startup volume"
+msgstr "Громкость при запуске"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:505
+msgid "The volume VLC starts with."
+msgstr "Громкость, с которой запускается VLC."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:506
+msgid "Volume step"
+msgstr "Шаг громкости"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:507
+msgid "How much the volume changes per key press or scroll step."
+msgstr "Насколько меняется громкость при нажатии клавиши или прокрутке колеса."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:512
+msgid "Loudness"
+msgstr "Уровень громкости"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:514
+msgid "Normalize loudness"
+msgstr "Нормализовать громкость"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:515
+msgid "Evens out the volume between quiet and loud files."
+msgstr "Выравнивает громкость между тихими и громкими файлами."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:516
+msgid "Target level"
+msgstr "Целевой уровень"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:516
+msgid "How loud normalized audio gets."
+msgstr "Насколько громким становится нормализованный звук."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:519
+msgid "Uses the loudness stored in music files to even out the volume."
+msgstr "Использует данные о громкости из музыкальных файлов, чтобы выровнять звук."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:520
+msgid "Replay gain preamp"
+msgstr "Предусилитель Replay Gain"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:521
+msgid "Extra gain for files with replay gain information."
+msgstr "Дополнительное усиление для файлов с данными Replay Gain."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:528
+msgid "Turns the equalizer below on or off."
+msgstr "Включает или отключает эквалайзер ниже."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:530
+msgid "Sets every band at once for a kind of music."
+msgstr "Задаёт все полосы сразу под определённый жанр музыки."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:532
+msgid "Two-pass"
+msgstr "Два прохода"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:532
+msgid "Runs the equalizer twice for a stronger effect."
+msgstr "Применяет эквалайзер дважды для более сильного эффекта."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:533
+msgid "Spatial audio"
+msgstr "Объёмный звук"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:534
+msgid "Makes the sound seem to come from around you."
+msgstr "Создаёт ощущение, что звук идёт со всех сторон."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:535
+msgid "Stereo widening"
+msgstr "Расширение стереобазы"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:536
+msgid "Spreads the left and right channels further apart."
+msgstr "Разводит левый и правый каналы дальше друг от друга."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:538
+msgid "Brings loud and quiet parts closer together."
+msgstr "Сближает громкость громких и тихих фрагментов."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:539
+msgid "Pitch shift"
+msgstr "Сдвиг высоты тона"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:539
+msgid "Raises or lowers the pitch in semitones."
+msgstr "Повышает или понижает высоту тона на полутоны."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:541
+msgid "Chorus/flanger"
+msgstr "Хорус/флэнджер"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:541
+msgid "Adds a sweeping, doubled sound."
+msgstr "Добавляет плавающий, удвоенный звук."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:542
+msgid "Removes the voice from many songs."
+msgstr "Убирает голос из многих песен."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:548
+msgid "Preferred audio language"
+msgstr "Предпочитаемый язык аудио"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:549
+msgid ""
+"The language VLC picks when a file has several audio tracks, as a comma "
+"separated list of language codes."
+msgstr "Язык, который VLC выбирает, если в файле несколько аудиодорожек, в виде списка кодов языков через запятую."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:550
+msgid "Audio delay"
+msgstr "Задержка аудио"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:550
+msgid "Shifts the sound to match the picture."
+msgstr "Сдвигает звук, чтобы он совпадал с изображением."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:557
+msgid "An animation that plays along with music."
+msgstr "Анимация, сопровождающая музыку."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:564
+msgid "Output module"
+msgstr "Модуль вывода"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:564
+msgid "The audio system VLC plays through."
+msgstr "Аудиосистема, через которую воспроизводит VLC."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:565
+msgid "Pass compressed audio to the receiver"
+msgstr "Передавать сжатый звук на ресивер"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:566
+msgid "Lets an AV receiver decode Dolby and DTS sound itself."
+msgstr "Позволяет AV-ресиверу самому декодировать звук Dolby и DTS."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:567
+msgid "Detect Dolby Surround"
+msgstr "Определять Dolby Surround"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:568
+msgid "Decodes surround sound hidden in stereo tracks."
+msgstr "Декодирует объёмный звук, скрытый в стереодорожках."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:569
+msgid "Tells the operating system what kind of sound VLC plays."
+msgstr "Сообщает операционной системе, какой звук воспроизводит VLC."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:577
+msgid "Subtitle Settings"
+msgstr "Настройки субтитров"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:582
+msgid "Tracks & Languages"
+msgstr "Дорожки и языки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:584
+msgid "Shows subtitles when a file has them."
+msgstr "Показывает субтитры, если они есть в файле."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:585
+msgid "Preferred language"
+msgstr "Предпочитаемый язык"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:586
+msgid ""
+"The language VLC picks when a file has several subtitle tracks, as a comma "
+"separated list of language codes."
+msgstr "Язык, который VLC выбирает, если в файле несколько дорожек субтитров, в виде списка кодов языков через запятую."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:587
+msgid "Text encoding"
+msgstr "Кодировка текста"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:587
+msgid "Change this if subtitle characters show up garbled."
+msgstr "Измените, если символы субтитров отображаются неправильно."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:591
+msgid "Loading Subtitles"
+msgstr "Загрузка субтитров"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:593
+msgid "Load subtitle files automatically"
+msgstr "Автоматически загружать файлы субтитров"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:594
+msgid "Looks for subtitle files next to the video."
+msgstr "Ищет файлы субтитров рядом с видео."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:595
+msgid "File name matching"
+msgstr "Сопоставление имён файлов"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:596
+msgid "How closely a subtitle file name must match the video name."
+msgstr "Насколько точно имя файла субтитров должно совпадать с именем видео."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:597
+msgid "Any title"
+msgstr "Любое имя"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:598
+msgid "Contains title"
+msgstr "Содержит имя"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:598
+msgid "Title with extra characters"
+msgstr "Имя с дополнительными символами"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:599
+msgid "Exact title match"
+msgstr "Точное совпадение имени"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:607
+msgid "The font for subtitle text."
+msgstr "Шрифт текста субтитров."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:608
+msgid "The size of subtitle text relative to the video."
+msgstr "Размер текста субтитров относительно видео."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:612
+msgid "Bold"
+msgstr "Полужирный"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:613
+msgid "Text color"
+msgstr "Цвет текста"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:631
+msgid "Vertical position"
+msgstr "Положение по вертикали"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:632
+msgid "Distance of the subtitles from the bottom of the video."
+msgstr "Расстояние от субтитров до нижнего края видео."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:636
+msgid "Timing"
+msgstr "Синхронизация"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "-5 s"
+msgstr "-5 с"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "+5 s"
+msgstr "+5 с"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:644
+msgid "On-Screen Messages"
+msgstr "Экранные сообщения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:646
+msgid "Show feedback for shortcuts"
+msgstr "Показывать отклик на горячие клавиши"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:647
+msgid "Shows the new volume, speed or position when you press a shortcut."
+msgstr "Показывает новую громкость, скорость или позицию при нажатии горячей клавиши."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:648
+msgid "Show filename when a video starts"
+msgstr "Показывать имя файла в начале видео"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:649
+msgid "Shows the file name over the video for a moment."
+msgstr "Ненадолго показывает имя файла поверх видео."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:650
+msgid "Show filename for"
+msgstr "Длительность показа имени файла"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:652
+msgid "1 s"
+msgstr "1 с"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:660
+msgid "Load subtitles from these folders"
+msgstr "Загружать субтитры из этих папок"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:661
+msgid "Extra folders to search for subtitle files, separated by commas."
+msgstr "Дополнительные папки для поиска файлов субтитров, через запятую."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:662
+msgid "The direction of the shadow in degrees."
+msgstr "Направление тени в градусах."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:664
+msgid "The reading direction of subtitle text."
+msgstr "Направление чтения текста субтитров."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:665
+msgid "Monospace font"
+msgstr "Моноширинный шрифт"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:666
+msgid "The font for subtitles that need even character widths."
+msgstr "Шрифт для субтитров, которым нужны символы одинаковой ширины."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:674
+msgid "Playlists, Folders & Files"
+msgstr "Плейлисты, папки и файлы"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:679
+msgid "Opening Files"
+msgstr "Открытие файлов"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:681
+msgid "Only allow one VLC window"
+msgstr "Разрешить только одно окно VLC"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:682
+msgid "Opens new files in the window that is already running."
+msgstr "Открывает новые файлы в уже запущенном окне."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:683
+msgid "Apply to files opened from the file manager"
+msgstr "Применять к файлам из файлового менеджера"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:684
+msgid "Also reuses the window for files you double click."
+msgstr "Использует то же окно и для файлов, открытых двойным щелчком."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:686
+msgid "Add to the playlist instead of replacing it"
+msgstr "Добавлять в плейлист, а не заменять его"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:687
+msgid "Queues new files behind what is playing."
+msgstr "Ставит новые файлы в очередь после текущего."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:689
+msgid "When opening a folder"
+msgstr "При открытии папки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:689
+msgid "Whether files in subfolders are added too."
+msgstr "Добавлять ли также файлы из подпапок."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:691
+msgid "Lists files and folders whose name starts with a dot."
+msgstr "Показывает файлы и папки, имена которых начинаются с точки."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:695
+msgid "Metadata & Artwork"
+msgstr "Метаданные и обложки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:697
+msgid "Fetch titles and artwork"
+msgstr "Загрузка названий и обложек"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:698
+msgid "Where VLC gets titles and cover art for your media."
+msgstr "Откуда VLC берёт названия и обложки для ваших медиафайлов."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:699
+msgid "From the file only"
+msgstr "Только из файла"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:700
+msgid "From the file and the internet"
+msgstr "Из файла и интернета"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:701
+msgid "Use the media library"
+msgstr "Использовать медиатеку"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:702
+msgid ""
+"Indexes your folders so videos and music show up on the home page. Takes "
+"effect after a restart."
+msgstr "Индексирует ваши папки, чтобы видео и музыка появлялись на главной странице. Вступает в силу после перезапуска."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:709
+msgid "Ignored file extensions"
+msgstr "Пропускаемые расширения файлов"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:710
+msgid "File types skipped when a folder is opened, separated by commas."
+msgstr "Типы файлов, пропускаемые при открытии папки, через запятую."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:718
+msgid "Network Connections & Security"
+msgstr "Сетевые подключения и безопасность"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:723
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:725
+msgid "Buffering"
+msgstr "Буферизация"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:726
+msgid "How much VLC loads ahead. Choose Custom to set each source below."
+msgstr "Насколько заранее VLC загружает данные. Выберите «Другое», чтобы настроить каждый источник ниже."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:727
+msgid "Local files"
+msgstr "Локальные файлы"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:729
+msgid "Network streams"
+msgstr "Сетевые потоки"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:730
+msgid "Live capture"
+msgstr "Захват в реальном времени"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:734
+msgid "Proxy"
+msgstr "Прокси"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:736
+msgid "The proxy for web streams, as http://host:port/."
+msgstr "Прокси для веб-потоков в формате http://host:port/."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:737
+msgid "System proxy"
+msgstr "Системный прокси"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:738
+msgid "Only needed if the proxy asks for one."
+msgstr "Нужен, только если прокси требует пароль."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:742
+msgid "Security"
+msgstr "Безопасность"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:744
+msgid "Verify certificates against the system trust store"
+msgstr "Проверять сертификаты по системному хранилищу доверенных сертификатов"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:745
+msgid "Trusts the certificates your system trusts for secure streams."
+msgstr "Доверяет для защищённых потоков тем же сертификатам, что и система."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:746
+msgid "Cipher preference"
+msgstr "Предпочтения шифров"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:747
+msgid "Stricter settings refuse older encryption that some servers still use."
+msgstr "Более строгие настройки отклоняют устаревшее шифрование, которое ещё используют некоторые серверы."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:754
+msgid "Network timeout"
+msgstr "Тайм-аут сети"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:754
+msgid "How long VLC waits for a server before giving up."
+msgstr "Сколько VLC ждёт ответа сервера, прежде чем прекратить попытки."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:762
+msgid "Performance"
+msgstr "Производительность"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:763
+msgid "Performance Settings"
+msgstr "Настройки производительности"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:771
+msgid "Lets the graphics card decode video to save power."
+msgstr "Позволяет видеокарте декодировать видео для экономии энергии."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:772
+msgid "Video post-processing"
+msgstr "Пост-обработка видео"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:773
+msgid ""
+"Smooths out blocky compression artefacts. Applies when the post-processing "
+"filter is used."
+msgstr "Сглаживает блочные артефакты сжатия. Действует при использовании фильтра пост-обработки."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:775
+msgid "Skip the H.264 loop filter"
+msgstr "Пропускать петлевой фильтр H.264"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:776
+msgid "Speeds up H.264 decoding on slow computers at some cost to quality."
+msgstr "Ускоряет декодирование H.264 на медленных компьютерах ценой некоторой потери качества."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:777
+msgid "Decoding threads"
+msgstr "Потоки декодирования"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:778
+msgid "How many processor threads decode video. 0 picks a number for you."
+msgstr "Сколько потоков процессора декодируют видео. При 0 число выбирается автоматически."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:782
+msgid "Smooth Playback"
+msgstr "Плавное воспроизведение"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:784
+msgid "Drop frames when the system can't keep up"
+msgstr "Пропускать кадры, если система не успевает"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:785
+msgid "Skip frames when decoding"
+msgstr "Пропускать кадры при декодировании"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:786
+msgid "Lets the decoder skip frames on slow computers."
+msgstr "Позволяет декодеру пропускать кадры на медленных компьютерах."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:792
+msgid "Developer"
+msgstr "Для разработчиков"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:794
+msgid "Decoder"
+msgstr "Декодер"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:794
+msgid "The decoders VLC tries first, as a comma separated list."
+msgstr "Декодеры, которые VLC пробует первыми, списком через запятую."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:796
+msgid "Follows the clock of a live source to avoid drift."
+msgstr "Следует часам источника прямой трансляции, чтобы избежать рассинхронизации."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:797
+msgid "How far the clock may drift before VLC corrects it."
+msgstr "Насколько могут разойтись часы, прежде чем VLC их скорректирует."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:799
+msgid "Clock reference averaging"
+msgstr "Усреднение опорных часов"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:799
+msgid "How many clock samples VLC averages."
+msgstr "Сколько отсчётов часов усредняет VLC."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:807
+msgid "Recording, Casting & Streaming Out"
+msgstr "Запись, трансляция и вывод потока"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:814
+msgid "Save recordings to"
+msgstr "Сохранять записи в"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:814
+msgid "The folder for recordings."
+msgstr "Папка для записей."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:815
+msgid "Record without re-encoding when possible"
+msgstr "Записывать без перекодирования, если возможно"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:819
+msgid "Casting"
+msgstr "Трансляция"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:821
+msgid "Cast quality"
+msgstr "Качество трансляции"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:822
+msgid "Lower quality casts more smoothly over a slow network."
+msgstr "При низком качестве трансляция идёт плавнее по медленной сети."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:828
+msgid "Play locally while streaming"
+msgstr "Воспроизводить локально во время вещания"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:829
+msgid "Include audio"
+msgstr "Включать аудио"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:830
+msgid "Include video"
+msgstr "Включать видео"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:832
+msgid "Encoding preset"
+msgstr "Предустановка кодирования"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:833
+msgid "Slower presets give better quality for the same file size."
+msgstr "Более медленные предустановки дают лучшее качество при том же размере файла."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:834
+msgid "Tuning"
+msgstr "Оптимизация"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:834
+msgid "Tunes the encoder for a kind of content."
+msgstr "Настраивает кодер под тип содержимого."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:841
+msgid "Cast port"
+msgstr "Порт трансляции"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:841
+msgid "The port cast devices connect to."
+msgstr "Порт, к которому подключаются устройства трансляции."
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:849
+msgid "Add-ons & Scripts"
+msgstr "Дополнения и скрипты"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:854
+msgid "Add-ons"
+msgstr "Дополнения"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:857
+msgid "Load add-ons on startup"
+msgstr "Загружать дополнения при запуске"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:349
+msgid "Current screen"
+msgstr "Текущий экран"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:357
+msgid "Repeat one"
+msgstr "Повторять один"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:381
+msgid "Box"
+msgstr "Подложка"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:672
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:82
+#: modules/gui/qt/util/color_scheme_model.cpp:25
+msgid "Light"
+msgstr "Светлый"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:699
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:186
+msgid "Custom color"
+msgstr "Свой цвет"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:757
+msgid "Remember last volume"
+msgstr "Запоминать громкость"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:797
+msgid "Always starts at:"
+msgstr "Всегда начинать с:"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:818
+msgid "Startup volume level"
+msgstr "Уровень громкости при запуске"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:33
+msgid "Add Subtitles"
+msgstr "Добавить субтитры"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:67
+msgid "To This File"
+msgstr "К этому файлу"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:68
+msgid "To This Folder"
+msgstr "К этой папке"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:69
+msgid "To the Play Queue"
+msgstr "К очереди воспроизведения"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:72
+msgid "Add subtitles to"
+msgstr "Добавить субтитры к"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:79
+msgid "From Computer"
+msgstr "С компьютера"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:80
+msgid "From OpenSubtitles"
+msgstr "С OpenSubtitles"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:81
+msgid "From Link ..."
+msgstr "По ссылке ..."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:84
+msgid "Subtitle source"
+msgstr "Источник субтитров"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:93
+msgid "Choose a folder"
+msgstr "Выберите папку"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:147
+msgid ""
+"Nothing is playing. Play a file first, or add subtitles to a folder or to "
+"the play queue."
+msgstr "Ничего не воспроизводится. Сначала воспроизведите файл или добавьте субтитры к папке или очереди воспроизведения."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:149
+msgid "Paste a link to a subtitle file (.srt, .vtt, .ass)."
+msgstr "Вставьте ссылку на файл субтитров (.srt, .vtt, .ass)."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:151
+msgid "The play queue is empty."
+msgstr "Очередь воспроизведения пуста."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:153
+msgid "No videos in this folder."
+msgstr "В этой папке нет видео."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:154
+msgid "No subtitles found."
+msgstr "Субтитры не найдены."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:171
+msgid "OpenSubtitles"
+msgstr "OpenSubtitles"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:172
+msgid ""
+"VLsub searches OpenSubtitles for the playing file and loads the subtitles "
+"you pick."
+msgstr "VLsub ищет на OpenSubtitles субтитры для воспроизводимого файла и загружает выбранные."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:178
+msgid "Search OpenSubtitles"
+msgstr "Искать на OpenSubtitles"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:313
+msgid "Change subtitle for %1"
+msgstr "Сменить субтитры для %1"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:329
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:371
+msgid "No subtitle"
+msgstr "Без субтитров"
+
+#: modules/gui/qt/dialogs/subtitles/subtitles_model.cpp:320
+msgid "Subtitles Folder"
+msgstr "Папка субтитров"
+
+#: modules/gui/qt/dialogs/extended/extended.cpp:52
+msgid "Effects and Filters"
+msgstr "Эффекты и фильтры"
+
+#: modules/gui/qt/dialogs/extended/qml/EffectsExpander.qml:59
+msgid "Collapse Settings"
+msgstr "Свернуть настройки"
+
+#: modules/gui/qt/dialogs/extended/qml/EffectsExpander.qml:59
+msgid "Expand Settings"
+msgstr "Развернуть настройки"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:119
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:124
+msgid "Audio Language"
+msgstr "Язык аудио"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:130
+msgid "Mix Mode"
+msgstr "Режим микширования"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:151
+msgid "Audio Track Delay"
+msgstr "Задержка аудиодорожки"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:248
+msgid "RMS / Peak"
+msgstr "RMS / пик"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:273
+msgid "Knee Radius"
+msgstr "Радиус перегиба"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:279
+msgid "Makeup Gain"
+msgstr "Подъём уровня"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:336
+msgid "Delay Time"
+msgstr "Время задержки"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:341
+msgid "Feedback Gain"
+msgstr "Усиление отзвука"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:363
+msgid "Adjust Pitch"
+msgstr "Изменить высоту тона"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:366
+msgid "semitones"
+msgstr "полутонов"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:96
+msgid "Loud and then Quiet Movies"
+msgstr "Фильмы с громкими и тихими сценами"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:137
+msgid "Custom Preset %1"
+msgstr "Своя предустановка %1"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:205
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:323
+msgid "Default Preset"
+msgstr "Предустановка по умолчанию"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:241
+msgid "Open Advanced Settings"
+msgstr "Открыть расширенные настройки"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:297
+msgid "New Preset"
+msgstr "Новая предустановка"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:340
+msgid "Remove Preset"
+msgstr "Удалить предустановку"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:47
+msgid "Show Statistics"
+msgstr "Показать статистику"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:69
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:80
+msgid "Sleep Timer"
+msgstr "Таймер сна"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "15 minutes"
+msgstr "15 минут"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "30 minutes"
+msgstr "30 минут"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "45 minutes"
+msgstr "45 минут"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:77
+msgid "1 hour"
+msgstr "1 час"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:77
+msgid "2 hours"
+msgstr "2 часа"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:86
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:99
+msgid "Audio Visualizer"
+msgstr "Аудиовизуализация"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:107
+msgid "Speed"
+msgstr "Скорость"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:75
+msgid "Subtitle Track Delay"
+msgstr "Задержка дорожки субтитров"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:96
+msgid "Subtitle Duration Factor"
+msgstr "Коэффициент длительности субтитров"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:112
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:118
+msgid "Embedded Sub Format"
+msgstr "Формат встроенных субтитров"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:123
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:128
+msgid "Subtitle Font"
+msgstr "Шрифт субтитров"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:147
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:154
+msgid "Outline Color"
+msgstr "Цвет контура"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:160
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:165
+msgid "Subtitle Offset"
+msgstr "Смещение субтитров"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:173
+msgid "Smallest"
+msgstr "Самый маленький"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:176
+msgid "Font Size"
+msgstr "Размер шрифта"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:159
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:171
+msgid "Flip"
+msgstr "Отражение"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:189
+msgid "deg"
+msgstr "град."
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:260
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:274
+msgid "Render"
+msgstr "Воспроизводить на"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:268
+msgid "Local"
+msgstr "Локально"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:349
+msgid "Sharpen Sigma"
+msgstr "Сигма резкости"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:356
+msgid "Banding Removal Radius"
+msgstr "Радиус устранения полос"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:364
+msgid "Film Grain Variance"
+msgstr "Разброс зернистости плёнки"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:409
+msgid "Link top and bottom"
+msgstr "Связать верх и низ"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:410
+msgid "Link left and right"
+msgstr "Связать левый и правый края"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:479
+msgid "Color Extraction"
+msgstr "Извлечение цвета"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:486
+msgid "Color Threshold"
+msgstr "Цветовой порог"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:509
+msgid "Negate Colors"
+msgstr "Инверсия цветов"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:534
+msgid "Gradient mode"
+msgstr "Режим градиента"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:545
+msgid "Gradient color"
+msgstr "Цвет градиента"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:565
+msgid "Sepia Intensity"
+msgstr "Интенсивность сепии"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:583
+msgid "Magnification"
+msgstr "Увеличение"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:600
+msgid "Show text"
+msgstr "Показывать текст"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:609
+msgid "Overlay text"
+msgstr "Текст наложения"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:614
+msgid "Show logo"
+msgstr "Показывать логотип"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:619
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:623
+msgid "Logo file"
+msgstr "Файл логотипа"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:666
+msgid "Anti-flickering"
+msgstr "Устранение мерцания"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:34
+msgid "Orange"
+msgstr "Оранжевый"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:34
+msgid "Cyan"
+msgstr "Голубой"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:35
+msgid "Pink"
+msgstr "Розовый"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:35
+msgid "Grey"
+msgstr "Серый"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:60
+msgid "Select your preferred theme and color."
+msgstr "Выберите тему и цвет."
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:121
+msgid "Modern"
+msgstr "Современный"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:121
+msgid "Classic"
+msgstr "Классический"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:124
+msgid "Layout"
+msgstr "Макет"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunDialog.qml:145
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:61
+msgid "Welcome to VLC!"
+msgstr "Добро пожаловать в VLC!"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunPrivacy.qml:50
+msgid "Choose what VLC may fetch from the Internet."
+msgstr "Выберите, что VLC может загружать из интернета."
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunPrivacy.qml:61
+msgid "<p>In order to protect your privacy, <i>VLC media player</i> does <b>not</b> collect personal data or transmit them, not even in anonymized form, to anyone.</p>\n<p>Nevertheless, <i>VLC</i> is able to automatically retrieve information about the media in your play queue from third party Internet-based services. This includes cover art, track names, artist names and other meta-data.</p>\n<p>Consequently, this may entail identifying some of your media files to third party entities. Therefore the <i>VLC</i> developers require your express consent for the media player to access the Internet automatically.</p>\n"
+msgstr "<p>Для защиты ваших личных сведений <i>медиапроигрыватель VLC</i> <b>не</b> собирает ваши персональные данные и не передаёт их никому, даже в обезличенном виде.</p>\n<p>Тем не менее, <i>VLC</i> может автоматически запрашивать сведения о медиафайлах в очереди воспроизведения в сторонних веб-службах. В частности, это могут быть обложки альбомов, названия дорожек, имена исполнителей и другие метаданные.</p>\n<p>Как следствие, это позволяет таким веб-службам идентифицировать некоторые ваши медиафайлы. Поэтому разработчики <i>VLC</i> не позволяют медиапроигрывателю автоматически обращаться в Интернет без вашего предварительного согласия.</p>\n"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:37
+msgid "Seek Backward / Forward"
+msgstr "Перемотка назад / вперёд"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:38
+msgid "Previous / Next Item"
+msgstr "Предыдущий / следующий элемент"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:39
+msgid "Previous / Next Frame"
+msgstr "Предыдущий / следующий кадр"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:40
+msgid "Cycle Subtitle Track"
+msgstr "Сменить дорожку субтитров"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:41
+msgid "Cycle Audio Track"
+msgstr "Сменить аудиодорожку"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:44
+msgid "Toggle Fullscreen"
+msgstr "Вкл./выкл. полноэкранный режим"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:45
+msgid "Increase / Decrease Volume"
+msgstr "Увеличить / уменьшить громкость"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:47
+msgid "Cycle Loop Mode"
+msgstr "Сменить режим повтора"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:48
+msgid "Take a Snapshot"
+msgstr "Сделать снимок"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:63
+msgid "Learn the basic keyboard shortcuts."
+msgstr "Изучите основные горячие клавиши."
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:200
+msgid "Find the full list in the menu."
+msgstr "Полный список есть в меню."
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:71
+msgid ""
+"VLC is a free and open source cross-platform multimedia player and framework "
+"that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and "
+"various streaming protocols."
+msgstr "VLC — бесплатный кроссплатформенный мультимедийный проигрыватель и фреймворк с открытым исходным кодом, который воспроизводит большинство мультимедийных файлов, а также DVD, Audio CD, VCD и различные потоковые протоколы."
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:86
+msgid "Choose a Media Folder to get started with"
+msgstr "Выберите папку с медиафайлами, чтобы начать"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:87
+msgid "This build of VLC has no media library."
+msgstr "В этой сборке VLC нет медиатеки."
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:117
+msgid "Media folder"
+msgstr "Папка с медиафайлами"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:31
+#: modules/gui/qt/menus/menus.cpp:900
+msgid "About VLC"
+msgstr "О VLC"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:174
+msgid ""
+"VLC media player is a free and open source media player, encoder, and "
+"streamer made by the volunteers of the %1 community."
+msgstr "VLC media player — бесплатный медиаплеер, кодировщик и потоковый сервер с открытым исходным кодом, созданный добровольцами сообщества %1."
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:177
+msgid ""
+"VLC uses its internal codecs, works on essentially every popular platform, "
+"and can read almost all files, CDs, DVDs, network streams, capture cards and "
+"other media formats!"
+msgstr "VLC использует собственные кодеки, работает практически на всех популярных платформах и может читать почти все файлы, CD, DVD, сетевые потоки, карты захвата и другие медиаформаты!"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:179
+msgid "Help and join us!"
+msgstr "Помогите нам и присоединяйтесь!"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:181
+msgid "Interface design by %1, licensed under %2."
+msgstr "Дизайн интерфейса: %1, лицензия %2."
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:80
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:111
+msgid "Network URL"
+msgstr "Сетевой URL"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:81
+msgid "You can enter multiple links to load."
+msgstr "Можно ввести несколько ссылок."
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:102
+msgid "e.g., https://www.example.com/stream.avi"
+msgstr "например, https://www.example.com/stream.avi"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:129
+msgid "Playlist Name (optional)"
+msgstr "Название плейлиста (необязательно)"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:144
+msgid "e.g., Favorite TV Channels"
+msgstr "например, Любимые телеканалы"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:168
+msgid "Music Style"
+msgstr "Музыкальный стиль"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:525
+msgid "Movies"
+msgstr "Фильмы"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:592
+msgid "Shows"
+msgstr "Сериалы"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:661
+msgid "Work"
+msgstr "Работа"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:208
+#: modules/gui/qt/menus/menus.cpp:896
+msgid "Customize Player"
+msgstr "Настройка плеера"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:328
+msgid ""
+"Drag items around and out of the box below to re-order them. Drag items into "
+"the box to remove them from the player."
+msgstr "Перетаскивайте элементы и вытаскивайте их из поля ниже, чтобы изменить порядок. Перетащите элемент в поле, чтобы убрать его из плеера."
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:416
+msgid "Control bar layout"
+msgstr "Макет панели управления"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:492
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:57
+msgid "Seek Bar"
+msgstr "Полоса перемотки"
+
+#: modules/gui/qt/maininterface/qml/LocalTopbar.qml:34
+msgid "Title bar"
+msgstr "Строка заголовка"
+
+#: modules/gui/qt/maininterface/qml/LocalTopbar.qml:40
+#: modules/gui/qt/player/qml/TopBar.qml:338
+msgid "VLC Media Player"
+msgstr "VLC Media Player"
+
+#: modules/gui/qt/maininterface/qml/SideNavigationPane.qml:290
+msgid "Add item"
+msgstr "Добавить элемент"
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:31
+msgid "Open Multiple Files..."
+msgstr "Открыть несколько файлов..."
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:32
+msgid "Open Folder..."
+msgstr "Открыть папку..."
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:34
+msgid "Open Network Stream..."
+msgstr "Открыть сетевой поток..."
+
+#: modules/gui/qt/maininterface/qml/LibraryPanel.qml:32
+#: modules/gui/qt/player/qml/TopBar.qml:236
+msgid "Library Panel"
+msgstr "Панель медиатеки"
+
+#: modules/gui/qt/medialibrary/qml/HomeDisplay.qml:124
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:269
+msgid "Listen Again"
+msgstr "Послушать снова"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:37
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:62
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:56
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:80
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:73
+msgid "Newest First"
+msgstr "Сначала новые"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:38
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:63
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:57
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:81
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:74
+msgid "Oldest First"
+msgstr "Сначала старые"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:39
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:64
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:58
+#: modules/gui/qt/medialibrary/qml/MusicGenres.qml:60
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:37
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:104
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:85
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:108
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:146
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:75
+msgid "Title A-Z"
+msgstr "Название А-Я"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:40
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:65
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:59
+#: modules/gui/qt/medialibrary/qml/MusicGenres.qml:61
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:38
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:105
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:86
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:109
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:147
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:76
+msgid "Title Z-A"
+msgstr "Название Я-А"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:41
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:66
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:62
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:47
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:87
+msgid "Duration Ascending"
+msgstr "Длительность по возрастанию"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:42
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:67
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:63
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:48
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:88
+msgid "Duration Descending"
+msgstr "Длительность по убыванию"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:433
+msgid "Latest Streams"
+msgstr "Последние потоки"
+
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:229
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:221
+#: modules/gui/qt/player/qml/Player.qml:704
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:60
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:77
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:39
+msgid "Artist A-Z"
+msgstr "Исполнитель А-Я"
+
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:61
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:78
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:40
+msgid "Artist Z-A"
+msgstr "Исполнитель Я-А"
+
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:79
+msgid "Most Tracks First"
+msgstr "Сначала с большим числом дорожек"
+
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:80
+msgid "Fewest Tracks First"
+msgstr "Сначала с меньшим числом дорожек"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:41
+msgid "Album A-Z"
+msgstr "Альбом А-Я"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:42
+msgid "Album Z-A"
+msgstr "Альбом Я-А"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:43
+msgid "Track Number Ascending"
+msgstr "Номер дорожки по возрастанию"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:44
+msgid "Track Number Descending"
+msgstr "Номер дорожки по убыванию"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:45
+msgid "Disc Number Ascending"
+msgstr "Номер диска по возрастанию"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:46
+msgid "Disc Number Descending"
+msgstr "Номер диска по убыванию"
+
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:482
+msgid "Create playlist"
+msgstr "Создать плейлист"
+
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:78
+msgid "Unwatched First"
+msgstr "Сначала непросмотренные"
+
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:79
+msgid "Watched First"
+msgstr "Сначала просмотренные"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:61
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:899
+msgid "Play as Audio"
+msgstr "Воспроизвести как аудио"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:66
+msgid "Play as Album"
+msgstr "Воспроизвести как альбом"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:72
+msgid "Mark as Watched"
+msgstr "Отметить как просмотренное"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:77
+msgid "Mark as Unwatched"
+msgstr "Отметить как непросмотренное"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:82
+msgid "Favorite"
+msgstr "В избранное"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:102
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:847
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:905
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:957
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:1026
+msgid "Add to Queue"
+msgstr "Добавить в очередь"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:106
+msgid "Add Album to Queue"
+msgstr "Добавить альбом в очередь"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:116
+msgid "Add to Video Playlist"
+msgstr "Добавить в видеоплейлист"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:116
+msgid "Add to Audio Playlist"
+msgstr "Добавить в аудиоплейлист"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:120
+msgid "Show in File Explorer"
+msgstr "Показать в файловом менеджере"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:130
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:992
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:1031
+msgid "Properties && Metadata"
+msgstr "Свойства и метаданные"
+
+#: modules/gui/qt/medialibrary/qml/RecentDisplay.qml:32
+#: modules/gui/qt/widgets/qml/PageExt.qml:153
+msgid "Recent"
+msgstr "Недавние"
+
+#: modules/gui/qt/medialibrary/qml/RecentDisplay.qml:106
+msgid "Nothing played yet"
+msgstr "Пока ничего не воспроизводилось"
+
+#: modules/gui/qt/menus/menus.cpp:321
+msgid "Customize &Player..."
+msgstr "Настройка &плеера..."
+
+#: modules/gui/qt/menus/menus.cpp:323
+msgid "&Keyboard Shortcuts..."
+msgstr "&Горячие клавиши..."
+
+#: modules/gui/qt/menus/menus.cpp:327
+msgid "&Global Settings..."
+msgstr "&Общие настройки..."
+
+#: modules/gui/qt/menus/menus.cpp:372
+msgid "&Library Panel"
+msgstr "Панель &медиатеки"
+
+#: modules/gui/qt/menus/menus.cpp:416
+msgid "&Theme"
+msgstr "&Тема"
+
+#: modules/gui/qt/menus/menus.cpp:790
+msgid "Open File(s)"
+msgstr "Открыть файлы"
+
+#: modules/gui/qt/menus/menus.cpp:849
+msgid "New Playlist..."
+msgstr "Новый плейлист..."
+
+#: modules/gui/qt/menus/menus.cpp:874
+msgid "Profile (%1)"
+msgstr "Профиль (%1)"
+
+#: modules/gui/qt/menus/menus.cpp:888
+msgid "New"
+msgstr "Новый"
+
+#: modules/gui/qt/menus/menus.cpp:898
+#: modules/gui/qt/widgets/qml/PageExt.qml:251
+msgid "Global Settings..."
+msgstr "Общие настройки..."
+
+#: modules/gui/qt/menus/menus.cpp:905
+#: modules/gui/qt/widgets/qml/PageExt.qml:426
+msgid "More"
+msgstr "Ещё"
+
+#: modules/gui/qt/menus/menus.cpp:972
+msgid "Show UI"
+msgstr "Показать интерфейс"
+
+#: modules/gui/qt/menus/menus.cpp:972
+msgid "Hide UI"
+msgstr "Скрыть интерфейс"
+
+#: modules/gui/qt/menus/menus.cpp:1019
+msgid "Player &Settings"
+msgstr "&Настройки плеера"
+
+#: modules/gui/qt/menus/menus.cpp:1026
+msgid "More Settings"
+msgstr "Другие настройки"
+
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:110
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:148
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:77
+msgid "URI Ascending"
+msgstr "URI по возрастанию"
+
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:111
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:149
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:78
+msgid "URI Descending"
+msgstr "URI по убыванию"
+
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:79
+msgid "File Size Ascending"
+msgstr "Размер файла по возрастанию"
+
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:80
+msgid "File Size Descending"
+msgstr "Размер файла по убыванию"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:41
+#: modules/gui/qt/player/qml/controlbarcontrols/ExtendedSettingsButton.qml:32
+msgid "Player Settings"
+msgstr "Настройки плеера"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:49
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipBackButton.qml:33
+msgid "Jump Backward"
+msgstr "Скачок назад"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:50
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipForwardButton.qml:33
+msgid "Jump Forward"
+msgstr "Скачок вперёд"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:75
+msgid "Divider"
+msgstr "Разделитель"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:76
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipBack15Button.qml:33
+msgid "Backward 15s"
+msgstr "Назад на 15 с"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:77
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipForward15Button.qml:33
+msgid "Forward 15s"
+msgstr "Вперёд на 15 с"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:79
+#: modules/gui/qt/player/qml/controlbarcontrols/HomeButton.qml:31
+msgid "Go Home"
+msgstr "На главную"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:81
+#: modules/gui/qt/player/qml/controlbarcontrols/ReplayButton.qml:33
+msgid "Replay"
+msgstr "Воспроизвести снова"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:82
+#: modules/gui/qt/player/qml/controlbarcontrols/ThumbnailWidget.qml:65
+msgid "Thumbnail"
+msgstr "Миниатюра"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:83
+#: modules/gui/qt/player/qml/controlbarcontrols/TitleWidget.qml:37
+msgid "File Name"
+msgstr "Имя файла"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:84
+#: modules/gui/qt/player/qml/controlbarcontrols/ArtistWidget.qml:37
+msgid "Artist Name"
+msgstr "Имя исполнителя"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:85
+#: modules/gui/qt/player/qml/controlbarcontrols/FolderWidget.qml:51
+msgid "Folder Name"
+msgstr "Имя папки"
+
+#: modules/gui/qt/player/qml/Player.qml:711
+msgid "title"
+msgstr "название"
+
+#: modules/gui/qt/player/qml/ResumeDialog.qml:123
+msgid "You already watched part of this video."
+msgstr "Вы уже смотрели часть этого видео."
+
+#: modules/gui/qt/player/qml/TopBar.qml:282
+msgid "Show in library"
+msgstr "Показать в медиатеке"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:70
+msgid "Embedded Tracks"
+msgstr "Встроенные дорожки"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:75
+msgid "Add video track"
+msgstr "Добавить видеодорожку"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:85
+msgid "Synchronize audio"
+msgstr "Синхронизировать звук"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:92
+msgid "Add audio track"
+msgstr "Добавить аудиодорожку"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:130
+msgid "Output Device"
+msgstr "Устройство вывода"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:144
+msgid "External Tracks"
+msgstr "Внешние дорожки"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:148
+msgid "Synchronize subtitles"
+msgstr "Синхронизировать субтитры"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:163
+msgid "Download subtitles"
+msgstr "Загрузить субтитры"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:94
+msgid "%1 Bookmark"
+msgid_plural "%1 Bookmarks"
+msgstr[0] "%1 закладка"
+msgstr[1] "%1 закладки"
+msgstr[2] "%1 закладок"
+msgstr[3] "%1 закладки"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:104
+msgid "Manage bookmarks"
+msgstr "Управление закладками"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:114
+msgid "Add bookmark"
+msgstr "Добавить закладку"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:139
+msgid "Add a bookmark to jump back to this moment later."
+msgstr "Добавьте закладку, чтобы потом вернуться к этому моменту."
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:140
+msgid "Bookmarks need the media library."
+msgstr "Для закладок нужна медиатека."
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:161
+msgid "This media has no chapters."
+msgstr "В этом медиафайле нет глав."
+
+#: modules/gui/qt/player/qml/controlbarcontrols/VolumeWidget.qml:106
+msgid "Unmute"
+msgstr "Включить звук"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/AudioTrackButton.qml:30
+msgid "Audio tracks"
+msgstr "Аудиодорожки"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:47
+msgid "Seek bar"
+msgstr "Полоса перемотки"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:117
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:146
+msgid "Jump to time"
+msgstr "Перейти ко времени"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:186
+msgid "Progress"
+msgstr "Ход воспроизведения"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:208
+msgid "Show duration"
+msgstr "Показывать длительность"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:208
+msgid "Show remaining time"
+msgstr "Показывать оставшееся время"
+
+#: modules/gui/qt/playlist/qml/PlaylistDelegate.qml:174
+msgid "Move"
+msgstr "Переместить"
+
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:170
+msgid "%1 item - %2"
+msgid_plural "%1 items - %2"
+msgstr[0] "%1 элемент - %2"
+msgstr[1] "%1 элемента - %2"
+msgstr[2] "%1 элементов - %2"
+msgstr[3] "%1 элемента - %2"
+
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:263
+msgid "Remove from the queue"
+msgstr "Удалить из очереди"
+
+#: modules/gui/qt/qt.cpp:304
+msgid "Fill the volume slider with the accent color instead of green."
+msgstr "Заливать ползунок громкости акцентным цветом вместо зелёного."
+
+#: modules/gui/qt/widgets/qml/GridSortFilterControls.qml:66
+msgid "Grid View"
+msgstr "Сетка"
+
+#: modules/gui/qt/widgets/qml/GridSortFilterControls.qml:66
+msgid "List View"
+msgstr "Список"
+
+#: modules/gui/qt/widgets/qml/ColorField.qml:67
+msgid "Pick a color"
+msgstr "Выберите цвет"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:155
+msgid "Discover"
+msgstr "Обзор"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:250
+msgid "Add Folder to Play Queue..."
+msgstr "Добавить папку в очередь воспроизведения..."
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:351
+msgid "Show parent folders"
+msgstr "Показать родительские папки"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:435
+msgid "Open full library"
+msgstr "Открыть всю медиатеку"
+
+#: modules/gui/qt/widgets/qml/ToggleIndicator.qml:87
+msgid "ON"
+msgstr "ВКЛ"
+
+#: modules/gui/qt/widgets/qml/ToggleIndicator.qml:87
+msgid "OFF"
+msgstr "ВЫКЛ"

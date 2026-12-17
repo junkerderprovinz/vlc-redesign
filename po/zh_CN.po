@@ -33976,10 +33976,6 @@ msgstr "媒体管理器列表"
 #~ msgstr "视频编码器 (使用 OpenMAX IL)"
 
 #, fuzzy
-#~ msgid "Jump to time"
-#~ msgstr "转到时间"
-
-#, fuzzy
 #~ msgid "Open CrashLog..."
 #~ msgstr "打开光盘..."
 
@@ -33998,10 +33994,6 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Open BDMV folder"
 #~ msgstr "打开 VIDEO_TS / BDMV 文件夹"
-
-#, fuzzy
-#~ msgid "Output module"
-#~ msgstr "输出模块"
 
 #, fuzzy
 #~ msgid "Graphic Equalizer"
@@ -34162,10 +34154,6 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Clone the image"
 #~ msgstr "清除消息"
-
-#, fuzzy
-#~ msgid "Magnification"
-#~ msgstr "放大/扩大"
 
 #, fuzzy
 #~ msgid "Image colors inversion"
@@ -34581,10 +34569,6 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Time between two alarm messages in ms (default 2000)"
 #~ msgstr "两条警告信息的间隔时间，以毫秒为单位"
-
-#, fuzzy
-#~ msgid "Feedback Gain"
-#~ msgstr "反馈增益"
 
 #, fuzzy
 #~ msgid "Fixed point audio format conversions"
@@ -35112,10 +35096,6 @@ msgstr "媒体管理器列表"
 #~ msgstr "字体颜色"
 
 #, fuzzy
-#~ msgid "Font Size"
-#~ msgstr "字体大小"
-
-#, fuzzy
 #~ msgid "Subtitle Languages"
 #~ msgstr "字幕语言"
 
@@ -35126,10 +35106,6 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Force Bold"
 #~ msgstr "强制加粗"
-
-#, fuzzy
-#~ msgid "Outline Color"
-#~ msgstr "轮廓颜色"
 
 #, fuzzy
 #~ msgid "Enable Video"
@@ -35315,10 +35291,6 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Detailed View"
 #~ msgstr "详细列表"
-
-#, fuzzy
-#~ msgid "List View"
-#~ msgstr "媒体视图"
 
 #, fuzzy
 #~ msgid "Select an action to change the associated hotkey"
@@ -35561,10 +35533,6 @@ msgstr "媒体管理器列表"
 #~ msgstr "启用视频串流输出"
 
 #, fuzzy
-#~ msgid "Audio Language"
-#~ msgstr "音频语言"
-
-#, fuzzy
 #~ msgid "Subtitles encoder"
 #~ msgstr "字幕编码器"
 
@@ -35755,10 +35723,6 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Input Media"
 #~ msgstr "输入媒体"
-
-#, fuzzy
-#~ msgid "File Name"
-#~ msgstr "文件名"
 
 #, fuzzy
 #~ msgid "Rows:"
@@ -37250,10 +37214,6 @@ msgstr "媒体管理器列表"
 #~ msgstr "设备类型"
 
 #, fuzzy
-#~ msgid "title"
-#~ msgstr "标题"
-
-#, fuzzy
 #~ msgid "Key"
 #~ msgstr "按键:"
 
@@ -37288,10 +37248,6 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Video On Demand"
 #~ msgstr "视频点播 ( VOD )"
-
-#, fuzzy
-#~ msgid "Classic"
-#~ msgstr "经典"
 
 #, fuzzy
 #~ msgid "Other codecs"
@@ -37543,10 +37499,6 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Go to Chapter"
 #~ msgstr "章节"
-
-#, fuzzy
-#~ msgid "Speed"
-#~ msgstr "Speex"
 
 #, fuzzy
 #~ msgid "VLC media player: Open Media Files"
@@ -38580,3 +38532,2639 @@ msgstr "媒体管理器列表"
 #, fuzzy
 #~ msgid "Addon Manager"
 #~ msgstr "插件管理器"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:31
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:262
+#: modules/gui/qt/menus/menus.cpp:894
+msgid "Keyboard Shortcuts"
+msgstr "键盘快捷键"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:69
+msgid "Search Keyboard Shortcuts..."
+msgstr "搜索键盘快捷键..."
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:76
+msgid "All Fields"
+msgstr "所有字段"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:79
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:129
+msgid "Global Hotkey"
+msgstr "全局热键"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:95
+msgid "Changes take effect after VLC restarts."
+msgstr "更改将在 VLC 重启后生效。"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:231
+msgid "No shortcuts match your search."
+msgstr "没有与搜索匹配的快捷键。"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:264
+msgid "Global hotkey for %1"
+msgstr "%1 的全局热键"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:264
+msgid "Hotkey for %1"
+msgstr "%1 的热键"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:269
+msgid "Click to change, Delete to remove, right-click to reset"
+msgstr "单击以更改，按 Delete 移除，右键单击重置"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:308
+msgid "The key was removed from \"%1\"."
+msgstr "已从“%1”中移除该按键。"
+
+#: modules/gui/qt/dialogs/hotkeys/qml/KeyboardShortcutsDialog.qml:334
+msgid "Press a key"
+msgstr "请按一个键"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:80
+msgid "The selected media will be added to the end of the playlist."
+msgstr "所选媒体将添加到播放列表末尾。"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:176
+msgid "No playlists yet."
+msgstr "还没有播放列表。"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:194
+msgid "Or create a playlist with this title."
+msgstr "或者用这个标题创建播放列表。"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:206
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:102
+msgid "e.g., Favorite Videos"
+msgstr "例如：最爱的视频"
+
+#: modules/gui/qt/dialogs/playlists/qml/AddToPlaylistDialog.qml:216
+msgid "New playlist title"
+msgstr "新播放列表标题"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:66
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:127
+msgid "Select Files"
+msgstr "选择文件"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:89
+msgid "Playlist Details"
+msgstr "播放列表详情"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:90
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:130
+msgid "The playlist will be saved and displayed with this title."
+msgstr "播放列表将以此标题保存和显示。"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:112
+msgid "Playlist title"
+msgstr "播放列表标题"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:128
+msgid "These files will be added to the playlist."
+msgstr "这些文件将添加到播放列表。"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:141
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:283
+msgid "Add files"
+msgstr "添加文件"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:194
+msgid "Drag files into the box or click here to select files."
+msgstr "将文件拖入框内，或单击此处选择文件。"
+
+#: modules/gui/qt/dialogs/playlists/qml/NewPlaylistDialog.qml:252
+msgid "Remove %1"
+msgstr "移除 %1"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:125
+msgid "No add-ons match your search"
+msgstr "没有与搜索匹配的附加组件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:125
+msgid "No add-ons installed"
+msgstr "未安装附加组件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsAddons.qml:155
+msgid "Find more extensions"
+msgstr "查找更多扩展"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:43
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:68
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:78
+#: modules/gui/qt/player/qml/TracksListPage.qml:188
+#: modules/gui/qt/player/qml/controlbarcontrols/PreferencesButton.qml:31
+msgid "Global Settings"
+msgstr "全局设置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:44
+msgid "Search Results"
+msgstr "搜索结果"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsDialog.qml:460
+msgid "No settings match “%1”"
+msgstr "没有与“%1”匹配的设置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:50
+msgid "%1 dB"
+msgstr "%1 dB"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:76
+msgid "Close Equalizer"
+msgstr "关闭均衡器"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsEqualizer.qml:76
+msgid "Open Equalizer"
+msgstr "打开均衡器"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:59
+msgid "All preferences"
+msgstr "所有偏好设置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:60
+msgid "Every option of VLC and its modules, in the classic preferences window."
+msgstr "在经典偏好设置窗口中显示 VLC 及其模块的全部选项。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:62
+msgid "App"
+msgstr "应用"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:62
+msgid "Media"
+msgstr "媒体"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:75
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:76
+msgid "Theme"
+msgstr "主题"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:77
+#: modules/gui/qt/qt.cpp:303
+msgid "Volume in accent color"
+msgstr "音量使用强调色"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:78
+msgid "Fills the volume slider with the accent color instead of green."
+msgstr "用强调色而非绿色填充音量滑块。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:82
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:331
+msgid "Startup"
+msgstr "启动"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:84
+msgid "Show confirmation and error dialogs"
+msgstr "显示确认和错误对话框"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:85
+msgid "Reports errors in a dialog."
+msgstr "在对话框中报告错误。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:86
+msgid "Check for updates automatically"
+msgstr "自动检查更新"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:87
+msgid "Looks for a new version of VLC every few days."
+msgstr "每隔几天检查一次 VLC 新版本。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:91
+msgid "Diagnostics"
+msgstr "诊断"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:93
+msgid "Save a log"
+msgstr "保存日志"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:94
+msgid "Writes what VLC does to a file you can share when reporting a bug."
+msgstr "将 VLC 的运行情况写入文件，报告错误时可以分享。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:95
+msgid "Log file"
+msgstr "日志文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:95
+msgid "Where the log is saved."
+msgstr "日志的保存位置。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:97
+msgid "Log details"
+msgstr "日志详细程度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:97
+msgid "How much the log records."
+msgstr "日志记录的详细程度。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:105
+msgid "The file format of the saved log."
+msgstr "所保存日志的文件格式。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:106
+msgid "Collect playback statistics"
+msgstr "收集播放统计信息"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:107
+msgid "Counts dropped frames and bitrates for the media information window."
+msgstr "为媒体信息窗口统计丢帧数和位率。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:108
+msgid "Open configurations folder"
+msgstr "打开配置文件夹"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:109
+msgid "Shows the folder where VLC keeps its settings."
+msgstr "显示 VLC 保存设置的文件夹。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:109
+msgid "Opened"
+msgstr "已打开"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:110
+msgid "Reset all settings"
+msgstr "重置所有设置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:111
+msgid "Puts every setting back to its default value."
+msgstr "将所有设置恢复为默认值。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:112
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:266
+msgid "Confirm"
+msgstr "确认"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:116
+msgid "Developer Options"
+msgstr "开发者选项"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:118
+msgid "Write to the system log"
+msgstr "写入系统日志"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:119
+msgid "Sends VLC messages to the log of your operating system."
+msgstr "将 VLC 消息发送到操作系统日志。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:120
+msgid "Include debug messages in the system log"
+msgstr "在系统日志中包含调试消息"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:121
+msgid "Adds detailed debug output to the system log."
+msgstr "向系统日志添加详细的调试输出。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:123
+msgid "System log identity"
+msgstr "系统日志标识"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:123
+msgid "The name VLC uses in the system log."
+msgstr "VLC 在系统日志中使用的名称。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:125
+msgid "System log facility"
+msgstr "系统日志设施"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:125
+msgid "The system log category VLC writes to."
+msgstr "VLC 写入的系统日志类别。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:139
+msgid "Skin"
+msgstr "皮肤"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:141
+msgid "Use a custom skin"
+msgstr "使用自定义皮肤"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:141
+msgid ""
+"Replaces the standard look with a skin file. Takes effect after a restart."
+msgstr "用皮肤文件替换标准外观。重启后生效。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:142
+msgid "Skin file"
+msgstr "皮肤文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:142
+msgid "The skin to load, a .vlt or .xml file."
+msgstr "要加载的皮肤，.vlt 或 .xml 文件。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:149
+msgid "Play video inside main window"
+msgstr "在主窗口内播放视频"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:150
+msgid "Shows video in the main window instead of a separate one."
+msgstr "在主窗口而非单独窗口中显示视频。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:151
+msgid "Resize window to fit video"
+msgstr "调整窗口以适应视频"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:152
+msgid "Changes the window size to match the size of the video."
+msgstr "将窗口大小调整为与视频大小一致。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:154
+msgid "Keep window above other windows"
+msgstr "窗口总在最前"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:155
+msgid "Keeps the video window in front even when another app is active."
+msgstr "即使其他应用处于活动状态，也让视频窗口保持在最前。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:156
+msgid "Show window decorations"
+msgstr "显示窗口装饰"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:157
+msgid "Shows the title bar and border of the operating system."
+msgstr "显示操作系统的标题栏和边框。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:158
+msgid "Show the file name in the title bar"
+msgstr "在标题栏中显示文件名"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:159
+msgid "Uses the name of the playing file as the window title."
+msgstr "使用正在播放的文件名作为窗口标题。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:160
+msgid "Open fullscreen on"
+msgstr "全屏显示于"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:161
+msgid "The screen that fullscreen video appears on."
+msgstr "全屏视频所在的屏幕。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:165
+msgid "Playback Controls"
+msgstr "播放控件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:167
+msgid "Start in compact mode"
+msgstr "以紧凑模式启动"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:168
+msgid "Opens VLC with a smaller control bar."
+msgstr "以较小的控制栏打开 VLC。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:169
+msgid "Auto-hide the controls"
+msgstr "自动隐藏控件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:170
+msgid "Hides the controls over the video when the mouse stops moving."
+msgstr "鼠标停止移动时隐藏视频上的控件。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:172
+msgid "Hide after"
+msgstr "隐藏延时"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "0 s"
+msgstr "0 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+msgid "5 s"
+msgstr "5 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:174
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:652
+msgid "10 s"
+msgstr "10 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:176
+msgid "Show controls in fullscreen"
+msgstr "全屏时显示控件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:177
+msgid "Shows the control bar when you move the mouse in fullscreen."
+msgstr "全屏时移动鼠标即显示控制栏。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:181
+msgid "Notifications and System Tray"
+msgstr "通知和系统托盘"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:183
+msgid "Show a system tray icon"
+msgstr "显示系统托盘图标"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:184
+msgid "Keeps a VLC icon in the notification area."
+msgstr "在通知区域中保留 VLC 图标。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:185
+msgid "Start minimized to the tray"
+msgstr "启动时最小化到托盘"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:186
+msgid "Opens VLC as a tray icon without a window."
+msgstr "以托盘图标方式启动 VLC，不显示窗口。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:188
+msgid "Show a popup when the track changes"
+msgstr "轨道更改时显示弹出通知"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:189
+msgid "Shows the title of the next track in a small notification."
+msgstr "用小通知显示下一个轨道的标题。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:195
+msgid "Show the playlist as a tree"
+msgstr "以树形显示播放列表"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:196
+msgid "Groups playlist items by folder and album."
+msgstr "按文件夹和专辑对播放列表项目分组。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:203
+msgid "Window opacity"
+msgstr "窗口不透明度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:205
+msgid "Pause video when window is minimized"
+msgstr "窗口最小化时暂停视频"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:206
+msgid "Bring VLC to the front when playback starts"
+msgstr "开始播放时将 VLC 置于最前"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:207
+msgid "Moves the window in front of other apps when this kind of media starts."
+msgstr "开始播放此类媒体时，将窗口移到其他应用前面。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:208
+msgid "Show the file browser inside the open dialog"
+msgstr "在打开对话框中显示文件浏览器"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:209
+msgid "Allow the app icon to change"
+msgstr "允许更改应用图标"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:210
+msgid "Fullscreen controls opacity"
+msgstr "全屏控件不透明度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:212
+msgid "Fullscreen controls sensitivity"
+msgstr "全屏控件灵敏度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:213
+msgid "How far the mouse has to move before the controls show up."
+msgstr "鼠标需要移动多远才会显示控件。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:221
+msgid "Privacy"
+msgstr "隐私"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:222
+msgid "Privacy Settings"
+msgstr "隐私设置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:227
+msgid "History"
+msgstr "历史记录"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:230
+msgid "Lists what you played lately on the home page."
+msgstr "在主页上列出最近播放的内容。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:231
+msgid "Clear history now"
+msgstr "立即清除历史记录"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:232
+msgid "Forgets recently played items and saved positions."
+msgstr "清除最近播放的项目和保存的播放位置。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:233
+msgid "Cleared"
+msgstr "已清除"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:239
+msgid "Fetch titles and cover art from the internet"
+msgstr "从互联网获取标题和封面"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:240
+msgid "Looks up missing titles and artwork online."
+msgstr "在线查找缺少的标题和封面图片。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:241
+msgid "Submit played tracks to last.fm"
+msgstr "将播放的曲目提交到 last.fm"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:242
+msgid "Shares the music you play with your last.fm profile."
+msgstr "与您的 last.fm 个人资料分享您播放的音乐。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:243
+msgid "Last.fm username"
+msgstr "Last.fm 用户名"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:243
+msgid "The account your tracks are submitted to."
+msgstr "曲目提交到的账户。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:245
+msgid "Last.fm password"
+msgstr "Last.fm 密码"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:245
+msgid "The password of that account."
+msgstr "该账户的密码。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:247
+msgid "Last.fm submission URL"
+msgstr "Last.fm 提交 URL"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:248
+msgid "Only change this to submit to a compatible service."
+msgstr "仅在提交到兼容服务时才更改此项。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:257
+msgid "Mouse, Keyboard & Remote Controls"
+msgstr "鼠标、键盘和遥控"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:264
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:100
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:54
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:151
+msgid "Defaults"
+msgstr "默认"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:264
+msgid "Edit Keyboard Shortcuts"
+msgstr "编辑键盘快捷键"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:265
+msgid "Reset all shortcuts"
+msgstr "重置所有快捷键"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:266
+msgid "Done"
+msgstr "完成"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:270
+msgid "Skip Amounts"
+msgstr "跳转长度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:272
+msgid "Very short skip"
+msgstr "极短跳转"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:273
+msgid "Short skip"
+msgstr "短跳转"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:274
+msgid "Medium skip"
+msgstr "中跳转"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:275
+msgid "Long skip"
+msgstr "长跳转"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:279
+msgid "Mouse"
+msgstr "鼠标"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:281
+msgid "Scroll wheel"
+msgstr "滚轮"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:282
+msgid "Horizontal scroll"
+msgstr "水平滚动"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:286
+msgid "Remotes"
+msgstr "遥控"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:288
+msgid "Web remote control"
+msgstr "网页遥控"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:289
+msgid ""
+"Lets a browser on another device control VLC. Takes effect after a restart."
+msgstr "允许其他设备上的浏览器控制 VLC。重启后生效。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:292
+msgid "The web remote only works with a password."
+msgstr "网页遥控仅在设置密码后才能使用。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:299
+msgid "Common Shortcuts"
+msgstr "常用快捷键"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:303
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:36
+msgid "Play / Pause"
+msgstr "播放 / 暂停"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:304
+msgid "Toggle fullscreen"
+msgstr "切换全屏"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:305
+msgid "Leave fullscreen"
+msgstr "退出全屏"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:309
+msgid "Very short skip forward"
+msgstr "向前极短跳转"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:310
+msgid "Short skip forward"
+msgstr "向前短跳转"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:311
+msgid "Medium skip forward"
+msgstr "向前中跳转"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:312
+msgid "Next item"
+msgstr "下一项"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:313
+msgid "Previous item"
+msgstr "上一项"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:326
+msgid "Playback Settings"
+msgstr "播放设置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:333
+msgid "Continue where you left off"
+msgstr "从上次停止处继续"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:334
+msgid "Starts a file you watched before at the point where you stopped."
+msgstr "从上次停止的位置开始播放看过的文件。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:335
+msgid "Start playing as soon as a file opens"
+msgstr "打开文件后立即播放"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:336
+msgid "Plays a file right away instead of waiting for you to press play."
+msgstr "立即播放文件，无需等待您按下播放。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:337
+msgid "Default playback speed"
+msgstr "默认播放速度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:340
+msgid "Pause when another app uses audio"
+msgstr "其他应用使用音频时暂停"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:341
+msgid "Pauses during calls and other apps that play sound."
+msgstr "在通话或其他应用播放声音时暂停。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:347
+msgid "Preferred video quality"
+msgstr "首选视频质量"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:348
+msgid "The quality VLC picks for streams that offer several."
+msgstr "当串流提供多种质量时 VLC 选择的质量。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:349
+msgid "Preferred menu language"
+msgstr "首选菜单语言"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:350
+msgid ""
+"The language VLC picks for DVD and Blu-ray menus, as a comma separated list "
+"of language codes."
+msgstr "VLC 为 DVD 和蓝光菜单选择的语言，以逗号分隔的语言代码列表表示。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:351
+msgid "Default audio track"
+msgstr "默认音频轨道"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:352
+msgid ""
+"The number of the audio track to play first, counting from 0. -1 lets VLC "
+"choose."
+msgstr "首先播放的音频轨道编号，从 0 开始计数。-1 表示由 VLC 选择。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:353
+msgid "Default subtitle track"
+msgstr "默认字幕轨道"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:354
+msgid ""
+"The number of the subtitle track to show first, counting from 0. -1 lets VLC "
+"choose."
+msgstr "首先显示的字幕轨道编号，从 0 开始计数。-1 表示由 VLC 选择。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:358
+msgid "Order"
+msgstr "播放顺序"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:361
+msgid "Plays the current item or the whole list again when it ends."
+msgstr "播放结束后再次播放当前项目或整个列表。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:362
+msgid "Plays the items of a list in random order."
+msgstr "以随机顺序播放列表中的项目。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:363
+msgid "Stop after each item"
+msgstr "每项播放后停止"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:364
+msgid "Stops instead of moving on to the next item."
+msgstr "停止播放，而不是继续下一项。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:365
+msgid "When playback finishes"
+msgstr "播放结束时"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:365
+msgid "What VLC does when the last item ends."
+msgstr "最后一项结束时 VLC 的操作。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:370
+msgid "Seeking"
+msgstr "定位"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:372
+msgid "Seek precisely"
+msgstr "精确定位"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:373
+msgid "Jumps to the exact frame, which can take a little longer."
+msgstr "跳转到精确的帧，可能会稍慢一些。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:377
+msgid "Files & Discs"
+msgstr "文件和光盘"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:379
+msgid "Default optical drive"
+msgstr "默认光驱"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:379
+msgid "The drive VLC opens when you play a disc."
+msgstr "播放光盘时 VLC 打开的驱动器。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:380
+msgid "Repair damaged AVI files"
+msgstr "修复损坏的 AVI 文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:381
+msgid "Rebuilds a broken AVI index so you can seek in the file."
+msgstr "重建损坏的 AVI 索引，以便在文件中定位。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:382
+msgid "Load matching .mkv files from the same folder"
+msgstr "从同一文件夹加载匹配的 .mkv 文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:383
+msgid "Opens the other parts of a split MKV file automatically."
+msgstr "自动打开分割 MKV 文件的其他部分。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:390
+msgid "Time-shift buffer folder"
+msgstr "时移缓冲文件夹"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:391
+msgid "Where VLC stores live streams so you can pause and rewind them."
+msgstr "VLC 存储直播串流的位置，以便暂停和倒回。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:406
+msgid "Turn this off to play only the sound of video files."
+msgstr "关闭此项后仅播放视频文件的声音。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:407
+msgid "Start videos in fullscreen"
+msgstr "以全屏方式开始播放视频"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:407
+msgid "Opens every video in fullscreen."
+msgstr "以全屏方式打开所有视频。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:408
+msgid "Stop the screensaver during playback"
+msgstr "播放时禁用屏幕保护"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:409
+msgid "Keeps the screen awake while a video plays."
+msgstr "播放视频时保持屏幕常亮。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:410
+msgid "Play video as desktop wallpaper"
+msgstr "将视频作为桌面壁纸播放"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:411
+msgid "Shows the video behind your desktop icons."
+msgstr "在桌面图标后面显示视频。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:422
+msgid "Reset picture"
+msgstr "重置画面"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:429
+msgid ""
+"Removes the comb lines that interlaced video shows on a computer screen."
+msgstr "去除隔行视频在电脑屏幕上显示的梳状条纹。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:430
+msgid "Method"
+msgstr "方式"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:430
+msgid "The filter used to deinterlace."
+msgstr "用于反交错的滤镜。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:434
+msgid "Framing"
+msgstr "画面构图"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:436
+msgid "The shape VLC gives the picture."
+msgstr "VLC 赋予画面的形状。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:441
+msgid "Cuts the picture to this shape, for example to remove black bars."
+msgstr "将画面裁剪成此形状，例如用来去除黑边。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:447
+msgid "Scale video to the window"
+msgstr "缩放视频以适应窗口"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:447
+msgid "Grows or shrinks the video to fill the window."
+msgstr "放大或缩小视频以填满窗口。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:448
+msgid "The size of the video relative to its own resolution."
+msgstr "相对于视频自身分辨率的大小。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:452
+msgid "Position in the window"
+msgstr "窗口中的位置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:453
+msgid "Where the video sits when it does not fill the window."
+msgstr "视频未填满窗口时所处的位置。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:457
+msgid "Snapshots"
+msgstr "截图"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:459
+msgid "Save to"
+msgstr "保存到"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:459
+msgid "The folder for snapshots."
+msgstr "截图所在的文件夹。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:460
+msgid "File name prefix"
+msgstr "文件名前缀"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:460
+msgid "Text at the start of every snapshot file name."
+msgstr "每个截图文件名开头的文字。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:462
+msgid "The image format of snapshots."
+msgstr "截图的图像格式。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:463
+msgid "Number files sequentially"
+msgstr "按顺序为文件编号"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:464
+msgid "Adds 1, 2, 3 to file names instead of the time."
+msgstr "在文件名中添加 1、2、3，而不是时间。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:465
+msgid "Show a preview after capture"
+msgstr "截图后显示预览"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:466
+msgid "Shows the snapshot in the corner for a moment."
+msgstr "在角落短暂显示截图。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:473
+msgid "Custom aspect ratios"
+msgstr "自定义宽高比"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:474
+msgid "Extra ratios for the aspect ratio menu, separated by commas."
+msgstr "宽高比菜单中的额外比例，以逗号分隔。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:476
+msgid "Custom crop ratios"
+msgstr "自定义裁剪比例"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:477
+msgid "Extra ratios for the crop menu, separated by commas."
+msgstr "裁剪菜单中的额外比例，以逗号分隔。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:480
+msgid "Only change this if your screen has pixels that are not square."
+msgstr "仅当屏幕像素不是正方形时才更改此项。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:496
+msgid "Turn this off to play videos without sound."
+msgstr "关闭此项后播放视频时没有声音。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:497
+msgid "Where the sound plays."
+msgstr "声音的播放位置。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:503
+msgid "Maximum volume"
+msgstr "最大音量"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:505
+msgid "Startup volume"
+msgstr "启动音量"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:505
+msgid "The volume VLC starts with."
+msgstr "VLC 启动时的音量。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:506
+msgid "Volume step"
+msgstr "音量步长"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:507
+msgid "How much the volume changes per key press or scroll step."
+msgstr "每次按键或滚动一格时音量的变化量。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:512
+msgid "Loudness"
+msgstr "响度"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:514
+msgid "Normalize loudness"
+msgstr "响度标准化"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:515
+msgid "Evens out the volume between quiet and loud files."
+msgstr "平衡安静文件与响亮文件之间的音量。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:516
+msgid "Target level"
+msgstr "目标电平"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:516
+msgid "How loud normalized audio gets."
+msgstr "标准化后音频的响度。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:519
+msgid "Uses the loudness stored in music files to even out the volume."
+msgstr "使用音乐文件中存储的响度信息来平衡音量。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:520
+msgid "Replay gain preamp"
+msgstr "回放增益前置放大"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:521
+msgid "Extra gain for files with replay gain information."
+msgstr "为带有回放增益信息的文件额外增加的增益。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:528
+msgid "Turns the equalizer below on or off."
+msgstr "打开或关闭下方的均衡器。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:530
+msgid "Sets every band at once for a kind of music."
+msgstr "按音乐类型一次设置所有频段。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:532
+msgid "Two-pass"
+msgstr "两次处理"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:532
+msgid "Runs the equalizer twice for a stronger effect."
+msgstr "运行两次均衡器以获得更强效果。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:533
+msgid "Spatial audio"
+msgstr "空间音频"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:534
+msgid "Makes the sound seem to come from around you."
+msgstr "让声音听起来来自您的四周。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:535
+msgid "Stereo widening"
+msgstr "立体声扩展"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:536
+msgid "Spreads the left and right channels further apart."
+msgstr "让左右声道分得更开。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:538
+msgid "Brings loud and quiet parts closer together."
+msgstr "缩小响亮部分与安静部分之间的差距。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:539
+msgid "Pitch shift"
+msgstr "音调变换"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:539
+msgid "Raises or lowers the pitch in semitones."
+msgstr "以半音为单位升高或降低音调。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:541
+msgid "Chorus/flanger"
+msgstr "合唱/镶边"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:541
+msgid "Adds a sweeping, doubled sound."
+msgstr "添加扫掠的重叠声音效果。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:542
+msgid "Removes the voice from many songs."
+msgstr "去除许多歌曲中的人声。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:548
+msgid "Preferred audio language"
+msgstr "首选音频语言"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:549
+msgid ""
+"The language VLC picks when a file has several audio tracks, as a comma "
+"separated list of language codes."
+msgstr "当文件有多个音频轨道时 VLC 选择的语言，以逗号分隔的语言代码列表表示。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:550
+msgid "Audio delay"
+msgstr "音频延迟"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:550
+msgid "Shifts the sound to match the picture."
+msgstr "调整声音以与画面同步。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:557
+msgid "An animation that plays along with music."
+msgstr "随音乐播放的动画。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:564
+msgid "Output module"
+msgstr "输出模块"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:564
+msgid "The audio system VLC plays through."
+msgstr "VLC 用于播放的音频系统。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:565
+msgid "Pass compressed audio to the receiver"
+msgstr "将压缩音频直通到接收器"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:566
+msgid "Lets an AV receiver decode Dolby and DTS sound itself."
+msgstr "让 AV 接收器自行解码杜比和 DTS 音频。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:567
+msgid "Detect Dolby Surround"
+msgstr "检测杜比环绕声"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:568
+msgid "Decodes surround sound hidden in stereo tracks."
+msgstr "解码隐藏在立体声轨道中的环绕声。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:569
+msgid "Tells the operating system what kind of sound VLC plays."
+msgstr "告诉操作系统 VLC 播放的是哪类声音。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:577
+msgid "Subtitle Settings"
+msgstr "字幕设置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:582
+msgid "Tracks & Languages"
+msgstr "轨道和语言"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:584
+msgid "Shows subtitles when a file has them."
+msgstr "当文件有字幕时显示字幕。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:585
+msgid "Preferred language"
+msgstr "首选语言"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:586
+msgid ""
+"The language VLC picks when a file has several subtitle tracks, as a comma "
+"separated list of language codes."
+msgstr "当文件有多个字幕轨道时 VLC 选择的语言，以逗号分隔的语言代码列表表示。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:587
+msgid "Text encoding"
+msgstr "文本编码"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:587
+msgid "Change this if subtitle characters show up garbled."
+msgstr "如果字幕出现乱码，请更改此项。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:591
+msgid "Loading Subtitles"
+msgstr "加载字幕"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:593
+msgid "Load subtitle files automatically"
+msgstr "自动加载字幕文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:594
+msgid "Looks for subtitle files next to the video."
+msgstr "在视频旁查找字幕文件。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:595
+msgid "File name matching"
+msgstr "文件名匹配"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:596
+msgid "How closely a subtitle file name must match the video name."
+msgstr "字幕文件名与视频名称需要匹配的程度。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:597
+msgid "Any title"
+msgstr "任意标题"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:598
+msgid "Contains title"
+msgstr "包含标题"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:598
+msgid "Title with extra characters"
+msgstr "标题加额外字符"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:599
+msgid "Exact title match"
+msgstr "标题完全匹配"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:607
+msgid "The font for subtitle text."
+msgstr "字幕文字的字体。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:608
+msgid "The size of subtitle text relative to the video."
+msgstr "字幕文字相对于视频的大小。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:612
+msgid "Bold"
+msgstr "粗体"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:613
+msgid "Text color"
+msgstr "文字颜色"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:631
+msgid "Vertical position"
+msgstr "垂直位置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:632
+msgid "Distance of the subtitles from the bottom of the video."
+msgstr "字幕与视频底部之间的距离。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:636
+msgid "Timing"
+msgstr "时间轴"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "-5 s"
+msgstr "-5 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:640
+msgid "+5 s"
+msgstr "+5 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:644
+msgid "On-Screen Messages"
+msgstr "屏幕消息"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:646
+msgid "Show feedback for shortcuts"
+msgstr "显示快捷键反馈"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:647
+msgid "Shows the new volume, speed or position when you press a shortcut."
+msgstr "按下快捷键时显示新的音量、速度或位置。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:648
+msgid "Show filename when a video starts"
+msgstr "视频开始时显示文件名"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:649
+msgid "Shows the file name over the video for a moment."
+msgstr "在视频上短暂显示文件名。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:650
+msgid "Show filename for"
+msgstr "文件名显示时长"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:652
+msgid "1 s"
+msgstr "1 秒"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:660
+msgid "Load subtitles from these folders"
+msgstr "从这些文件夹加载字幕"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:661
+msgid "Extra folders to search for subtitle files, separated by commas."
+msgstr "额外搜索字幕文件的文件夹，以逗号分隔。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:662
+msgid "The direction of the shadow in degrees."
+msgstr "阴影的方向，以度为单位。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:664
+msgid "The reading direction of subtitle text."
+msgstr "字幕文字的阅读方向。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:665
+msgid "Monospace font"
+msgstr "等宽字体"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:666
+msgid "The font for subtitles that need even character widths."
+msgstr "用于需要等宽字符的字幕的字体。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:674
+msgid "Playlists, Folders & Files"
+msgstr "播放列表、文件夹和文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:679
+msgid "Opening Files"
+msgstr "打开文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:681
+msgid "Only allow one VLC window"
+msgstr "仅允许一个 VLC 窗口"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:682
+msgid "Opens new files in the window that is already running."
+msgstr "在已运行的窗口中打开新文件。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:683
+msgid "Apply to files opened from the file manager"
+msgstr "应用于从文件管理器打开的文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:684
+msgid "Also reuses the window for files you double click."
+msgstr "双击打开的文件也使用同一窗口。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:686
+msgid "Add to the playlist instead of replacing it"
+msgstr "添加到播放列表而不是替换"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:687
+msgid "Queues new files behind what is playing."
+msgstr "将新文件排在正在播放的内容之后。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:689
+msgid "When opening a folder"
+msgstr "打开文件夹时"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:689
+msgid "Whether files in subfolders are added too."
+msgstr "是否同时添加子文件夹中的文件。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:691
+msgid "Lists files and folders whose name starts with a dot."
+msgstr "列出名称以点开头的文件和文件夹。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:695
+msgid "Metadata & Artwork"
+msgstr "元数据和封面"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:697
+msgid "Fetch titles and artwork"
+msgstr "获取标题和封面"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:698
+msgid "Where VLC gets titles and cover art for your media."
+msgstr "VLC 获取媒体标题和封面的来源。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:699
+msgid "From the file only"
+msgstr "仅从文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:700
+msgid "From the file and the internet"
+msgstr "从文件和互联网"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:701
+msgid "Use the media library"
+msgstr "使用媒体库"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:702
+msgid ""
+"Indexes your folders so videos and music show up on the home page. Takes "
+"effect after a restart."
+msgstr "为您的文件夹建立索引，使视频和音乐显示在主页上。重启后生效。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:709
+msgid "Ignored file extensions"
+msgstr "忽略的文件扩展名"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:710
+msgid "File types skipped when a folder is opened, separated by commas."
+msgstr "打开文件夹时跳过的文件类型，以逗号分隔。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:718
+msgid "Network Connections & Security"
+msgstr "网络连接和安全"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:723
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:725
+msgid "Buffering"
+msgstr "缓冲"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:726
+msgid "How much VLC loads ahead. Choose Custom to set each source below."
+msgstr "VLC 预先加载的量。选择“自定义”可在下方分别设置每种来源。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:727
+msgid "Local files"
+msgstr "本地文件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:729
+msgid "Network streams"
+msgstr "网络串流"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:730
+msgid "Live capture"
+msgstr "直播捕获"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:734
+msgid "Proxy"
+msgstr "代理"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:736
+msgid "The proxy for web streams, as http://host:port/."
+msgstr "用于网络串流的代理，格式为 http://host:port/。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:737
+msgid "System proxy"
+msgstr "系统代理"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:738
+msgid "Only needed if the proxy asks for one."
+msgstr "仅在代理需要时填写。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:742
+msgid "Security"
+msgstr "安全"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:744
+msgid "Verify certificates against the system trust store"
+msgstr "使用系统信任存储验证证书"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:745
+msgid "Trusts the certificates your system trusts for secure streams."
+msgstr "对于安全串流，信任系统所信任的证书。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:746
+msgid "Cipher preference"
+msgstr "加密首选项"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:747
+msgid "Stricter settings refuse older encryption that some servers still use."
+msgstr "更严格的设置会拒绝部分服务器仍在使用的旧加密方式。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:754
+msgid "Network timeout"
+msgstr "网络超时"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:754
+msgid "How long VLC waits for a server before giving up."
+msgstr "VLC 放弃之前等待服务器的时长。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:762
+msgid "Performance"
+msgstr "性能"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:763
+msgid "Performance Settings"
+msgstr "性能设置"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:771
+msgid "Lets the graphics card decode video to save power."
+msgstr "让显卡解码视频以节省电量。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:772
+msgid "Video post-processing"
+msgstr "视频后期处理"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:773
+msgid ""
+"Smooths out blocky compression artefacts. Applies when the post-processing "
+"filter is used."
+msgstr "平滑压缩造成的块状失真。在使用后期处理滤镜时生效。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:775
+msgid "Skip the H.264 loop filter"
+msgstr "跳过 H.264 循环滤镜"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:776
+msgid "Speeds up H.264 decoding on slow computers at some cost to quality."
+msgstr "以牺牲部分画质为代价，加快慢速电脑上的 H.264 解码。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:777
+msgid "Decoding threads"
+msgstr "解码线程数"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:778
+msgid "How many processor threads decode video. 0 picks a number for you."
+msgstr "用于解码视频的处理器线程数。0 表示自动选择。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:782
+msgid "Smooth Playback"
+msgstr "流畅播放"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:784
+msgid "Drop frames when the system can't keep up"
+msgstr "系统跟不上时丢帧"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:785
+msgid "Skip frames when decoding"
+msgstr "解码时跳帧"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:786
+msgid "Lets the decoder skip frames on slow computers."
+msgstr "在慢速电脑上允许解码器跳帧。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:792
+msgid "Developer"
+msgstr "开发者"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:794
+msgid "Decoder"
+msgstr "解码器"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:794
+msgid "The decoders VLC tries first, as a comma separated list."
+msgstr "VLC 优先尝试的解码器，以逗号分隔的列表表示。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:796
+msgid "Follows the clock of a live source to avoid drift."
+msgstr "跟随直播来源的时钟以避免漂移。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:797
+msgid "How far the clock may drift before VLC corrects it."
+msgstr "VLC 进行校正前允许的时钟漂移量。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:799
+msgid "Clock reference averaging"
+msgstr "时钟参考平均"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:799
+msgid "How many clock samples VLC averages."
+msgstr "VLC 进行平均的时钟样本数。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:807
+msgid "Recording, Casting & Streaming Out"
+msgstr "录制、投放和串流输出"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:814
+msgid "Save recordings to"
+msgstr "录制保存到"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:814
+msgid "The folder for recordings."
+msgstr "录制文件所在的文件夹。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:815
+msgid "Record without re-encoding when possible"
+msgstr "尽可能不重新编码进行录制"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:819
+msgid "Casting"
+msgstr "投放"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:821
+msgid "Cast quality"
+msgstr "投放质量"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:822
+msgid "Lower quality casts more smoothly over a slow network."
+msgstr "较低的质量在慢速网络上投放更流畅。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:828
+msgid "Play locally while streaming"
+msgstr "串流时在本地播放"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:829
+msgid "Include audio"
+msgstr "包含音频"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:830
+msgid "Include video"
+msgstr "包含视频"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:832
+msgid "Encoding preset"
+msgstr "编码预设"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:833
+msgid "Slower presets give better quality for the same file size."
+msgstr "较慢的预设在相同文件大小下能获得更好的质量。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:834
+msgid "Tuning"
+msgstr "调校"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:834
+msgid "Tunes the encoder for a kind of content."
+msgstr "针对某类内容调校编码器。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:841
+msgid "Cast port"
+msgstr "投放端口"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:841
+msgid "The port cast devices connect to."
+msgstr "投放设备连接的端口。"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:849
+msgid "Add-ons & Scripts"
+msgstr "附加组件和脚本"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:854
+msgid "Add-ons"
+msgstr "附加组件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsPages.qml:857
+msgid "Load add-ons on startup"
+msgstr "启动时加载附加组件"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:349
+msgid "Current screen"
+msgstr "当前屏幕"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:357
+msgid "Repeat one"
+msgstr "单个循环"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:381
+msgid "Box"
+msgstr "背景框"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:672
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:82
+#: modules/gui/qt/util/color_scheme_model.cpp:25
+msgid "Light"
+msgstr "浅色"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:699
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:186
+msgid "Custom color"
+msgstr "自定义颜色"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:757
+msgid "Remember last volume"
+msgstr "记住上次的音量"
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:797
+msgid "Always starts at:"
+msgstr "始终从此音量启动："
+
+#: modules/gui/qt/dialogs/settings/qml/SettingsRow.qml:818
+msgid "Startup volume level"
+msgstr "启动音量级别"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:33
+msgid "Add Subtitles"
+msgstr "添加字幕"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:67
+msgid "To This File"
+msgstr "到此文件"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:68
+msgid "To This Folder"
+msgstr "到此文件夹"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:69
+msgid "To the Play Queue"
+msgstr "到播放队列"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:72
+msgid "Add subtitles to"
+msgstr "将字幕添加到"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:79
+msgid "From Computer"
+msgstr "从电脑"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:80
+msgid "From OpenSubtitles"
+msgstr "从 OpenSubtitles"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:81
+msgid "From Link ..."
+msgstr "从链接..."
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:84
+msgid "Subtitle source"
+msgstr "字幕来源"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:93
+msgid "Choose a folder"
+msgstr "选择文件夹"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:147
+msgid ""
+"Nothing is playing. Play a file first, or add subtitles to a folder or to "
+"the play queue."
+msgstr "当前没有播放内容。请先播放一个文件，或将字幕添加到文件夹或播放队列。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:149
+msgid "Paste a link to a subtitle file (.srt, .vtt, .ass)."
+msgstr "粘贴字幕文件（.srt、.vtt、.ass）的链接。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:151
+msgid "The play queue is empty."
+msgstr "播放队列为空。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:153
+msgid "No videos in this folder."
+msgstr "此文件夹中没有视频。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:154
+msgid "No subtitles found."
+msgstr "未找到字幕。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:171
+msgid "OpenSubtitles"
+msgstr "OpenSubtitles"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:172
+msgid ""
+"VLsub searches OpenSubtitles for the playing file and loads the subtitles "
+"you pick."
+msgstr "VLsub 会在 OpenSubtitles 上搜索正在播放的文件，并加载您选择的字幕。"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:178
+msgid "Search OpenSubtitles"
+msgstr "搜索 OpenSubtitles"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:313
+msgid "Change subtitle for %1"
+msgstr "更改 %1 的字幕"
+
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:329
+#: modules/gui/qt/dialogs/subtitles/qml/AddSubtitlesDialog.qml:371
+msgid "No subtitle"
+msgstr "无字幕"
+
+#: modules/gui/qt/dialogs/subtitles/subtitles_model.cpp:320
+msgid "Subtitles Folder"
+msgstr "字幕文件夹"
+
+#: modules/gui/qt/dialogs/extended/extended.cpp:52
+msgid "Effects and Filters"
+msgstr "效果和滤镜"
+
+#: modules/gui/qt/dialogs/extended/qml/EffectsExpander.qml:59
+msgid "Collapse Settings"
+msgstr "收起设置"
+
+#: modules/gui/qt/dialogs/extended/qml/EffectsExpander.qml:59
+msgid "Expand Settings"
+msgstr "展开设置"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:119
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:124
+msgid "Audio Language"
+msgstr "音频语言"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:130
+msgid "Mix Mode"
+msgstr "混音模式"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:151
+msgid "Audio Track Delay"
+msgstr "音频轨道延迟"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:248
+msgid "RMS / Peak"
+msgstr "RMS / 峰值"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:273
+msgid "Knee Radius"
+msgstr "拐点半径"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:279
+msgid "Makeup Gain"
+msgstr "补充增益"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:336
+msgid "Delay Time"
+msgstr "延迟时间"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:341
+msgid "Feedback Gain"
+msgstr "反馈增益"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:363
+msgid "Adjust Pitch"
+msgstr "调整音调"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsAudio.qml:366
+msgid "semitones"
+msgstr "半音"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:96
+msgid "Loud and then Quiet Movies"
+msgstr "忽大忽小的电影"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:137
+msgid "Custom Preset %1"
+msgstr "自定义预设 %1"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:205
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:323
+msgid "Default Preset"
+msgstr "默认预设"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:241
+msgid "Open Advanced Settings"
+msgstr "打开高级设置"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:297
+msgid "New Preset"
+msgstr "新建预设"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPanel.qml:340
+msgid "Remove Preset"
+msgstr "移除预设"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:47
+msgid "Show Statistics"
+msgstr "显示统计信息"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:69
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:80
+msgid "Sleep Timer"
+msgstr "睡眠定时器"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "15 minutes"
+msgstr "15 分钟"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "30 minutes"
+msgstr "30 分钟"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:76
+msgid "45 minutes"
+msgstr "45 分钟"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:77
+msgid "1 hour"
+msgstr "1 小时"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:77
+msgid "2 hours"
+msgstr "2 小时"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:86
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:99
+msgid "Audio Visualizer"
+msgstr "音频可视化"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsPlayback.qml:107
+msgid "Speed"
+msgstr "速度"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:75
+msgid "Subtitle Track Delay"
+msgstr "字幕轨道延迟"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:96
+msgid "Subtitle Duration Factor"
+msgstr "字幕时长系数"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:112
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:118
+msgid "Embedded Sub Format"
+msgstr "内嵌字幕格式"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:123
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:128
+msgid "Subtitle Font"
+msgstr "字幕字体"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:147
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:154
+msgid "Outline Color"
+msgstr "轮廓颜色"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:160
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:165
+msgid "Subtitle Offset"
+msgstr "字幕偏移"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:173
+msgid "Smallest"
+msgstr "最小"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsSubtitles.qml:176
+msgid "Font Size"
+msgstr "字体大小"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:159
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:171
+msgid "Flip"
+msgstr "翻转"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:189
+msgid "deg"
+msgstr "度"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:260
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:274
+msgid "Render"
+msgstr "渲染到"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:268
+msgid "Local"
+msgstr "本地"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:349
+msgid "Sharpen Sigma"
+msgstr "锐化 Sigma"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:356
+msgid "Banding Removal Radius"
+msgstr "色带移除半径"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:364
+msgid "Film Grain Variance"
+msgstr "胶片颗粒方差"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:409
+msgid "Link top and bottom"
+msgstr "上下联动"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:410
+msgid "Link left and right"
+msgstr "左右联动"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:479
+msgid "Color Extraction"
+msgstr "色彩提取"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:486
+msgid "Color Threshold"
+msgstr "色彩阈值"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:509
+msgid "Negate Colors"
+msgstr "反转色彩"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:534
+msgid "Gradient mode"
+msgstr "渐变模式"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:545
+msgid "Gradient color"
+msgstr "渐变颜色"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:565
+msgid "Sepia Intensity"
+msgstr "棕褐色强度"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:583
+msgid "Magnification"
+msgstr "放大"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:600
+msgid "Show text"
+msgstr "显示文字"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:609
+msgid "Overlay text"
+msgstr "叠加文字"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:614
+msgid "Show logo"
+msgstr "显示标志"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:619
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:623
+msgid "Logo file"
+msgstr "标志文件"
+
+#: modules/gui/qt/dialogs/extended/qml/PlayerSettingsVideo.qml:666
+msgid "Anti-flickering"
+msgstr "防闪烁"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:34
+msgid "Orange"
+msgstr "橙色"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:34
+msgid "Cyan"
+msgstr "青色"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:35
+msgid "Pink"
+msgstr "粉色"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:35
+msgid "Grey"
+msgstr "灰色"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:60
+msgid "Select your preferred theme and color."
+msgstr "选择您喜欢的主题和颜色。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:121
+msgid "Modern"
+msgstr "现代"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:121
+msgid "Classic"
+msgstr "经典"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunAppearance.qml:124
+msgid "Layout"
+msgstr "布局"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunDialog.qml:145
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:61
+msgid "Welcome to VLC!"
+msgstr "欢迎使用 VLC！"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunPrivacy.qml:50
+msgid "Choose what VLC may fetch from the Internet."
+msgstr "选择 VLC 可以从互联网获取的内容。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunPrivacy.qml:61
+msgid "<p>In order to protect your privacy, <i>VLC media player</i> does <b>not</b> collect personal data or transmit them, not even in anonymized form, to anyone.</p>\n<p>Nevertheless, <i>VLC</i> is able to automatically retrieve information about the media in your play queue from third party Internet-based services. This includes cover art, track names, artist names and other meta-data.</p>\n<p>Consequently, this may entail identifying some of your media files to third party entities. Therefore the <i>VLC</i> developers require your express consent for the media player to access the Internet automatically.</p>\n"
+msgstr "<p>为保护您的个人隐私，<i>VLC media player</i> <b>不会</b> 收集或将个人数据（即使以匿名形式）传输给任何人。</p>\n<p>不过，<i>VLC</i> 提供了从 Internet 上的第三方服务自动检索关于播放队列中媒体的信息的功能。这些信息包括专辑封面、音轨名称、创作者等元数据。</p>\n<p>于是，开启该功能即意味着第三方机构将能够鉴别出您的部分媒体文件。因此 <i>VLC</i> 开发团队要求您亲自决定是否允许媒体播放器自动访问互联网。</p>\n"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:37
+msgid "Seek Backward / Forward"
+msgstr "向后 / 向前定位"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:38
+msgid "Previous / Next Item"
+msgstr "上一项 / 下一项"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:39
+msgid "Previous / Next Frame"
+msgstr "上一帧 / 下一帧"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:40
+msgid "Cycle Subtitle Track"
+msgstr "切换字幕轨道"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:41
+msgid "Cycle Audio Track"
+msgstr "切换音频轨道"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:44
+msgid "Toggle Fullscreen"
+msgstr "切换全屏"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:45
+msgid "Increase / Decrease Volume"
+msgstr "增大 / 减小音量"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:47
+msgid "Cycle Loop Mode"
+msgstr "切换循环模式"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:48
+msgid "Take a Snapshot"
+msgstr "截图"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:63
+msgid "Learn the basic keyboard shortcuts."
+msgstr "了解基本的键盘快捷键。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunShortcuts.qml:200
+msgid "Find the full list in the menu."
+msgstr "完整列表可在菜单中找到。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:71
+msgid ""
+"VLC is a free and open source cross-platform multimedia player and framework "
+"that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and "
+"various streaming protocols."
+msgstr "VLC 是一款自由开源的跨平台多媒体播放器及框架，可以播放大多数多媒体文件以及 DVD、音频 CD、VCD 和各种串流协议。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:86
+msgid "Choose a Media Folder to get started with"
+msgstr "选择一个媒体文件夹开始使用"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:87
+msgid "This build of VLC has no media library."
+msgstr "此版本的 VLC 不含媒体库。"
+
+#: modules/gui/qt/dialogs/firstrun/qml/FirstRunWelcome.qml:117
+msgid "Media folder"
+msgstr "媒体文件夹"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:31
+#: modules/gui/qt/menus/menus.cpp:900
+msgid "About VLC"
+msgstr "关于 VLC"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:174
+msgid ""
+"VLC media player is a free and open source media player, encoder, and "
+"streamer made by the volunteers of the %1 community."
+msgstr "VLC media player 是由 %1 社区的志愿者们开发的自由开源媒体播放器、编码器及串流器。"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:177
+msgid ""
+"VLC uses its internal codecs, works on essentially every popular platform, "
+"and can read almost all files, CDs, DVDs, network streams, capture cards and "
+"other media formats!"
+msgstr "VLC 使用内置的编解码器，能在几乎所有流行平台上运行，并能读取几乎所有文件、CD、DVD、网络串流、捕获卡及其他媒体格式！"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:179
+msgid "Help and join us!"
+msgstr "帮助或加入我们！"
+
+#: modules/gui/qt/dialogs/help/qml/AboutDialog.qml:181
+msgid "Interface design by %1, licensed under %2."
+msgstr "界面设计：%1，采用 %2 许可。"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:80
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:111
+msgid "Network URL"
+msgstr "网络 URL"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:81
+msgid "You can enter multiple links to load."
+msgstr "可以输入多个链接进行加载。"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:102
+msgid "e.g., https://www.example.com/stream.avi"
+msgstr "例如：https://www.example.com/stream.avi"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:129
+msgid "Playlist Name (optional)"
+msgstr "播放列表名称（可选）"
+
+#: modules/gui/qt/dialogs/open/qml/NetworkStreamDialog.qml:144
+msgid "e.g., Favorite TV Channels"
+msgstr "例如：最爱的电视频道"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:168
+msgid "Music Style"
+msgstr "音乐样式"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:525
+msgid "Movies"
+msgstr "电影"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:592
+msgid "Shows"
+msgstr "节目"
+
+#: modules/gui/qt/dialogs/toolbar/controlbar_profile_model.cpp:661
+msgid "Work"
+msgstr "工作"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:208
+#: modules/gui/qt/menus/menus.cpp:896
+msgid "Customize Player"
+msgstr "自定义播放器"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:328
+msgid ""
+"Drag items around and out of the box below to re-order them. Drag items into "
+"the box to remove them from the player."
+msgstr "拖动项目即可重新排序，也可将其从下方框中拖出。将项目拖入框中即可将其从播放器移除。"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:416
+msgid "Control bar layout"
+msgstr "控制栏布局"
+
+#: modules/gui/qt/dialogs/toolbar/qml/ToolbarEditor.qml:492
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:57
+msgid "Seek Bar"
+msgstr "进度条"
+
+#: modules/gui/qt/maininterface/qml/LocalTopbar.qml:34
+msgid "Title bar"
+msgstr "标题栏"
+
+#: modules/gui/qt/maininterface/qml/LocalTopbar.qml:40
+#: modules/gui/qt/player/qml/TopBar.qml:338
+msgid "VLC Media Player"
+msgstr "VLC Media Player"
+
+#: modules/gui/qt/maininterface/qml/SideNavigationPane.qml:290
+msgid "Add item"
+msgstr "添加项目"
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:31
+msgid "Open Multiple Files..."
+msgstr "打开多个文件..."
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:32
+msgid "Open Folder..."
+msgstr "打开文件夹..."
+
+#: modules/gui/qt/maininterface/qml/AddMediaMenu.qml:34
+msgid "Open Network Stream..."
+msgstr "打开网络串流..."
+
+#: modules/gui/qt/maininterface/qml/LibraryPanel.qml:32
+#: modules/gui/qt/player/qml/TopBar.qml:236
+msgid "Library Panel"
+msgstr "媒体库面板"
+
+#: modules/gui/qt/medialibrary/qml/HomeDisplay.qml:124
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:269
+msgid "Listen Again"
+msgstr "再听一遍"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:37
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:62
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:56
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:80
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:73
+msgid "Newest First"
+msgstr "最新优先"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:38
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:63
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:57
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:81
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:74
+msgid "Oldest First"
+msgstr "最旧优先"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:39
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:64
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:58
+#: modules/gui/qt/medialibrary/qml/MusicGenres.qml:60
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:37
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:104
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:85
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:108
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:146
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:75
+msgid "Title A-Z"
+msgstr "标题 A-Z"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:40
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:65
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:59
+#: modules/gui/qt/medialibrary/qml/MusicGenres.qml:61
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:38
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:105
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:86
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:109
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:147
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:76
+msgid "Title Z-A"
+msgstr "标题 Z-A"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:41
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:66
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:62
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:47
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:87
+msgid "Duration Ascending"
+msgstr "时长升序"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:42
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:67
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:63
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:48
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:88
+msgid "Duration Descending"
+msgstr "时长降序"
+
+#: modules/gui/qt/medialibrary/qml/HomePage.qml:433
+msgid "Latest Streams"
+msgstr "最近的串流"
+
+#: modules/gui/qt/medialibrary/qml/MediaView.qml:229
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:221
+#: modules/gui/qt/player/qml/Player.qml:704
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:60
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:77
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:39
+msgid "Artist A-Z"
+msgstr "艺术家 A-Z"
+
+#: modules/gui/qt/medialibrary/qml/MusicAlbums.qml:61
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:78
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:40
+msgid "Artist Z-A"
+msgstr "艺术家 Z-A"
+
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:79
+msgid "Most Tracks First"
+msgstr "曲目最多优先"
+
+#: modules/gui/qt/medialibrary/qml/MusicAllArtists.qml:80
+msgid "Fewest Tracks First"
+msgstr "曲目最少优先"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:41
+msgid "Album A-Z"
+msgstr "专辑 A-Z"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:42
+msgid "Album Z-A"
+msgstr "专辑 Z-A"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:43
+msgid "Track Number Ascending"
+msgstr "曲目编号升序"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:44
+msgid "Track Number Descending"
+msgstr "曲目编号降序"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:45
+msgid "Disc Number Ascending"
+msgstr "碟片编号升序"
+
+#: modules/gui/qt/medialibrary/qml/MusicTracksDisplay.qml:46
+msgid "Disc Number Descending"
+msgstr "碟片编号降序"
+
+#: modules/gui/qt/medialibrary/qml/PlaylistMediaList.qml:482
+msgid "Create playlist"
+msgstr "创建播放列表"
+
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:78
+msgid "Unwatched First"
+msgstr "未观看优先"
+
+#: modules/gui/qt/medialibrary/qml/VideoAll.qml:79
+msgid "Watched First"
+msgstr "已观看优先"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:61
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:899
+msgid "Play as Audio"
+msgstr "作为音频播放"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:66
+msgid "Play as Album"
+msgstr "作为专辑播放"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:72
+msgid "Mark as Watched"
+msgstr "标记为已观看"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:77
+msgid "Mark as Unwatched"
+msgstr "标记为未观看"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:82
+msgid "Favorite"
+msgstr "收藏"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:102
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:847
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:905
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:957
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:1026
+msgid "Add to Queue"
+msgstr "添加到队列"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:106
+msgid "Add Album to Queue"
+msgstr "将专辑添加到队列"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:116
+msgid "Add to Video Playlist"
+msgstr "添加到视频播放列表"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:116
+msgid "Add to Audio Playlist"
+msgstr "添加到音频播放列表"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:120
+msgid "Show in File Explorer"
+msgstr "在文件资源管理器中显示"
+
+#: modules/gui/qt/medialibrary/qml/MLContextMenu.qml:130
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:992
+#: modules/gui/qt/menus/qml_menu_wrapper.cpp:1031
+msgid "Properties && Metadata"
+msgstr "属性和元数据"
+
+#: modules/gui/qt/medialibrary/qml/RecentDisplay.qml:32
+#: modules/gui/qt/widgets/qml/PageExt.qml:153
+msgid "Recent"
+msgstr "最近"
+
+#: modules/gui/qt/medialibrary/qml/RecentDisplay.qml:106
+msgid "Nothing played yet"
+msgstr "尚未播放任何内容"
+
+#: modules/gui/qt/menus/menus.cpp:321
+msgid "Customize &Player..."
+msgstr "自定义播放器(&P)..."
+
+#: modules/gui/qt/menus/menus.cpp:323
+msgid "&Keyboard Shortcuts..."
+msgstr "键盘快捷键(&K)..."
+
+#: modules/gui/qt/menus/menus.cpp:327
+msgid "&Global Settings..."
+msgstr "全局设置(&G)..."
+
+#: modules/gui/qt/menus/menus.cpp:372
+msgid "&Library Panel"
+msgstr "媒体库面板(&L)"
+
+#: modules/gui/qt/menus/menus.cpp:416
+msgid "&Theme"
+msgstr "主题(&T)"
+
+#: modules/gui/qt/menus/menus.cpp:790
+msgid "Open File(s)"
+msgstr "打开文件"
+
+#: modules/gui/qt/menus/menus.cpp:849
+msgid "New Playlist..."
+msgstr "新建播放列表..."
+
+#: modules/gui/qt/menus/menus.cpp:874
+msgid "Profile (%1)"
+msgstr "配置文件 (%1)"
+
+#: modules/gui/qt/menus/menus.cpp:888
+msgid "New"
+msgstr "新建"
+
+#: modules/gui/qt/menus/menus.cpp:898
+#: modules/gui/qt/widgets/qml/PageExt.qml:251
+msgid "Global Settings..."
+msgstr "全局设置..."
+
+#: modules/gui/qt/menus/menus.cpp:905
+#: modules/gui/qt/widgets/qml/PageExt.qml:426
+msgid "More"
+msgstr "更多"
+
+#: modules/gui/qt/menus/menus.cpp:972
+msgid "Show UI"
+msgstr "显示界面"
+
+#: modules/gui/qt/menus/menus.cpp:972
+msgid "Hide UI"
+msgstr "隐藏界面"
+
+#: modules/gui/qt/menus/menus.cpp:1019
+msgid "Player &Settings"
+msgstr "播放器设置(&S)"
+
+#: modules/gui/qt/menus/menus.cpp:1026
+msgid "More Settings"
+msgstr "更多设置"
+
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:110
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:148
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:77
+msgid "URI Ascending"
+msgstr "URI 升序"
+
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:111
+#: modules/gui/qt/network/qml/BrowseDisplay.qml:149
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:78
+msgid "URI Descending"
+msgstr "URI 降序"
+
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:79
+msgid "File Size Ascending"
+msgstr "文件大小升序"
+
+#: modules/gui/qt/network/qml/BrowseTreeDisplay.qml:80
+msgid "File Size Descending"
+msgstr "文件大小降序"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:41
+#: modules/gui/qt/player/qml/controlbarcontrols/ExtendedSettingsButton.qml:32
+msgid "Player Settings"
+msgstr "播放器设置"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:49
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipBackButton.qml:33
+msgid "Jump Backward"
+msgstr "向后跳转"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:50
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipForwardButton.qml:33
+msgid "Jump Forward"
+msgstr "向前跳转"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:75
+msgid "Divider"
+msgstr "分隔线"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:76
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipBack15Button.qml:33
+msgid "Backward 15s"
+msgstr "后退 15 秒"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:77
+#: modules/gui/qt/player/qml/controlbarcontrols/SkipForward15Button.qml:33
+msgid "Forward 15s"
+msgstr "前进 15 秒"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:79
+#: modules/gui/qt/player/qml/controlbarcontrols/HomeButton.qml:31
+msgid "Go Home"
+msgstr "返回主页"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:81
+#: modules/gui/qt/player/qml/controlbarcontrols/ReplayButton.qml:33
+msgid "Replay"
+msgstr "重播"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:82
+#: modules/gui/qt/player/qml/controlbarcontrols/ThumbnailWidget.qml:65
+msgid "Thumbnail"
+msgstr "缩略图"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:83
+#: modules/gui/qt/player/qml/controlbarcontrols/TitleWidget.qml:37
+msgid "File Name"
+msgstr "文件名"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:84
+#: modules/gui/qt/player/qml/controlbarcontrols/ArtistWidget.qml:37
+msgid "Artist Name"
+msgstr "艺术家名称"
+
+#: modules/gui/qt/player/qml/PlayerControlbarControls.qml:85
+#: modules/gui/qt/player/qml/controlbarcontrols/FolderWidget.qml:51
+msgid "Folder Name"
+msgstr "文件夹名称"
+
+#: modules/gui/qt/player/qml/Player.qml:711
+msgid "title"
+msgstr "标题"
+
+#: modules/gui/qt/player/qml/ResumeDialog.qml:123
+msgid "You already watched part of this video."
+msgstr "您已看过此视频的一部分。"
+
+#: modules/gui/qt/player/qml/TopBar.qml:282
+msgid "Show in library"
+msgstr "在媒体库中显示"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:70
+msgid "Embedded Tracks"
+msgstr "内嵌轨道"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:75
+msgid "Add video track"
+msgstr "添加视频轨道"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:85
+msgid "Synchronize audio"
+msgstr "同步音频"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:92
+msgid "Add audio track"
+msgstr "添加音频轨道"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:130
+msgid "Output Device"
+msgstr "输出设备"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:144
+msgid "External Tracks"
+msgstr "外部轨道"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:148
+msgid "Synchronize subtitles"
+msgstr "同步字幕"
+
+#: modules/gui/qt/player/qml/TracksListPage.qml:163
+msgid "Download subtitles"
+msgstr "下载字幕"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:94
+msgid "%1 Bookmark"
+msgid_plural "%1 Bookmarks"
+msgstr[0] "%1 个书签"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:104
+msgid "Manage bookmarks"
+msgstr "管理书签"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:114
+msgid "Add bookmark"
+msgstr "添加书签"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:139
+msgid "Add a bookmark to jump back to this moment later."
+msgstr "添加书签，以便稍后跳回此刻。"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:140
+msgid "Bookmarks need the media library."
+msgstr "书签需要媒体库。"
+
+#: modules/gui/qt/player/qml/QueuePanel.qml:161
+msgid "This media has no chapters."
+msgstr "此媒体没有章节。"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/VolumeWidget.qml:106
+msgid "Unmute"
+msgstr "取消静音"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/AudioTrackButton.qml:30
+msgid "Audio tracks"
+msgstr "音频轨道"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:47
+msgid "Seek bar"
+msgstr "进度条"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:117
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:146
+msgid "Jump to time"
+msgstr "转到时间"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:186
+msgid "Progress"
+msgstr "进度"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:208
+msgid "Show duration"
+msgstr "显示时长"
+
+#: modules/gui/qt/player/qml/controlbarcontrols/PositionWidget.qml:208
+msgid "Show remaining time"
+msgstr "显示剩余时间"
+
+#: modules/gui/qt/playlist/qml/PlaylistDelegate.qml:174
+msgid "Move"
+msgstr "移动"
+
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:170
+msgid "%1 item - %2"
+msgid_plural "%1 items - %2"
+msgstr[0] "%1 项 - %2"
+
+#: modules/gui/qt/playlist/qml/PlaylistPane.qml:263
+msgid "Remove from the queue"
+msgstr "从队列中移除"
+
+#: modules/gui/qt/qt.cpp:304
+msgid "Fill the volume slider with the accent color instead of green."
+msgstr "用强调色而非绿色填充音量滑块。"
+
+#: modules/gui/qt/widgets/qml/GridSortFilterControls.qml:66
+msgid "Grid View"
+msgstr "网格视图"
+
+#: modules/gui/qt/widgets/qml/GridSortFilterControls.qml:66
+msgid "List View"
+msgstr "列表视图"
+
+#: modules/gui/qt/widgets/qml/ColorField.qml:67
+msgid "Pick a color"
+msgstr "选择颜色"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:155
+msgid "Discover"
+msgstr "发现"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:250
+msgid "Add Folder to Play Queue..."
+msgstr "将文件夹添加到播放队列..."
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:351
+msgid "Show parent folders"
+msgstr "显示上级文件夹"
+
+#: modules/gui/qt/widgets/qml/PageExt.qml:435
+msgid "Open full library"
+msgstr "打开完整媒体库"
+
+#: modules/gui/qt/widgets/qml/ToggleIndicator.qml:87
+msgid "ON"
+msgstr "开"
+
+#: modules/gui/qt/widgets/qml/ToggleIndicator.qml:87
+msgid "OFF"
+msgstr "关"

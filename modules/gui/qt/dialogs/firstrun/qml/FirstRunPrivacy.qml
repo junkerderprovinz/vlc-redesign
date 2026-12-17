@@ -58,19 +58,7 @@ FocusScope {
         T.Label {
             width: parent.width
 
-            text: qsTr("<p>In order to protect your privacy, <i>VLC media player</i> "
-                       + "does <b>not</b> collect personal data or transmit them, "
-                       + "not even in anonymized form, to anyone."
-                       + "</p>\n"
-                       + "<p>Nevertheless, <i>VLC</i> is able to automatically retrieve "
-                       + "information about the media in your play queue from third party "
-                       + "Internet-based services. This includes cover art, track names, "
-                       + "artist names and other meta-data."
-                       + "</p>\n"
-                       + "<p>Consequently, this may entail identifying some of your media files to third party "
-                       + "entities. Therefore the <i>VLC</i> developers require your express "
-                       + "consent for the media player to access the Internet automatically."
-                       + "</p>\n")
+            text: qsTr("<p>In order to protect your privacy, <i>VLC media player</i> does <b>not</b> collect personal data or transmit them, not even in anonymized form, to anyone.</p>\n<p>Nevertheless, <i>VLC</i> is able to automatically retrieve information about the media in your play queue from third party Internet-based services. This includes cover art, track names, artist names and other meta-data.</p>\n<p>Consequently, this may entail identifying some of your media files to third party entities. Therefore the <i>VLC</i> developers require your express consent for the media player to access the Internet automatically.</p>\n")
             textFormat: Text.StyledText
             color: VLCStyle.palette.fgA1
             wrapMode: Text.WordWrap
