@@ -176,6 +176,10 @@ build_flatpak() {
 	modules:
 	  - name: $NAME
 	    buildsystem: simple
+	    # The AppImage's binaries are stripped already.
+	    build-options:
+	      no-debuginfo: true
+	      strip: false
 	    build-commands:
 	      - cp -a . /app/
 	    sources:
