@@ -5,6 +5,7 @@ name: Build
 
 on:
   push:
+    branches: ['**']
   workflow_dispatch:
   workflow_call:
     inputs:
@@ -493,6 +494,18 @@ jobs:
           $dir = (Get-ChildItem test -Directory | Select-Object -First 1).FullName
           ci\windows\start-vlc.ps1 -VlcDir $dir -Video media\test.mp4 `
             -Screenshot "out\test-windows-$env:ARCH.png" -Log out\vlc.log
+
+      - name: Install with the installer and play the test video
+        env:
+          ARCH: ${{ matrix.arch }}
+        run: |
+          Start-Process "work\vlc-redesign-windows-$env:ARCH-setup.exe" -ArgumentList '/S' -Wait
+          $dir = "$env:ProgramFiles\VLC Redesign"
+          if (-not (Test-Path "$dir\plugins\plugins.dat")) {
+            throw "the installer left no plugins.dat in $dir"
+          }
+          ci\windows\start-vlc.ps1 -VlcDir $dir -Video media\test.mp4 `
+            -Screenshot "out\test-windows-$env:ARCH-setup.png" -Log out\vlc-setup.log
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
