@@ -115,29 +115,29 @@ FunctionEnd
 
 ; Remove shortcuts
 !macro HideIcons
-  WriteRegDWORD HKLM "Software\Clients\Media\VLC\InstallInfo" "IconsVisible" 0
+  WriteRegDWORD HKLM "Software\Clients\Media\VLCRedesign\InstallInfo" "IconsVisible" 0
   SetShellVarContext all  ; Set $DESKTOP to All Users
-  ${Unless} ${FileExists} "$DESKTOP\VLC media player.lnk"
+  ${Unless} ${FileExists} "$DESKTOP\VLC Redesign.lnk"
     SetShellVarContext current  ; Set $DESKTOP to the current user's desktop
   ${EndUnless}
-  ${If} ${FileExists} "$DESKTOP\VLC media player.lnk"
-    Delete "$DESKTOP\VLC media player.lnk"
+  ${If} ${FileExists} "$DESKTOP\VLC Redesign.lnk"
+    Delete "$DESKTOP\VLC Redesign.lnk"
   ${EndIf}
-  ${If} ${FileExists} "$QUICKLAUNCH\VLC media player.lnk"
-    Delete "$QUICKLAUNCH\VLC media player.lnk"
+  ${If} ${FileExists} "$QUICKLAUNCH\VLC Redesign.lnk"
+    Delete "$QUICKLAUNCH\VLC Redesign.lnk"
   ${EndIf}
 !macroend
 !define HideIcons "!insertmacro HideIcons"
 
 ; Adds shortcuts 
 !macro ShowIcons
-  WriteRegDWORD HKLM "Software\Clients\Media\VLC\InstallInfo" "IconsVisible" 1
+  WriteRegDWORD HKLM "Software\Clients\Media\VLCRedesign\InstallInfo" "IconsVisible" 1
   SetShellVarContext all  ; Set $DESKTOP to All Users
-  ${Unless} ${FileExists} "$DESKTOP\VLC media player.lnk"
-    CreateShortCut "$DESKTOP\VLC media player.lnk" "$EXEDIR\vlc.exe" "" "$EXEDIR\vlc.exe" 0
+  ${Unless} ${FileExists} "$DESKTOP\VLC Redesign.lnk"
+    CreateShortCut "$DESKTOP\VLC Redesign.lnk" "$EXEDIR\vlc.exe" "" "$EXEDIR\vlc.exe" 0
   ${EndUnless}
-  ${Unless} ${FileExists} "$QUICKLAUNCH\VLC media player.lnk"
-    CreateShortCut "$QUICKLAUNCH\VLC media player.lnk" "$EXEDIR\vlc.exe" "" "$EXEDIR\vlc.exe" 0
+  ${Unless} ${FileExists} "$QUICKLAUNCH\VLC Redesign.lnk"
+    CreateShortCut "$QUICKLAUNCH\VLC Redesign.lnk" "$EXEDIR\vlc.exe" "" "$EXEDIR\vlc.exe" 0
   ${EndUnless}
 !macroend
 !define ShowIcons "!insertmacro ShowIcons"
