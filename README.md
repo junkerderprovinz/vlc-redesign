@@ -17,6 +17,10 @@
 VLC 4 with the interface <a href="https://www.youtube.com/watch?v=ERFeOgqk324">Juxtopposed designed for it</a>: a new library, player, settings and first-run setup, in dark and light, with any accent colour you like. Underneath it is still VLC and plays everything VLC plays. This is an unofficial build, not made or endorsed by VideoLAN.
 </p>
 
+<p align="center">
+<a href="https://junkerderprovinz.github.io/vlc-redesign/"><b>Try it in your browser</b></a>: a clickable demo of the interface with open films and music, nothing to install.
+</p>
+
 <!-- download-buttons: written by scripts/gen_download_buttons.py -->
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/group-server-dark.svg"><img src=".github/assets/sections/group-server.svg" alt="Server" width="100%"></picture>
