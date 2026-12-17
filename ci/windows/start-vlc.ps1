@@ -1,8 +1,8 @@
 <#
-Checks that vlc.exe from an unpacked package uses its plugins.dat, then
-starts it with the Qt interface, a portable profile and a video, and saves
-a screenshot of its window. Fails when VLC skips entries of plugins.dat,
-opens no window, exits early or does not close.
+Checks that vlc.exe uses the plugins.dat of its package, if there is one,
+then starts it with the Qt interface, a portable profile and a video, and
+saves a screenshot of its window. Fails when VLC cannot read plugins.dat or
+skips entries of it, opens no window, exits early or does not close.
 #>
 param(
     [Parameter(Mandatory)] [string]$VlcDir,
@@ -96,25 +96,31 @@ $exe = (Resolve-Path (Join-Path $VlcDir 'vlc.exe')).Path
 # whether to allow that in a dialog on top of the player.
 New-NetFirewallRule -DisplayName 'VLC test' -Program $exe -Action Allow | Out-Null
 
-# The plugin bank is loaded before any log module, so only the console log
-# shows whether plugins.dat was used. A short run without interface is
-# enough; writing a verbose console log through a redirect is slow enough
-# to stall playback.
-$check = Start-Process -FilePath $exe -ArgumentList @('-I', 'dummy', '--verbose=2', 'vlc://quit') `
-    -RedirectStandardError $Log -PassThru
-if (-not $check.WaitForExit(120000)) {
-    Stop-Process -Id $check.Id -Force
-    throw 'vlc.exe -I dummy vlc://quit did not exit within two minutes'
+# The zip carries no plugins.dat because its file times change with the tool
+# and time zone it is unpacked with; the installer writes one on the target.
+if (Test-Path (Join-Path $VlcDir 'plugins\plugins.dat')) {
+    # The plugin bank is loaded before any log module, so only the console log
+    # shows whether plugins.dat was used. A short run without interface is
+    # enough; writing a verbose console log through a redirect is slow enough
+    # to stall playback.
+    $check = Start-Process -FilePath $exe -ArgumentList @('-I', 'dummy', '--verbose=2', 'vlc://quit') `
+        -RedirectStandardError $Log -PassThru
+    if (-not $check.WaitForExit(120000)) {
+        Stop-Process -Id $check.Id -Force
+        throw 'vlc.exe -I dummy vlc://quit did not exit within two minutes'
+    }
+    $unread = Select-String -Path $Log -Pattern 'cannot read .*plugins\.dat|plugins cache not loaded|valid plugins cache'
+    if ($unread) { throw "VLC did not load plugins.dat: $($unread[0].Line)" }
+    $stale = @(Select-String -Path $Log -Pattern 'stale plugins cache')
+    if ($stale) {
+        $stale | Select-Object -First 5 | ForEach-Object { $_.Line }
+        throw "plugins.dat is stale for $($stale.Count) plugins"
+    }
+    'plugins.dat: used, no stale entries'
+} else {
+    'plugins.dat: none, VLC scans its plugins'
+    New-Item -ItemType File $Log | Out-Null
 }
-if (-not (Select-String -Path $Log -Pattern 'loading plugins cache file' -Quiet)) {
-    throw 'VLC did not load plugins.dat'
-}
-$stale = @(Select-String -Path $Log -Pattern 'stale plugins cache')
-if ($stale) {
-    $stale | Select-Object -First 5 | ForEach-Object { $_.Line }
-    throw "plugins.dat is stale for $($stale.Count) plugins"
-}
-'plugins.dat: used, no stale entries'
 
 $vlcArgs = @(
     '--no-qt-privacy-ask'   # the first-run dialog would cover the player

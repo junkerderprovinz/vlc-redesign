@@ -469,22 +469,6 @@ jobs:
           name: test-video
           path: media
 
-      # The amd64 build makes its plugin cache under Wine. The arm64 build is
-      # cross-compiled where its vlc-cache-gen.exe cannot run, so the cache is
-      # made here. 7-Zip restores the exact file times the cache records.
-      - name: Add the plugin cache to the arm64 zip
-        if: matrix.arch == 'arm64'
-        run: |
-          7z x -bso0 $env:ZIP -ostage
-          $dir = (Get-ChildItem stage -Directory | Select-Object -First 1)
-          & "$($dir.FullName)\vlc-cache-gen.exe" "$($dir.FullName)\plugins"
-          if (-not (Test-Path "$($dir.FullName)\plugins\plugins.dat")) {
-            throw 'vlc-cache-gen.exe wrote no plugins.dat'
-          }
-          Push-Location stage
-          7z a -bso0 -tzip "..\$env:ZIP" "$($dir.Name)\plugins\plugins.dat"
-          Pop-Location
-
       - name: Play the test video
         env:
           ARCH: ${{ matrix.arch }}
