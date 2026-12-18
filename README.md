@@ -163,6 +163,8 @@ On ARM64, use the `arm64` files. The deb and rpm install the player as `vlc-rede
 
 - The app is not signed with an Apple developer ID, so macOS blocks the first start. Open System Settings, go to Privacy & Security and click "Open Anyway" next to VLC Redesign.
 
+**Android (phones, tablets and TV, Android 5 or later):** open `vlc-redesign-<version>-android.apk` from the release on your device. Android asks once whether your browser or file manager may install apps. The app sits next to VLC for Android and checks for a new release once a day, which you can turn off in its settings. Its source is in [vlc-redesign-android](https://github.com/junkerderprovinz/vlc-redesign-android).
+
 This is built on VLC 4, which VideoLAN has not released yet, so expect the rough edges of a development version. If something breaks, please [open an issue](https://github.com/junkerderprovinz/vlc-redesign/issues). The redesign is in `modules/gui/qt`, and the code builds the same way as upstream VLC (see VideoLAN's [build guides](https://wiki.videolan.org/Category:Building/)).
 
 <br>
@@ -170,6 +172,8 @@ This is built on VLC 4, which VideoLAN has not released yet, so expect the rough
 <p><a id="4-credits" href="#4-credits"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/4-credits-dark.svg"><img src=".github/assets/sections/4-credits.svg" alt="4. Credits" width="100%"></picture></a></p>
 
 The design is Juxtopposed's "VLC Redesign" Figma community file, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The video [I Redesigned VLC After 25 Years](https://www.youtube.com/watch?v=ERFeOgqk324) explains the thinking behind it. The icons and the demo artwork in the screenshots come from the same file. The player screenshot shows [Big Buck Bunny](https://peach.blender.org/) by the Blender Foundation, licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Where the file has no frame for a state, such as some advanced settings, I followed its patterns.
+
+The Android app started as a copy of [KuchiSofts' VLC Media Player Redesign for Android](https://github.com/KuchiSofts/vlc-redesign-android), built on [VLC for Android](https://code.videolan.org/videolan/vlc-android) with MrDouglax's first implementation of the design.
 
 VLC is made by [VideoLAN](https://www.videolan.org) and its contributors and is licensed under the GPL, version 2 or later; see [COPYING](COPYING). The font is [Inter](https://rsms.me/inter/) under the SIL Open Font License 1.1. VideoLAN's own README for VLC is in the [upstream repository](https://code.videolan.org/videolan/vlc).
 

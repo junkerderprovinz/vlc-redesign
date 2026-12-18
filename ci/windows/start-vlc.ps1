@@ -10,6 +10,7 @@ param(
     [Parameter(Mandatory)] [string]$Screenshot,
     [Parameter(Mandatory)] [string]$Log,
     [int]$PlaySeconds = 12,
+    [int]$ExitSeconds = 20,
     [string[]]$VlcOptions = @()
 )
 $ErrorActionPreference = 'Stop'
@@ -173,10 +174,10 @@ finally {
     # Closed like a user would, so VLC flushes its log and shuts down cleanly.
     if (-not $vlc.HasExited) {
         [void]$vlc.CloseMainWindow()
-        if (-not $vlc.WaitForExit(20000)) {
+        if (-not $vlc.WaitForExit($ExitSeconds * 1000)) {
             Stop-Process -Id $vlc.Id -Force
             $vlc.WaitForExit()
-            throw 'vlc.exe did not exit within 20 s of closing its window'
+            throw "vlc.exe did not exit within $ExitSeconds s of closing its window"
         }
     }
 }
