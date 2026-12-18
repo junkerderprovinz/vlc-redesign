@@ -35,7 +35,7 @@ Size and corner radius are the Buy Me a Coffee button's (841.9 by 245.3, rx
 38.2), so every button on the page has the same shape.
 
 The logos are the platforms' own marks from Font Awesome Free (CC BY 4.0 for the
-icons), Vivaldi's, Proxmox's, Synology's, QNAP's and Flatpak's from Simple Icons (Flatpak's
+icons), Vivaldi's, Proxmox's, Synology's, QNAP's, Obtainium's and Flatpak's from Simple Icons (Flatpak's
 mark is CC BY 3.0, flatpak.org/press), F-Droid's from its 2015 logo in
 gitlab.com/fdroid/artwork (CC BY-SA 3.0 or GPL-3.0-or-later) with the eyes,
 ring and F cut out, and Unraid's and UGREEN's from Dashboard Icons (Apache-2.0); see
@@ -174,6 +174,8 @@ KINDS = {
     "linux-script":     (1, "linux", "#fcc624", "#1b1b1b", "Linux", "start script", "Download the Linux start script"),
     "google-play":      (2, "google-play", "#01875f", "#ffffff", "Google Play", "Google Play", "Get it on Google Play"),
     "f-droid":          (2, "f-droid", "#1976d2", "#ffffff", "F-Droid", "F-Droid", "Get it on F-Droid"),
+    # The purple of Obtainium's own site, where white holds 7.6:1.
+    "obtainium":        (2, "obtainium", "#6438b5", "#ffffff", "Obtainium", "Obtainium", "Get it on Obtainium"),
     "apk":              (2, "android", "#3ddc84", "#1b1b1b", "APK", "APK", "Download the Android app"),
     # The App Store's blue, where white holds 3.1:1.
     "app-store":        (2, "apple", "#0d96f6", "#ffffff", "App Store", "App Store", "Download on the App Store"),
@@ -229,7 +231,7 @@ STORES = ("play.google.com", "f-droid.org", "apps.apple.com","chromewebstore.goo
           "unraid.net", "mos-official.net", "apps.truenas.com","github.com/junkerderprovinz/zimaos-apps", "github.com/junkerderprovinz/umbrel-apps",
           "github.com/junkerderprovinz/truenas-apps",
           "github.com/junkerderprovinz/parleyport", "github.com/junkerderprovinz/bombvault-widget",
-          "github.com/junkerderprovinz/tollroll")
+          "github.com/junkerderprovinz/tollroll", "apps.obtainium.imranr.dev")
 
 # The sheen is a tilted white band, clipped to each button, that appears to
 # travel along the whole row, the same band as the donation row's. Its numbers
@@ -366,6 +368,10 @@ GIVE_CLOSE = "<!-- /give-buttons -->"
 APP_OPEN = "<!-- app-buttons: written by scripts/gen_download_buttons.py -->"
 APP_CLOSE = "<!-- /app-buttons -->"
 APP_ROW = 2
+# The desktop row again, in the README's section on the desktop app.
+DESK_OPEN = "<!-- desktop-buttons: written by scripts/gen_download_buttons.py -->"
+DESK_CLOSE = "<!-- /desktop-buttons -->"
+DESK_ROW = 1
 DOCS_OPEN = "<!-- docs-button: written by scripts/gen_download_buttons.py -->"
 DOCS_CLOSE = "<!-- /docs-button -->"
 # The heading every README's table of contents starts with. The intro and its
@@ -680,13 +686,14 @@ def row(rows, nl, url):
     return nl.join(lines) + nl
 
 
-def write_readme(text, downloads, groups, apps, docs, donations, url):
+def write_readme(text, downloads, groups, apps, desks, docs, donations, url):
     """Replace every marked block, each taking the line ending of its own marker.
 
     Both width and height are set, because the image's own proportions are the
     whole sprite's, not the button's.
     """
     blocks_out = ((ROW_OPEN, ROW_CLOSE, downloads, groups), (APP_OPEN, APP_CLOSE, apps, [APP_ROW] * len(apps)),
+                  (DESK_OPEN, DESK_CLOSE, desks, [DESK_ROW] * len(desks)),
                   (DOCS_OPEN, DOCS_CLOSE, docs, [0] * len(docs)), (GIVE_OPEN, GIVE_CLOSE, donations, [0]))
     for opener, closer, table, group in blocks_out:
         for start, end in reversed(blocks(text, opener, closer)):
@@ -806,15 +813,16 @@ def main():
         io.open(GROUPS, "w", encoding="utf-8", newline="\n").write(
             json.dumps([{"id": t.id, "word": t.word, "icon": t.icon} for t in titles], indent=2) + "\n")
         print("wrote", os.path.normpath(GROUPS), len(titles), "titles")
-    # The app's own section has its heading, so its rows come without the title.
+    # The apps' own sections have their headings, so their rows come without the title.
     apps = [out for items, out in zip(table, table_out) if items[0][0].group == APP_ROW and not items[0][0].title]
+    desks = [out for items, out in zip(table, table_out) if items[0][0].group == DESK_ROW and not items[0][0].title]
     donations = [[[(href, alt, xs[len(parts) + i], gives[i][1], gives[i][2], GIVE_RENDER_PX)]
                   for i, (_s, href, alt) in enumerate(GIVE)]]
     # Browsers and GitHub keep the sprite for a while, and an old sprite cut at
     # new offsets shows the wrong buttons, so its address changes with it.
     url = "%s?v=%s" % (SPRITE_URL, hashlib.sha256(whole.encode("utf-8")).hexdigest()[:12])
     groups = [items[0][0].group for items in table]
-    write_readme(readme, table_out, groups, apps, docs_out, donations, url)
+    write_readme(readme, table_out, groups, apps, desks, docs_out, donations, url)
 
 
 if __name__ == "__main__":

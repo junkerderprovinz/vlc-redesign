@@ -26,15 +26,28 @@ VLC 4 with the interface <a href="https://www.youtube.com/watch?v=ERFeOgqk324">J
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/group-server-dark.svg"><img src=".github/assets/sections/group-server.svg" alt="Server" width="100%"></picture>
 </p>
 <p align="center">
-  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(-23.082,-20.153,888.064,285.606))" alt="Download the source archive" width="168.773" height="54.278"></a>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(-23.082,-20.153,888.064,285.606))" alt="Download the source archive" width="168.773" height="54.278"></a>
 </p>
 <br>
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/group-desktop-dark.svg"><img src=".github/assets/sections/group-desktop.svg" alt="Desktop" width="100%"></picture>
 </p>
 <p align="center">
-  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-windows-amd64.zip"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(890.918,-20.153,864.982,285.606))" alt="Download for Windows" width="164.387" height="54.278"></a><a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-windows-arm64.zip"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(1828,-20.153,480.865,285.606))" alt="Download for Windows on ARM" width="91.387" height="54.278"></a>
-  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-linux-amd64.AppImage"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(2334.918,-20.153,864.982,285.606))" alt="Download for Linux" width="164.387" height="54.278"></a><a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-linux-arm64.AppImage"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(3272,-20.153,480.865,285.606))" alt="Download for Linux on ARM" width="91.387" height="54.278"></a>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-windows-amd64-setup.exe"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(890.918,-20.153,864.982,285.606))" alt="Download for Windows" width="164.387" height="54.278"></a><a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-windows-arm64-setup.exe"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(1828,-20.153,480.865,285.606))" alt="Download for Windows on ARM" width="91.387" height="54.278"></a>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-windows-amd64.zip"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(2334.918,-20.153,864.982,285.606))" alt="Download the portable Windows app" width="164.387" height="54.278"></a><a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-windows-arm64.zip"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(3272,-20.153,480.865,285.606))" alt="Download the portable Windows app for ARM" width="91.387" height="54.278"></a>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(3778.918,-20.153,888.064,285.606))" alt="Download for macOS on Apple silicon or Intel" width="168.773" height="54.278"></a>
+  <br>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-linux-amd64.AppImage"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(4692.918,-20.153,864.982,285.606))" alt="Download the AppImage" width="164.387" height="54.278"></a><a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-linux-arm64.AppImage"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(5630,-20.153,480.865,285.606))" alt="Download the AppImage for ARM" width="91.387" height="54.278"></a>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-linux-amd64.flatpak"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(6136.918,-20.153,864.982,285.606))" alt="Download the Flatpak" width="164.387" height="54.278"></a><a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-linux-arm64.flatpak"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(7074,-20.153,480.865,285.606))" alt="Download the Flatpak for ARM" width="91.387" height="54.278"></a>
+</p>
+<br>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sections/group-android-dark.svg"><img src=".github/assets/sections/group-android.svg" alt="Android" width="100%"></picture>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(7580.918,-20.153,888.064,285.606))" alt="On F-Droid soon" width="168.773" height="54.278">
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.junkerderprovinz.vlcredesign%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjunkerderprovinz%2Fvlc-redesign%22%2C%22author%22%3A%22junkerderprovinz%22%2C%22name%22%3A%22VLC%20Redesign%22%7D"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(8494.918,-20.153,888.064,285.606))" alt="Get it on Obtainium" width="168.773" height="54.278"></a>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-android.apk"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(9408.918,-20.153,888.064,285.606))" alt="Download the Android app" width="168.773" height="54.278"></a>
 </p>
 <!-- /download-buttons -->
 
@@ -50,9 +63,9 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 <!-- give-buttons: written by scripts/gen_download_buttons.py -->
 <p align="center">
-  <a href="https://buymeacoffee.com/junkerderprovinz"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(3778.918,-20.153,888.064,285.606))" alt="Buy me a coffee" width="168.773" height="54.278"></a>
-  <a href="https://www.paypal.com/donate/?hosted_button_id=76FVV52TKXTUS"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(4692.918,-20.153,888.064,285.606))" alt="PayPal" width="168.773" height="54.278"></a>
-  <a href="https://junkerderprovinz.github.io/junkerderprovinz/"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(5606.918,-20.153,888.064,285.606))" alt="Donate with crypto" width="168.773" height="54.278"></a>
+  <a href="https://buymeacoffee.com/junkerderprovinz"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(10322.918,-20.153,888.064,285.606))" alt="Buy me a coffee" width="168.773" height="54.278"></a>
+  <a href="https://www.paypal.com/donate/?hosted_button_id=76FVV52TKXTUS"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(11236.918,-20.153,888.064,285.606))" alt="PayPal" width="168.773" height="54.278"></a>
+  <a href="https://junkerderprovinz.github.io/junkerderprovinz/"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(12150.918,-20.153,888.064,285.606))" alt="Donate with crypto" width="168.773" height="54.278"></a>
 </p>
 <!-- /give-buttons -->
 
@@ -163,7 +176,15 @@ On ARM64, use the `arm64` files. The deb and rpm install the player as `vlc-rede
 
 - The app is not signed with an Apple developer ID, so macOS blocks the first start. Open System Settings, go to Privacy & Security and click "Open Anyway" next to VLC Redesign.
 
-**Android (phones, tablets and TV, Android 5 or later):** open `vlc-redesign-<version>-android.apk` from the release on your device. Android asks once whether your browser or file manager may install apps. The app sits next to VLC for Android and checks for a new release once a day, which you can turn off in its settings. Its source is in [vlc-redesign-android](https://github.com/junkerderprovinz/vlc-redesign-android).
+<!-- app-buttons: written by scripts/gen_download_buttons.py -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(7580.918,-20.153,888.064,285.606))" alt="On F-Droid soon" width="168.773" height="54.278">
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22io.github.junkerderprovinz.vlcredesign%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fjunkerderprovinz%2Fvlc-redesign%22%2C%22author%22%3A%22junkerderprovinz%22%2C%22name%22%3A%22VLC%20Redesign%22%7D"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(8494.918,-20.153,888.064,285.606))" alt="Get it on Obtainium" width="168.773" height="54.278"></a>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest/download/vlc-redesign-android.apk"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(9408.918,-20.153,888.064,285.606))" alt="Download the Android app" width="168.773" height="54.278"></a>
+</p>
+<!-- /app-buttons -->
+
+**Android (phones, tablets and TV, Android 5 or later):** open `vlc-redesign-android.apk` from the release on your device, or add the app to Obtainium, which then installs every new release for you. Android asks once whether your browser or file manager may install apps. The app sits next to VLC for Android and checks for a new release once a day, which you can turn off in its settings. Its source is in [vlc-redesign-android](https://github.com/junkerderprovinz/vlc-redesign-android).
 
 This is built on VLC 4, which VideoLAN has not released yet, so expect the rough edges of a development version. If something breaks, please [open an issue](https://github.com/junkerderprovinz/vlc-redesign/issues). The redesign is in `modules/gui/qt`, and the code builds the same way as upstream VLC (see VideoLAN's [build guides](https://wiki.videolan.org/Category:Building/)).
 
@@ -199,8 +220,8 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 <!-- give-buttons: written by scripts/gen_download_buttons.py -->
 <p align="center">
-  <a href="https://buymeacoffee.com/junkerderprovinz"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(3778.918,-20.153,888.064,285.606))" alt="Buy me a coffee" width="168.773" height="54.278"></a>
-  <a href="https://www.paypal.com/donate/?hosted_button_id=76FVV52TKXTUS"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(4692.918,-20.153,888.064,285.606))" alt="PayPal" width="168.773" height="54.278"></a>
-  <a href="https://junkerderprovinz.github.io/junkerderprovinz/"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=970d74d0b557#svgView(viewBox(5606.918,-20.153,888.064,285.606))" alt="Donate with crypto" width="168.773" height="54.278"></a>
+  <a href="https://buymeacoffee.com/junkerderprovinz"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(10322.918,-20.153,888.064,285.606))" alt="Buy me a coffee" width="168.773" height="54.278"></a>
+  <a href="https://www.paypal.com/donate/?hosted_button_id=76FVV52TKXTUS"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(11236.918,-20.153,888.064,285.606))" alt="PayPal" width="168.773" height="54.278"></a>
+  <a href="https://junkerderprovinz.github.io/junkerderprovinz/"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/download-buttons/buttons.svg?v=9acdf71d0291#svgView(viewBox(12150.918,-20.153,888.064,285.606))" alt="Donate with crypto" width="168.773" height="54.278"></a>
 </p>
 <!-- /give-buttons -->
