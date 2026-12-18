@@ -30,7 +30,10 @@ mkdir -p "$contents/MacOS" "$frameworks/plugins" "$contents/Resources/share"
 # executable, libraries and plugins in Frameworks, data in Resources/share.
 # The compiled Lua scripts go with the data, since anything in MacOS that is
 # not a program breaks the app's signature.
-cp "$prefix/bin/vlc" "$contents/MacOS/VLC"
+# Autotools installs the executable as vlc-osx, Meson as vlc.
+exe=$prefix/bin/vlc
+[ -x "$exe" ] || exe=$prefix/bin/vlc-osx
+cp "$exe" "$contents/MacOS/VLC"
 # The Qt interface starts vlc-qt-check first and quietly steps aside when
 # it is missing.
 for helper in vlc-qt-check vlc-preparser; do
@@ -110,6 +113,8 @@ printf 'APPL????' > "$contents/PkgInfo"
 # Copy every library outside the system into Frameworks and point the
 # binaries at the copies. Each queue line holds a bundled file and the path
 # it came from, which @loader_path and @rpath in its load commands refer to.
+# A build configured for / names its libraries by their final path, which
+# lies under PREFIX here.
 # Qt is left to macdeployqt, which also brings its plugins and QML modules.
 queue=$(mktemp)
 qt_users=$(mktemp)
@@ -126,14 +131,16 @@ resolve() {
             for r in $(rpaths "$from") "$prefix/lib"; do
                 r=${r/#@loader_path/$dir}
                 [ -e "$r/${dep#@rpath/}" ] && { echo "$r/${dep#@rpath/}"; return; }
+                [ -e "$prefix$r/${dep#@rpath/}" ] && { echo "$prefix$r/${dep#@rpath/}"; return; }
             done ;;
         *)
-            [ -e "$dep" ] && { echo "$dep"; return; } ;;
+            [ -e "$dep" ] && { echo "$dep"; return; }
+            [ -e "$prefix$dep" ] && { echo "$prefix$dep"; return; } ;;
     esac
     die "cannot find $dep, which $from loads"
 }
 
-enqueue "$contents/MacOS/VLC" "$prefix/bin/vlc"
+enqueue "$contents/MacOS/VLC" "$exe"
 for helper in vlc-qt-check vlc-preparser; do
     enqueue "$contents/MacOS/$helper" "$prefix/libexec/vlc/$helper"
 done
@@ -211,11 +218,10 @@ done
 
 leaks=$(find "$contents" -type f \( -perm -u+x -o -name '*.dylib' \) -print0 \
         | xargs -0 otool -L 2>/dev/null | awk '/^\t/ { print $1 }' \
-        | grep -E "^($prefix|$qtdir|/opt/homebrew|/usr/local)" | sort -u || true)
+        | grep -E "^($prefix|$qtdir|/lib/|/opt/homebrew|/usr/local)" | sort -u || true)
 [ -z "$leaks" ] || die "binaries still load libraries from outside the app: $leaks"
 
-# The app runs where its most demanding library runs, and Homebrew builds
-# for the macOS of the machine it installs on.
+# The app runs where its most demanding library runs.
 minimum=$(find "$contents" -type f \( -perm -u+x -o -name '*.dylib' \) -print0 \
           | while IFS= read -r -d '' f; do
                 if macho "$f"; then otool -l "$f" | awk '$1 == "minos" { print $2 }'; fi

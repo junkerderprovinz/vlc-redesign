@@ -202,6 +202,7 @@ jobs:
   # this one builds against the official Qt 6.8, the version VLC's Windows
   # contribs carry, and Homebrew's libraries, which the app then bundles.
   macos:
+    needs: video
     strategy:
       fail-fast: false
       matrix:
@@ -219,16 +220,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-
-      - name: Install the build tools and libraries
-        run: |
-          brew install --quiet meson ninja pkgconf nasm gettext \
-            ffmpeg libass libdvbpsi libmatroska flac libvorbis opus \
-            libogg libpng jpeg-turbo taglib libmpeg2 a52dec faad2 \
-            libbluray libarchive libsamplerate speex lua bison spirv-tools sqlite
-          # The bison in /usr/bin is 2.3 and cannot read VLC's grammars.
-          echo "$(brew --prefix bison)/bin" >> "$GITHUB_PATH"
-          echo "PKG_CONFIG_PATH=$PWD/stage/lib/pkgconfig:$(brew --prefix sqlite)/lib/pkgconfig" >> "$GITHUB_ENV"
 
       - name: Cache Qt
         id: qt-cache
@@ -249,22 +240,15 @@ jobs:
           echo "$PWD/qt/$QT_VERSION/macos/bin" >> "$GITHUB_PATH"
           ln -sf qmake "qt/$QT_VERSION/macos/bin/qmake6"
 
-      # Homebrew has no medialibrary, and without it the player view fails to
-      # load. This is the release and the options VideoLAN's contrib builds.
-      - name: Build the media library
-        run: |
-          curl -sSfLO https://code.videolan.org/videolan/medialibrary/-/archive/0.13.2/medialibrary-0.13.2.tar.bz2
-          shasum -a 512 -c contrib/src/medialibrary/SHA512SUMS
-          tar -xjf medialibrary-0.13.2.tar.bz2
-          meson setup ml-build medialibrary-0.13.2 --prefix="$PWD/stage" \
-            --buildtype=release -Dlibvlc=disabled
-          ninja -C ml-build install
-
+      # VideoLAN's prebuilt contribs, as for Windows: Homebrew compiles its
+      # Intel libraries from source and builds them for the runner's macOS.
       - name: Build VLC
-        run: |
-          meson setup build --prefix="$PWD/stage" --buildtype=release -Dqt=enabled
-          ninja -C build | tail -n 200
-          meson install -C build --quiet
+        run: extras/package/macosx/build-qt.sh "$PWD/qt/$QT_VERSION/macos" "$PWD/stage"
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: test-video
+          path: media
 
       - name: Bundle the app and the disk image
         run: |
@@ -278,9 +262,6 @@ jobs:
         env:
           RHI: ${{ matrix.rhi }}
         run: |
-          ffmpeg -loglevel error -f lavfi -i testsrc2=size=1280x720:rate=25 \
-            -f lavfi -i sine=frequency=440 -t 30 \
-            -c:v libx264 -pix_fmt yuv420p -c:a aac test.mp4
           mkdir out
           hdiutil attach "$DMG" -mountpoint /Volumes/vlc-test -nobrowse -quiet
           ditto "/Volumes/vlc-test/VLC Redesign.app" "$RUNNER_TEMP/VLC Redesign.app"
@@ -292,7 +273,7 @@ jobs:
           screencapture -x out/library.png
           kill $!
           sleep 3
-          "$app" --no-qt-privacy-ask -vv test.mp4 > out/vlc.log 2>&1 &
+          "$app" --no-qt-privacy-ask -vv media/test.mp4 > out/vlc.log 2>&1 &
           vlc=$!
           sleep 20
           screencapture -x out/play.png

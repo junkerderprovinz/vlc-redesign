@@ -159,7 +159,7 @@ chmod +x vlc-redesign-linux-amd64.AppImage
 
 On ARM64, use the `arm64` files. The deb and rpm install the player as `vlc-redesign` and leave a VLC from your distribution alone. Each release lists the SHA-256 checksum of every file in `SHA256SUMS`.
 
-**macOS (Apple silicon or Intel, macOS 15 or later):** open the disk image for your Mac, `arm64` for Apple silicon and `amd64` for Intel, and drag VLC Redesign into Applications. It keeps its settings and media library apart from any VLC you have.
+**macOS (Apple silicon or Intel, macOS 12 or later):** open the disk image for your Mac, `arm64` for Apple silicon and `amd64` for Intel, and drag VLC Redesign into Applications. It keeps its settings and media library apart from any VLC you have.
 
 - The app is not signed with an Apple developer ID, so macOS blocks the first start. Open System Settings, go to Privacy & Security and click "Open Anyway" next to VLC Redesign.
 
