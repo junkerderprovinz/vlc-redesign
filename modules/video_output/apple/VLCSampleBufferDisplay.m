@@ -928,8 +928,16 @@ API_AVAILABLE(tvos(17.0), visionos(1.0))
     VLCView *window = self.window;
     CGRect frame = CGRectMake(place->x, place->y, place->width, place->height);
 #if TARGET_OS_OSX
-    frame = [window convertRectFromBacking:frame];
-    frame.origin.y = window.bounds.size.height - frame.origin.y - frame.size.height;
+    /* The place counts backing pixels from the top left corner. Only the
+     * scale is taken from AppKit, since converting the whole rectangle
+     * already flips it in a flipped view such as the one Qt hands over. */
+    const NSSize unit = [window convertSizeFromBacking:NSMakeSize(1.0, 1.0)];
+    frame.origin.x *= unit.width;
+    frame.origin.y *= unit.height;
+    frame.size.width *= unit.width;
+    frame.size.height *= unit.height;
+    if (!window.isFlipped)
+        frame.origin.y = window.bounds.size.height - frame.origin.y - frame.size.height;
 #else
     CGFloat scale = window.contentScaleFactor;
     frame.origin.x /= scale;
