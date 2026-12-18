@@ -222,13 +222,18 @@ leaks=$(find "$contents" -type f \( -perm -u+x -o -name '*.dylib' \) -print0 \
 [ -z "$leaks" ] || die "binaries still load libraries from outside the app: $leaks"
 
 # The app runs where its most demanding library runs.
-minimum=$(find "$contents" -type f \( -perm -u+x -o -name '*.dylib' \) -print0 \
-          | while IFS= read -r -d '' f; do
-                if macho "$f"; then otool -l "$f" | awk '$1 == "minos" { print $2 }'; fi
-            done | sort -V | tail -n 1)
+minos=$(mktemp)
+while IFS= read -r -d '' f; do
+    if macho "$f"; then
+        otool -l "$f" | awk -v f="${f#"$contents/"}" '$1 == "minos" { print $2 "\t" f }'
+    fi
+done < <(find "$contents" -type f \( -perm -u+x -o -name '*.dylib' \) -print0) > "$minos"
+minimum=$(cut -f1 "$minos" | sort -V | tail -n 1)
 [ -n "$minimum" ] || die "no minimum macOS version in the app's binaries"
 plutil -insert LSMinimumSystemVersion -string "$minimum" "$contents/Info.plist"
-echo "macOS $minimum or later"
+echo "macOS $minimum or later, as for:"
+awk -F '\t' -v m="$minimum" '$1 == m && n++ < 20 { print "  " $2 }' "$minos"
+rm -f "$minos"
 
 # Changing load commands breaks the signatures, and Apple silicon runs no
 # unsigned code, so every binary is signed again before the app itself.

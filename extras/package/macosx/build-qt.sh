@@ -25,9 +25,16 @@ BUILD_TRIPLET=$(vlcGetBuildTriplet)
 HOST_TRIPLET=$(vlcGetHostTriplet)
 vlcSetBaseEnvironment
 
-# ftpmirror.gnu.org hands out a random mirror, and some of them serve
-# expired certificates. Every download is checked against its SHA-512 sum.
-export GNU=https://ftp.gnu.org/gnu
+# ftpmirror.gnu.org hands out a random mirror, some with expired
+# certificates, and ftp.gnu.org at times does not answer the runners. The
+# first server that has the tools' m4 is used; every download is checked
+# against its SHA-512 sum either way.
+m4=m4/m4-$(sed -n 's/^M4_VERSION=//p' "$root/extras/tools/packages.mak").tar.gz
+for GNU in https://mirrors.kernel.org/gnu https://ftp.gnu.org/gnu https://ftpmirror.gnu.org/gnu; do
+    curl -fsIL --connect-timeout 20 --max-time 60 -o /dev/null "$GNU/$m4" && break
+done
+echo "GNU packages from $GNU"
+export GNU
 (cd "$root/extras/tools" && ./bootstrap && make -j"$jobs" GNU="$GNU")
 
 vlcSetSymbolEnvironment
