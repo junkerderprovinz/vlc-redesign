@@ -318,7 +318,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
-      ANDROID_REF: 05f5c11d83a4d8a20ad720937b9ca90b5609b847
+      ANDROID_REF: 2647ef1a0c99240bc24b15abb1fd69029800d0f0
       # Android only updates an app whose new APK has the same certificate.
       CERT_SHA256: 960f8069b46c962e5f17e97b44022e6c64aad9866d735d6e7381b2a1f4c09abc
     steps:
