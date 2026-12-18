@@ -25,7 +25,10 @@ BUILD_TRIPLET=$(vlcGetBuildTriplet)
 HOST_TRIPLET=$(vlcGetHostTriplet)
 vlcSetBaseEnvironment
 
-(cd "$root/extras/tools" && ./bootstrap && make -j"$jobs")
+# ftpmirror.gnu.org hands out a random mirror, and some of them serve
+# expired certificates. Every download is checked against its SHA-512 sum.
+export GNU=https://ftp.gnu.org/gnu
+(cd "$root/extras/tools" && ./bootstrap && make -j"$jobs" GNU="$GNU")
 
 vlcSetSymbolEnvironment
 vlcSetContribEnvironment "$min_macos"
