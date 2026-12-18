@@ -29,7 +29,7 @@ BUTTONS = {
     # Not listed yet, so the button says it is coming.
     "f-droid": None,
     "obtainium": "https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/" + quote(json.dumps({
-        "id": "io.github.junkerderprovinz.vlcredesign",
+        "id": "vlcredesign.halleluja.design",
         "url": "https://github.com/junkerderprovinz/vlc-redesign",
         "author": "junkerderprovinz",
         "name": "VLC Redesign",

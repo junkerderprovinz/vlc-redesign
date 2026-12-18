@@ -318,7 +318,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
-      ANDROID_REF: 9511fd09ecc06a8f2138f6fa1b201475d3dba179
+      ANDROID_REF: 6839d4c37ace053bca6f0e7338e64ba322230f4a
       # Android only updates an app whose new APK has the same certificate.
       CERT_SHA256: 960f8069b46c962e5f17e97b44022e6c64aad9866d735d6e7381b2a1f4c09abc
     steps:
@@ -348,7 +348,7 @@ jobs:
 
       - name: Check the certificate
         run: |
-          apk=dist/vlc-redesign-$VERSION-android.apk
+          apk=dist/vlc-redesign-android.apk
           signed=$("$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$apk" \
             | grep -oE 'certificate SHA-256 digest: [0-9a-f]{64}' | head -n 1 | cut -d' ' -f4 || true)
           echo "certificate: ${signed:-none}"
