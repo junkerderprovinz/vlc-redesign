@@ -256,6 +256,13 @@ jobs:
           extras/package/macosx/bundle-qt.sh "$PWD/stage" "$PWD/qt/$QT_VERSION/macos" \
             "$VERSION" "$PWD/app" "$PWD/$DMG"
 
+      # The README promises macOS 12.
+      - name: Check the minimum macOS version
+        run: |
+          minimum=$(plutil -extract LSMinimumSystemVersion raw "app/VLC Redesign.app/Contents/Info.plist")
+          echo "macOS $minimum or later"
+          [ "$minimum" = 12.0 ]
+
       # Plays from a copy of the disk image's app with nothing else on the
       # library paths, so anything the bundle lacks fails here.
       - name: Play a test video

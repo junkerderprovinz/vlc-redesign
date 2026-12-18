@@ -55,6 +55,11 @@ cd "$root"
 ./bootstrap
 mkdir -p "$build/vlc"
 cd "$build/vlc"
+# libtool sets OBJC and OBJCXX back to the compilers configure found first,
+# without the SDK and minimum version configure added to them, so Objective-C
+# would be built for the runner's own macOS. Passed here, the flags are part
+# of what configure found.
+apple_flags="-isysroot $SDKROOT -mmacosx-version-min=$min_macos"
 # The Cocoa interface would win over Qt by priority, and Sparkle would offer
 # VideoLAN's VLC as an update. Branch protection marks return addresses as
 # signed in the unwind tables, which the macOS unwinder refuses, so no C++
@@ -66,7 +71,8 @@ cd "$build/vlc"
     --disable-debug --disable-branch-protection \
     --disable-macosx --disable-sparkle --disable-skins2 --disable-ncurses \
     --enable-qt --enable-nls \
-    QMAKE6="$qtdir/bin/qmake6"
+    QMAKE6="$qtdir/bin/qmake6" \
+    OBJC="$OBJC $apple_flags" OBJCXX="$OBJCXX $apple_flags"
 grep -q "^ENABLE_QT_TRUE=''" config.log || { echo "configure left the Qt interface out" >&2; exit 1; }
 make -j"$jobs"
 make install DESTDIR="$prefix"
