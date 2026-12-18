@@ -318,7 +318,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
-      ANDROID_REF: 6839d4c37ace053bca6f0e7338e64ba322230f4a
+      ANDROID_REF: 05f5c11d83a4d8a20ad720937b9ca90b5609b847
       # Android only updates an app whose new APK has the same certificate.
       CERT_SHA256: 960f8069b46c962e5f17e97b44022e6c64aad9866d735d6e7381b2a1f4c09abc
     steps:
@@ -343,8 +343,13 @@ jobs:
             echo "A release needs the signing key" >&2
             exit 1
           fi
-          buildsystem/redesign/build-apk.sh "$VERSION" dist
+          buildsystem/redesign/build-apk.sh dist
           rm -f "$RUNNER_TEMP/release.jks"
+          app=$(sed -n 's/^redesignVersion=//p' gradle.properties)
+          if [ "$GITHUB_REF_TYPE" = tag ] && [ "$app" != "$VERSION" ]; then
+            echo "The Android app is version $app, the release $VERSION" >&2
+            exit 1
+          fi
 
       - name: Check the certificate
         run: |
