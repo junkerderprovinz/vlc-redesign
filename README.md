@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest"><img src="https://img.shields.io/github/v/release/junkerderprovinz/vlc-redesign?style=for-the-badge&label=Release&color=d37918" alt="Release" height="36"></a>
   &nbsp;
-  <img src="https://img.shields.io/badge/Windows%20%7C%20Linux-x64%20%7C%20ARM64-4d5562?style=for-the-badge" alt="Windows and Linux, x64 and ARM64" height="36">
+  <img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-x64%20%7C%20ARM64-4d5562?style=for-the-badge" alt="Windows, Linux and macOS, x64 and ARM64" height="36">
   &nbsp;
   <a href="COPYING"><img src="https://img.shields.io/badge/License-GPL--2.0--or--later-4d5562?style=for-the-badge" alt="License: GPL-2.0-or-later" height="36"></a>
 </p>
@@ -159,7 +159,9 @@ chmod +x vlc-redesign-linux-amd64.AppImage
 
 On ARM64, use the `arm64` files. The deb and rpm install the player as `vlc-redesign` and leave a VLC from your distribution alone. Each release lists the SHA-256 checksum of every file in `SHA256SUMS`.
 
-There is no macOS build. VLC itself uses its native interface on macOS, and this redesign lives in the Qt one.
+**macOS (Apple silicon or Intel, macOS 15 or later):** open the disk image for your Mac, `arm64` for Apple silicon and `amd64` for Intel, and drag VLC Redesign into Applications. It keeps its settings and media library apart from any VLC you have.
+
+- The app is not signed with an Apple developer ID, so macOS blocks the first start. Open System Settings, go to Privacy & Security and click "Open Anyway" next to VLC Redesign.
 
 This is built on VLC 4, which VideoLAN has not released yet, so expect the rough edges of a development version. If something breaks, please [open an issue](https://github.com/junkerderprovinz/vlc-redesign/issues). The redesign is in `modules/gui/qt`, and the code builds the same way as upstream VLC (see VideoLAN's [build guides](https://wiki.videolan.org/Category:Building/)).
 

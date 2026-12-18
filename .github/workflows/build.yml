@@ -1,7 +1,7 @@
 name: Build
 
-# Builds the Windows and Linux packages on every push and plays a video with
-# each of them on the systems they promise to run on.
+# Builds the Windows, Linux and macOS packages on every push and plays a video
+# with each of them on the systems they promise to run on.
 
 on:
   push:
@@ -196,6 +196,126 @@ jobs:
           path: dist/
           if-no-files-found: error
           # The AppImage is a compressed squashfs already.
+          compression-level: 0
+
+  # VideoLAN's own macOS app uses the Cocoa interface and builds no Qt, so
+  # this one builds against the official Qt 6.8, the version VLC's Windows
+  # contribs carry, and Homebrew's libraries, which the app then bundles.
+  macos:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # The arm64 runner's virtual GPU offers no OpenGL 3, which VLC
+          # probes for before falling back to Qt's software renderer.
+          - { arch: arm64, runner: macos-15, rhi: metal }
+          - { arch: amd64, runner: macos-15-intel, rhi: '' }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 180
+    env:
+      QT_VERSION: 6.8.3
+      DMG: dist/vlc-redesign-macos-${{ matrix.arch }}.dmg
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install the build tools and libraries
+        run: |
+          brew install --quiet meson ninja pkgconf nasm gettext \
+            ffmpeg libass libdvbpsi libmatroska flac libvorbis opus \
+            libogg libpng jpeg-turbo taglib libmpeg2 a52dec faad2 \
+            libbluray libarchive libsamplerate speex lua bison spirv-tools sqlite
+          # The bison in /usr/bin is 2.3 and cannot read VLC's grammars.
+          echo "$(brew --prefix bison)/bin" >> "$GITHUB_PATH"
+          echo "PKG_CONFIG_PATH=$PWD/stage/lib/pkgconfig:$(brew --prefix sqlite)/lib/pkgconfig" >> "$GITHUB_ENV"
+
+      - name: Cache Qt
+        id: qt-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: qt
+          key: qt-${{ env.QT_VERSION }}-macos
+
+      - name: Install Qt
+        if: steps.qt-cache.outputs.cache-hit != 'true'
+        run: |
+          python3 -m venv aqt
+          aqt/bin/pip install --quiet aqtinstall
+          aqt/bin/aqt install-qt mac desktop "$QT_VERSION" clang_64 -m qtshadertools -O qt
+
+      - name: Put Qt on the path
+        run: |
+          echo "$PWD/qt/$QT_VERSION/macos/bin" >> "$GITHUB_PATH"
+          ln -sf qmake "qt/$QT_VERSION/macos/bin/qmake6"
+
+      # Homebrew has no medialibrary, and without it the player view fails to
+      # load. This is the release and the options VideoLAN's contrib builds.
+      - name: Build the media library
+        run: |
+          curl -sSfLO https://code.videolan.org/videolan/medialibrary/-/archive/0.13.2/medialibrary-0.13.2.tar.bz2
+          shasum -a 512 -c contrib/src/medialibrary/SHA512SUMS
+          tar -xjf medialibrary-0.13.2.tar.bz2
+          meson setup ml-build medialibrary-0.13.2 --prefix="$PWD/stage" \
+            --buildtype=release -Dlibvlc=disabled
+          ninja -C ml-build install
+
+      - name: Build VLC
+        run: |
+          meson setup build --prefix="$PWD/stage" --buildtype=release -Dqt=enabled
+          ninja -C build | tail -n 200
+          meson install -C build --quiet
+
+      - name: Bundle the app and the disk image
+        run: |
+          mkdir dist
+          extras/package/macosx/bundle-qt.sh "$PWD/stage" "$PWD/qt/$QT_VERSION/macos" \
+            "$VERSION" "$PWD/app" "$PWD/$DMG"
+
+      # Plays from a copy of the disk image's app with nothing else on the
+      # library paths, so anything the bundle lacks fails here.
+      - name: Play a test video
+        env:
+          RHI: ${{ matrix.rhi }}
+        run: |
+          ffmpeg -loglevel error -f lavfi -i testsrc2=size=1280x720:rate=25 \
+            -f lavfi -i sine=frequency=440 -t 30 \
+            -c:v libx264 -pix_fmt yuv420p -c:a aac test.mp4
+          mkdir out
+          hdiutil attach "$DMG" -mountpoint /Volumes/vlc-test -nobrowse -quiet
+          ditto "/Volumes/vlc-test/VLC Redesign.app" "$RUNNER_TEMP/VLC Redesign.app"
+          hdiutil detach /Volumes/vlc-test -quiet
+          app="$RUNNER_TEMP/VLC Redesign.app/Contents/MacOS/VLC"
+          if [ -n "$RHI" ]; then export QSG_RHI_BACKEND=$RHI; fi
+          "$app" --no-qt-privacy-ask > out/library.log 2>&1 &
+          sleep 20
+          screencapture -x out/library.png
+          kill $!
+          sleep 3
+          "$app" --no-qt-privacy-ask -vv test.mp4 > out/vlc.log 2>&1 &
+          vlc=$!
+          sleep 20
+          screencapture -x out/play.png
+          kill -0 "$vlc" || { echo "VLC exited early" >&2; tail -n 60 out/vlc.log >&2; exit 1; }
+          kill "$vlc"
+          grep -E 'using (interface|vout window|vout display|video decoder) module' out/vlc.log
+          grep -q 'using interface module "qt"' out/vlc.log || { echo "VLC did not start the Qt interface" >&2; exit 1; }
+          # A missing QML type leaves the window empty while VLC plays on.
+          if grep -E '\.qml:[0-9]+:[0-9]+: .*(is not a type|unavailable|is not installed)' out/vlc.log; then exit 1; fi
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: test-macos-${{ matrix.arch }}
+          path: out/
+          if-no-files-found: ignore
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: vlc-redesign-macos-${{ matrix.arch }}
+          path: ${{ env.DMG }}
+          if-no-files-found: error
+          # The disk image is compressed already.
           compression-level: 0
 
   video:
