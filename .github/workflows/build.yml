@@ -57,7 +57,7 @@ jobs:
             # and VLC crashes at start when the check is on.
             ldflags: -Wl,--no-guard-longjmp
             contribs: https://artifacts.videolan.org/vlc/win64-arm-llvm/vlc-contrib-aarch64-w64-mingw32-c4e7f2201a42fa886ee3748f8acad6f639161afd.tar.zst
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 300
     container:
       image: ${{ matrix.image }}
@@ -315,7 +315,7 @@ jobs:
   # that ships with this tree and signs it with the release key, so every
   # release carries an APK that installs over the one before.
   android:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 60
     env:
       ANDROID_REF: 2647ef1a0c99240bc24b15abb1fd69029800d0f0
@@ -370,7 +370,7 @@ jobs:
           compression-level: 0
 
   video:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 15
     steps:
       - name: Make a test video
@@ -389,7 +389,7 @@ jobs:
           retention-days: 1
 
   translations:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
