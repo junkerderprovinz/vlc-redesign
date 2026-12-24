@@ -9,4 +9,4 @@ permissions:
 
 jobs:
   comments:
-    uses: junkerderprovinz/junkerderprovinz/.github/workflows/comment-style.yml@68118824201266bbfa32e57dc3ebd7ff77604f3b # main
+    uses: junkerderprovinz/junkerderprovinz/.github/workflows/comment-style.yml@b86707a607b97cf0583448be69e1f51ebe7ac472 # main
