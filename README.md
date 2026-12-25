@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest"><img src="https://img.shields.io/github/v/release/junkerderprovinz/vlc-redesign?style=for-the-badge&label=Release&color=d37918" alt="Release" height="36"></a>
+  <a href="https://github.com/junkerderprovinz/vlc-redesign/releases/latest"><img src="https://img.shields.io/github/v/release/junkerderprovinz/vlc-redesign?style=for-the-badge&label=Release&color=d37918" alt="Release" height="36"></a>&nbsp;
   &nbsp;
-  <img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-x64%20%7C%20ARM64-4d5562?style=for-the-badge" alt="Windows, Linux and macOS, x64 and ARM64" height="36">
+  <img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-x64%20%7C%20ARM64-4d5562?style=for-the-badge" alt="Windows, Linux and macOS, x64 and ARM64" height="36">&nbsp;
   &nbsp;
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white" alt="C" height="36"></a>&nbsp;
-  <a href="https://www.qt.io"><img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt" height="36"></a>&nbsp;
+  <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://img.shields.io/badge/Language-C-555555?style=for-the-badge&logo=c&logoColor=white" alt="C" height="36"></a>&nbsp;
+  <a href="https://www.qt.io"><img src="https://img.shields.io/badge/Framework-Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt" height="36"></a>&nbsp;
   <a href="COPYING"><img src="https://img.shields.io/badge/License-GPL--2.0--or--later-4d5562?style=for-the-badge" alt="License: GPL-2.0-or-later" height="36"></a>
 </p>
 
