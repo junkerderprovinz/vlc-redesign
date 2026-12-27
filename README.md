@@ -88,59 +88,52 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 The videos and music in these pictures are the demo artwork from Juxtopposed's design file, and the player shows Big Buck Bunny.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-1-light.png" alt="The video library in the dark theme" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-1-light.png" alt="The video library in the dark theme" width="100%"></picture><br>
+  Videos, music and network shares are all in one place.
+</p>
 
-### Your whole library, at a glance
+<br><br>
 
-Videos, music and network shares are all in one place.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-2-light.png" alt="A video playing with the control bar shown" width="100%"></picture><br>
+  The control bar and the window frame hide while you watch and come back when you move the pointer.
+</p>
 
-<br>
+<br><br>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-2-light.png" alt="A video playing with the control bar shown" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-3.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-3-light.png" alt="An album opened in the music library" width="100%"></picture><br>
+  Open an album and you get its cover, its tracks and a play button.
+</p>
 
-### Controls that step aside
+<br><br>
 
-The control bar and the window frame hide while you watch. Move the pointer and they come back.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-4.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-4-light.png" alt="The Global Settings dialog on its General page" width="100%"></picture><br>
+  The settings have 13 clear pages, and VLC's full preferences are still there under Advanced Options.
+</p>
 
-<br>
+<br><br>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-3.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-3-light.png" alt="An album opened in the music library" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-5.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-5-light.png" alt="The Customize Player dialog" width="100%"></picture><br>
+  Drag controls into the bar, or out of it.
+</p>
 
-### Albums that look like albums
+<br><br>
 
-Open one and you get its cover, its tracks and a play button.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-6.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-6-light.png" alt="The video library in the light theme with a blue accent" width="100%"></picture><br>
+  This is the light theme with a blue accent.
+</p>
 
-<br>
+<br><br>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-4.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-4-light.png" alt="The Global Settings dialog on its General page" width="100%"></picture></p>
-
-### Settings you can actually find
-
-There are 13 clear pages, and VLC's full preferences are still there under Advanced Options.
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-5.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-5-light.png" alt="The Customize Player dialog" width="100%"></picture></p>
-
-### Your player, your buttons
-
-Drag controls into the bar, or out of it.
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-6.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-6-light.png" alt="The video library in the light theme with a blue accent" width="100%"></picture></p>
-
-### Dark, light and any colour you like
-
-This is the light theme with a blue accent. There are nine accent colours and a picker for the rest.
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-7.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-7-light.png" alt="The first-run setup with the colour picker open" width="100%"></picture></p>
-
-### Set it up on the first start
-
-Pick a theme, a layout and an accent colour before you play your first video.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-7.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/vlc-redesign/main/.github/assets/screenshots/vlc-redesign-7-light.png" alt="The first-run setup with the colour picker open" width="100%"></picture><br>
+  Pick a theme, a layout and an accent colour before you play your first video.
+</p>
 
 <br>
 
