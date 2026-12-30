@@ -75,6 +75,7 @@ private:
 
     QRunnable* getNextTaskFromQueue(const QString& queueName);
     void processQueueLocked(const QString& queueName);
+    void removeObjectTask(const QObject* object, quint64 taskId);
 
 private:
     QThreadPool m_threadPool;

@@ -179,7 +179,7 @@ void ThreadRunner::cancelTask(const QObject* object, quint64 taskId)
     if (removed)
         delete task;
     m_runningTasks.remove(taskId);
-    m_objectTasks.remove(object, taskId);
+    removeObjectTask(object, taskId);
     if (m_objectTasks.count(object) == 0)
         disconnect(object, &QObject::destroyed, this, &ThreadRunner::runOnThreadTargetDestroyed);
 }
@@ -194,7 +194,7 @@ void ThreadRunner::runOnThreadDone(RunOnThreadBaseRunner* runner, quint64 target
     }
 
     m_runningTasks.remove(target);
-    m_objectTasks.remove(object, target);
+    removeObjectTask(object, target);
     if (m_objectTasks.count(object) == 0)
         disconnect(object, &QObject::destroyed, this, &ThreadRunner::runOnThreadTargetDestroyed);
 
@@ -226,6 +226,17 @@ void ThreadRunner::runOnThreadDone(RunOnThreadBaseRunner* runner, quint64 target
             );
         }
     }
+}
+
+void ThreadRunner::removeObjectTask(const QObject* object, quint64 taskId)
+{
+    // QMultiMap::remove(key, value) only searches from the entry that
+    // std::multimap::find() returns, and libc++ 22 may return one in the
+    // middle of the range (QTBUG-145621).
+    auto range = m_objectTasks.equal_range(object);
+    auto it = std::find(range.first, range.second, taskId);
+    if (it != range.second)
+        m_objectTasks.erase(it);
 }
 
 void ThreadRunner::runOnThreadTargetDestroyed(QObject * object)
