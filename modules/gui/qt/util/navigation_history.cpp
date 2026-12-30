@@ -1,3 +1,7 @@
+#ifdef HAVE_CONFIG_H
+# include "config.h"
+#endif
+
 #include "navigation_history.hpp"
 #include <cassert>
 #include "network/networkmediamodel.hpp"

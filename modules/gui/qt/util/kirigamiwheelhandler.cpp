@@ -4,6 +4,10 @@
  *  SPDX-License-Identifier: LGPL-2.0-or-later
  */
 
+#ifdef HAVE_CONFIG_H
+# include "config.h"
+#endif
+
 /*
  *  This file is part of the KDE Kirigami project.
  *  Upstream commit: 85ac5406
